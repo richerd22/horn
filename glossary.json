@@ -1,0 +1,506 @@
+[
+ {
+  "term": "Acoustic cloud",
+  "definition": "John Tyndall's name for invisible patches of uneven air that he believed blocked sound on clear days.",
+  "section": "how",
+  "source_url": "https://gutenberg.org/files/54969/54969-h/54969-h.htm"
+ },
+ {
+  "term": "Acoustic impedance",
+  "definition": "A medium's density multiplied by its speed of sound; a mismatch keeps sound from passing between a source and its surroundings.",
+  "section": "how",
+  "source_url": "https://acousticstoday.org/7-the-world-through-sound-acoustic-impedance/"
+ },
+ {
+  "term": "Airchime M3H",
+  "definition": "A train horn model; Ottawa's came off a VIA Rail train.",
+  "section": "goal",
+  "source_url": "https://www.cbc.ca/news/canada/edmonton/hockey-horns-nhl-edmonton-1.4851991"
+ },
+ {
+  "term": "Annex III",
+  "definition": "The part of the collision rules that sets pitch and strength for ships' horns.",
+  "section": "ship",
+  "source_url": "https://www.ecfr.gov/current/title-33/chapter-I/subchapter-E/part-86"
+ },
+ {
+  "term": "AVAS",
+  "definition": "Acoustic vehicle alerting system: the sound a quiet hybrid or electric car makes at low speed.",
+  "section": "car",
+  "source_url": "https://www.legislation.gov.uk/eur/2017/1576/data.html"
+ },
+ {
+  "term": "Bell",
+  "definition": "The flared open end of a horn, which helps sound pass from the tube into the open air.",
+  "section": "how",
+  "source_url": "https://phys.unsw.edu.au/jw/brassacoustics.html"
+ },
+ {
+  "term": "Boom salute",
+  "definition": "Roger Steffens's name for pistols fired into the air at Jamaican dances, which he says the horn stood in for.",
+  "section": "dj",
+  "source_url": "https://daily.redbullmusicacademy.com/2013/06/in-search-of-the-air-horn"
+ },
+ {
+  "term": "Braam",
+  "definition": "The low brass blast of film trailers, made famous by the 2010 film Inception.",
+  "section": "now",
+  "source_url": "https://www.hollywoodreporter.com/news/braaams-beginners-how-a-horn-793220"
+ },
+ {
+  "term": "Bulb horn",
+  "definition": "A brass horn sounded by squeezing a rubber bulb.",
+  "section": "car",
+  "source_url": "https://www.thehenryford.org/collections/explore/artifact/44400"
+ },
+ {
+  "term": "Canned air horn",
+  "definition": "A small diaphragm horn powered by a can of liquefied gas.",
+  "section": "crowd",
+  "source_url": "https://patents.google.com/patent/US2840032"
+ },
+ {
+  "term": "Car horn organ",
+  "definition": "Wendy Mae Chambers's instrument that plays car horns from a keyboard, first built in 1983.",
+  "section": "now",
+  "source_url": "https://jalopnik.com/how-to-build-a-car-horn-organ-part-one-the-first-part-5933404"
+ },
+ {
+  "term": "Carnyx",
+  "definition": "A Celtic trumpet; the Deskford one in Scotland is made of sheet bronze and brass.",
+  "section": "history",
+  "source_url": "https://www.nms.ac.uk/explore/stories/scottish-history-and-archaeology/deskford-carnyx/"
+ },
+ {
+  "term": "Caxirola",
+  "definition": "A Brazilian hand shaker measured at 82 decibels at the user's ear when held upright.",
+  "section": "crowd",
+  "source_url": "https://www.uai.com.br/app/noticia/saude/2013/12/10/noticias-saude,193316/pesquisa-conclui-que-a-caxirola-nao-representa-riscos-a-audicao-instr.shtml"
+ },
+ {
+  "term": "CEVNI",
+  "definition": "The European code of rules and signals for inland waterways.",
+  "section": "ship",
+  "source_url": "https://ls-fts.unog.ch/sites/default/files/Traduction/Transports_Documents/Navigation%20interieure/CEVNI_Rev.5_EN.pdf"
+ },
+ {
+  "term": "Chime",
+  "definition": "Railroad word for each single horn in a multi-horn cluster.",
+  "section": "how",
+  "source_url": "https://libraryarchives.metro.net:443/DPGTL/usdot/1993-safety-of-highway-railroad-crossings-study-of-acoustic-characteristics-of-railroad-horn-systems-final-report-july.pdf"
+ },
+ {
+  "term": "COLREGs",
+  "definition": "The international regulations for preventing collisions at sea.",
+  "section": "ship",
+  "source_url": "https://www.navcen.uscg.gov/node/584"
+ },
+ {
+  "term": "Corneta",
+  "definition": "A plastic horn blown by soccer fans in Mexico.",
+  "section": "crowd",
+  "source_url": "https://krdo.com/news/2026/06/08/from-the-wave-to-ole-ole-ole-mexicos-world-cup-soccer-traditions-explained/"
+ },
+ {
+  "term": "Daboll trumpet",
+  "definition": "An early American fog signal blown with compressed air; Celadon Daboll patented his fog alarm in 1860.",
+  "section": "ship",
+  "source_url": "https://patents.google.com/patent/US28837A"
+ },
+ {
+  "term": "dBA",
+  "definition": "A decibel reading weighted to match human hearing; it needs a distance to mean much.",
+  "section": "crowd",
+  "source_url": "https://www.cdc.gov/niosh/bulletin/2010/vuvuzelas.html"
+ },
+ {
+  "term": "Diaphone",
+  "definition": "A foghorn using a slotted piston that chops compressed air, often ending on a low grunt.",
+  "section": "ship",
+  "source_url": "https://patents.google.com/patent/US1175656"
+ },
+ {
+  "term": "Diaphragm",
+  "definition": "The thin disk in a horn that vibrates against the narrow end of the tube, driven by compressed air or an electromagnet.",
+  "section": "how",
+  "source_url": "https://patents.google.com/patent/US2884892A/en"
+ },
+ {
+  "term": "DJ drop",
+  "definition": "The DJ's name announced over a transition or break.",
+  "section": "dj",
+  "source_url": "https://djtechtools.com/2012/08/22/dj-name-drops-cheese-or-choice/"
+ },
+ {
+  "term": "Doppler effect",
+  "definition": "The higher pitch heard while a sound source approaches and the lower pitch heard while it moves away.",
+  "section": "how",
+  "source_url": "https://hyperphysics.gsu.edu/hbase/Sound/dopp.html"
+ },
+ {
+  "term": "Drawbridge signal",
+  "definition": "One prolonged and one short blast, the usual US request for a bridge to open.",
+  "section": "ship",
+  "source_url": "https://www.law.cornell.edu/cfr/text/33/117.15"
+ },
+ {
+  "term": "Dub siren",
+  "definition": "A small analog synthesizer with a trigger button and controls for pitch and speed, used on sound systems.",
+  "section": "dj",
+  "source_url": "https://musicradar.com/music-tech/recording/i-cant-really-say-why-it-caught-on-but-if-people-think-something-sounds-good-theyll-use-it-a-brief-history-of-the-dub-siren"
+ },
+ {
+  "term": "Exhaust horn",
+  "definition": "An early car horn blown by engine exhaust gas.",
+  "section": "car",
+  "source_url": "https://collection.ingenium.ca/en/id/1971.0442.001"
+ },
+ {
+  "term": "Final signal",
+  "definition": "In handball, the automatic sound that ends playing time.",
+  "section": "goal",
+  "source_url": "https://www.ihf.info/sites/default/files/2022-03/09A%20-%20Rules%20of%20the%20Game_Indoor%20Handball_E.pdf"
+ },
+ {
+  "term": "Forward",
+  "definition": "The crowd surging to the front of the sound system because a record has landed, and the rewind that follows.",
+  "section": "dj",
+  "source_url": "https://atlasobscura.com/articles/airhorn-pop-reggae-hiphop-music-history"
+ },
+ {
+  "term": "Four-quadrant gates",
+  "definition": "Crossing gates on both sides of the road in both directions, closing off every lane.",
+  "section": "train",
+  "source_url": "https://www.gao.gov/assets/gao-18-97.pdf"
+ },
+ {
+  "term": "Fundamental",
+  "definition": "The lowest frequency in a horn's note, which the harmonics are multiples of.",
+  "section": "how",
+  "source_url": "https://libraryarchives.metro.net:443/DPGTL/usdot/1993-safety-of-highway-railroad-crossings-study-of-acoustic-characteristics-of-railroad-horn-systems-final-report-july.pdf"
+ },
+ {
+  "term": "Game presentation",
+  "definition": "The staff who run a venue's horn, lights, music and scoreboard.",
+  "section": "goal",
+  "source_url": "https://metro.us/exclusive-behind-the-scenes-look-inside-flyers-control-room"
+ },
+ {
+  "term": "Gjallarhorn",
+  "definition": "The large horn blown by a guest before Minnesota Vikings home games.",
+  "section": "goal",
+  "source_url": "https://www.startribune.com/article/571412602"
+ },
+ {
+  "term": "Goal horn",
+  "definition": "A loud horn sounded in a rink when the home team scores.",
+  "section": "goal",
+  "source_url": "https://www.cbc.ca/news/canada/edmonton/hockey-horns-nhl-edmonton-1.4851991"
+ },
+ {
+  "term": "Goal light",
+  "definition": "The red lamp behind a hockey net that signals a goal.",
+  "section": "goal",
+  "source_url": "https://media.nhl.com/site/asset/public/ext/2024-25/2024-25Rules.pdf"
+ },
+ {
+  "term": "Grade crossing",
+  "definition": "A place where a road crosses railroad tracks at the same level.",
+  "section": "train",
+  "source_url": "https://railroads.dot.gov/railroad-safety/divisions/crossing-safety-and-trespass-prevention/train-horn-rulequiet-zones"
+ },
+ {
+  "term": "Green light",
+  "definition": "The lamp behind an NHL net that marks the end of a period; no goal can count while it is lit.",
+  "section": "goal",
+  "source_url": "https://media.nhl.com/site/asset/public/ext/2024-25/2024-25Rules.pdf"
+ },
+ {
+  "term": "Harbour Symphony",
+  "definition": "A concert played on the horns of ships docked in St. John's, Newfoundland, first given in 1983.",
+  "section": "now",
+  "source_url": "https://thecanadianencyclopedia.ca/en/article/sound-symposium-emc"
+ },
+ {
+  "term": "Harmonics",
+  "definition": "Fainter tones at whole-number multiples of the fundamental that give a horn its color.",
+  "section": "how",
+  "source_url": "https://libraryarchives.metro.net:443/DPGTL/usdot/1993-safety-of-highway-railroad-crossings-study-of-acoustic-characteristics-of-railroad-horn-systems-final-report-july.pdf"
+ },
+ {
+  "term": "Hooter",
+  "definition": "A British word for a works whistle or horn that marks shifts.",
+  "section": "history",
+  "source_url": "https://nrmfriends.org.uk/post/noisy-neighbours"
+ },
+ {
+  "term": "Horagai",
+  "definition": "The Japanese conch trumpet, blown by priests, mountain ascetics and army signalers.",
+  "section": "history",
+  "source_url": "https://collections.penn.museum/collections/object/109791"
+ },
+ {
+  "term": "Imbomu",
+  "definition": "The horn made and blown by members of South Africa's Nazareth Baptist (Shembe) Church.",
+  "section": "crowd",
+  "source_url": "https://www.iol.co.za/news/south-africa/we-invented-vuvuzelas-in-1910-says-church-213817"
+ },
+ {
+  "term": "K5LA",
+  "definition": "A five-bell Nathan locomotive horn tuned to a B major sixth chord.",
+  "section": "train",
+  "source_url": "https://trains.com/?p=39344"
+ },
+ {
+  "term": "Kahlenberg T-3",
+  "definition": "A brass air horn model; the one in Utica is listed at 142 hertz.",
+  "section": "goal",
+  "source_url": "https://www.uticacomets.com/news/detail/ring-in-the-new-year-with-a-history-of-the-comets-goal-horn"
+ },
+ {
+  "term": "Kakaki",
+  "definition": "A long Hausa trumpet that signals royal or noble rank.",
+  "section": "history",
+  "source_url": "https://www.horniman.ac.uk/object/36.64/"
+ },
+ {
+  "term": "Klaxon",
+  "definition": "A brand of diaphragm horn driven by electricity or a hand crank, named from the Greek klazo.",
+  "section": "history",
+  "source_url": "https://www.thehenryford.org/collections/explore/artifact/349546"
+ },
+ {
+  "term": "Lick wood",
+  "definition": "Jamaican patois for hitting wood, a sign of excitement at a dance.",
+  "section": "dj",
+  "source_url": "https://www.dub-stuy.com/wheel-it-up-history-of-the-rewind/"
+ },
+ {
+  "term": "Lur",
+  "definition": "A curved metal horn of Bronze Age Denmark.",
+  "section": "history",
+  "source_url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-bronze-age/the-lurs-of-the-bronze-age/the-lurs-and-their-music"
+ },
+ {
+  "term": "Matraca",
+  "definition": "A wooden ratchet that clatters when spun, common at Mexican soccer matches.",
+  "section": "crowd",
+  "source_url": "https://krdo.com/news/2026/06/08/from-the-wave-to-ole-ole-ole-mexicos-world-cup-soccer-traditions-explained/"
+ },
+ {
+  "term": "Montage parody",
+  "definition": "A joke version of an esports highlight reel, stuffed with effects that sometimes include air horns.",
+  "section": "now",
+  "source_url": "https://knowyourmeme.com/memes/montage-parodies"
+ },
+ {
+  "term": "MRASS",
+  "definition": "Mariner Radio Activated Sound Signal, a fog signal that a boater switches on by marine radio.",
+  "section": "ship",
+  "source_url": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/244a015"
+ },
+ {
+  "term": "NJD SE-1",
+  "definition": "A British siren box from New Junktion Discotheques of St Helens, widely thought to be the first to catch on in the UK.",
+  "section": "dj",
+  "source_url": "https://musicradar.com/music-tech/recording/i-cant-really-say-why-it-caught-on-but-if-people-think-something-sounds-good-theyll-use-it-a-brief-history-of-the-dub-siren"
+ },
+ {
+  "term": "Notch filter",
+  "definition": "An audio filter that removes a narrow band of frequencies, such as a vuvuzela's note.",
+  "section": "crowd",
+  "source_url": "https://www.qmul.ac.uk/news/latest-news/2010/se/trumping-the-trumpets-how-audio-engineering-helps-tone-down-vuvuzela-disruption.html"
+ },
+ {
+  "term": "Oendan",
+  "definition": "Organized cheering squads at Japanese baseball games, with trumpets and drums.",
+  "section": "crowd",
+  "source_url": "https://www.mlb.com/news/japan-baseball-cheer-squads-oendan-history"
+ },
+ {
+  "term": "Oliphant",
+  "definition": "A hunting horn made from an elephant tusk.",
+  "section": "history",
+  "source_url": "https://metmuseum.org/art/collection/search/446987"
+ },
+ {
+  "term": "Post horn",
+  "definition": "A coiled brass horn used by mail coach drivers to announce themselves, and now a postal symbol.",
+  "section": "basics",
+  "source_url": "https://brandenburg.museum-digital.de/pdf/object/44652.pdf?lang=en"
+ },
+ {
+  "term": "Pressure horn",
+  "definition": "A loud, multi-stage vehicle horn restricted by regulators in South Asia.",
+  "section": "car",
+  "source_url": "https://www.dawn.com/news/20717/pressure-horns-to-be-banned-from-march-15"
+ },
+ {
+  "term": "Prolonged blast",
+  "definition": "A blast of four to six seconds in the ships' rules.",
+  "section": "ship",
+  "source_url": "https://www.navcen.uscg.gov/node/584"
+ },
+ {
+  "term": "Propellant",
+  "definition": "The liquefied gas that turns to vapor and drives a canned horn.",
+  "section": "crowd",
+  "source_url": "https://patents.google.com/patent/US2840032"
+ },
+ {
+  "term": "Pull-up",
+  "definition": "A call to the selector to stop a record and start it again.",
+  "section": "dj",
+  "source_url": "https://past.jamaica-gleaner.com/article/entertainment/20160403/pull-it-father-and-son"
+ },
+ {
+  "term": "Punishing Signal",
+  "definition": "A Mumbai traffic light, tried in 2019, that restarted its red when honking reached 85 decibels.",
+  "section": "car",
+  "source_url": "https://amp.cnn.com/cnn/2020/02/05/india/mumbai-traffic-lights-tests-scli-intl"
+ },
+ {
+  "term": "Pututu",
+  "definition": "A shell horn of the Andes; 21 intact ones have been dug up at Chavín de Huántar, Peru.",
+  "section": "history",
+  "source_url": "https://ccrma.stanford.edu/groups/chavin/pututus.html"
+ },
+ {
+  "term": "Quiet zone",
+  "definition": "A stretch of US track where trains do not routinely sound horns at the crossings.",
+  "section": "train",
+  "source_url": "https://railroads.dot.gov/railroad-safety/divisions/crossing-safety-and-trespass-prevention/train-horn-rulequiet-zones"
+ },
+ {
+  "term": "Recommended exposure limit",
+  "definition": "NIOSH's advised ceiling for noise at work: 85 dBA averaged over eight hours.",
+  "section": "basics",
+  "source_url": "https://www.cdc.gov/niosh/noise/prevent/understand.html"
+ },
+ {
+  "term": "Refraction",
+  "definition": "The bending of sound as it crosses air of different temperature or wind speed.",
+  "section": "how",
+  "source_url": "https://www.nature.com/articles/009513a0.pdf"
+ },
+ {
+  "term": "Rewind",
+  "definition": "Spinning a record back to the start because the crowd wants it again; grime calls it a reload.",
+  "section": "dj",
+  "source_url": "https://medium.com/cuepoint/wheel-it-up-history-of-the-rewind-21fdcff243d9"
+ },
+ {
+  "term": "Rim-blow wheel",
+  "definition": "A steering wheel whose rim is squeezed to sound the horn.",
+  "section": "car",
+  "source_url": "https://jalopnik.com/this-steering-wheel-found-on-many-american-cars-had-an-1829911911"
+ },
+ {
+  "term": "Rule 14(l)",
+  "definition": "The Canadian operating rule for the long, long, short, long crossing signal.",
+  "section": "train",
+  "source_url": "https://tc.canada.ca/en/rail-transportation/rules/2024-2025/canadian-rail-operating-rules/signals-general"
+ },
+ {
+  "term": "Selector",
+  "definition": "The person on a sound system who chooses and plays the records.",
+  "section": "dj",
+  "source_url": "https://atlasobscura.com/articles/airhorn-pop-reggae-hiphop-music-history"
+ },
+ {
+  "term": "Shankha",
+  "definition": "The Indian conch trumpet, an attribute of the god Vishnu.",
+  "section": "history",
+  "source_url": "https://collections.penn.museum/collections/object/267170"
+ },
+ {
+  "term": "Shofar",
+  "definition": "A ram's or antelope's horn sounded at Rosh Hashanah.",
+  "section": "history",
+  "source_url": "https://www.opb.org/article/2026/09/11/how-shofars-became-the-spiritual-soundtrack-of-rosh-hashanah/"
+ },
+ {
+  "term": "Short blast",
+  "definition": "A blast of about one second in the ships' rules.",
+  "section": "ship",
+  "source_url": "https://www.navcen.uscg.gov/node/584"
+ },
+ {
+  "term": "Siren",
+  "definition": "A device that makes its note by interrupting a stream of air or steam, usually with a spinning perforated disk.",
+  "section": "basics",
+  "source_url": "https://www.dictionary.com/browse/siren"
+ },
+ {
+  "term": "Siren (Australian football)",
+  "definition": "The timekeeper's signal that starts and ends each quarter.",
+  "section": "goal",
+  "source_url": "https://play.afl/sites/default/files/2026-02/Laws%20of%20Australian%20Football%202026.pdf"
+ },
+ {
+  "term": "SP-6",
+  "definition": "Serato's built-in sample player, with four banks of six sounds.",
+  "section": "dj",
+  "source_url": "https://serato.com/latest/blog/18493/learn-sp-6-sample-player"
+ },
+ {
+  "term": "Steam whistle",
+  "definition": "A signal with no moving parts that sounds when steam is blown through it.",
+  "section": "basics",
+  "source_url": "https://www.steamlocomotive.com/appliances/whistle.php"
+ },
+ {
+  "term": "Telolet",
+  "definition": "An Indonesian musical bus horn played from a console of six to 12 buttons.",
+  "section": "now",
+  "source_url": "https://norient.com/luigi-monteanni/viral-horn-global-village?topic=172"
+ },
+ {
+  "term": "Temperature inversion",
+  "definition": "Warm air lying over cooler air, often on a clear night, which bends sound back toward the ground.",
+  "section": "how",
+  "source_url": "https://www.nap.edu/read/25226/chapter/3"
+ },
+ {
+  "term": "Teruah",
+  "definition": "The broken, staccato shofar blast.",
+  "section": "history",
+  "source_url": "https://www.opb.org/article/2026/09/11/how-shofars-became-the-spiritual-soundtrack-of-rosh-hashanah/"
+ },
+ {
+  "term": "Throat",
+  "definition": "The narrow end of a horn, where the diaphragm sits.",
+  "section": "how",
+  "source_url": "https://patents.google.com/patent/US3670690A/en"
+ },
+ {
+  "term": "Vuvuzela",
+  "definition": "A plastic one-note horn blown by football fans, made famous by South Africa.",
+  "section": "crowd",
+  "source_url": "https://www.smithsonianmag.com/travel/vuvuzela-the-buzz-of-the-world-cup-416350/"
+ },
+ {
+  "term": "Wayside horn",
+  "definition": "A stationary horn at a crossing, aimed at road traffic, that stands in for the train's own.",
+  "section": "train",
+  "source_url": "https://www.law.cornell.edu/cfr/text/49/appendix-E_to_part_222"
+ },
+ {
+  "term": "Whistle (ship)",
+  "definition": "The rulebook word for a ship's horn, whatever makes the sound.",
+  "section": "ship",
+  "source_url": "https://www.navcen.uscg.gov/node/584"
+ },
+ {
+  "term": "Whistle board",
+  "definition": "A British trackside sign telling the driver to sound the horn for a crossing ahead.",
+  "section": "train",
+  "source_url": "https://www.networkrail.co.uk/wp-content/uploads/2019/06/FAQs-for-Night-Time-Quiet-Period-NTQP.pdf"
+ },
+ {
+  "term": "Yard of tin",
+  "definition": "Nickname for the straight horn carried on British coaches.",
+  "section": "history",
+  "source_url": "https://collections.ed.ac.uk/mimed/record/18073"
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "q": "How loud is an air horn?",
+  "a": "Canned gas horns in one magazine test measured 105 to 124 dB at 1 meter. A five-chime locomotive horn measured 114.2 dB(A) at 100 feet in a 1993 federal study.",
+  "section": "basics"
+ },
+ {
+  "q": "Can an air horn damage your hearing?",
+  "a": "Yes. CDC material warns that an air horn can cause immediate harm, and advises using one only outdoors, away from people and with ear protection.",
+  "section": "basics"
+ },
+ {
+  "q": "What is the difference between a horn and a siren?",
+  "a": "Most signal horns use a vibrating diaphragm at the end of a flared tube. A siren interrupts a stream of air or steam, usually with a spinning perforated disk.",
+  "section": "basics"
+ },
+ {
+  "q": "What does the postal horn emoji mean?",
+  "a": "It shows a post horn, the coiled brass horn mail coaches used to announce themselves. Unicode added it in 2010.",
+  "section": "basics"
+ },
+ {
+  "q": "How does an air horn work?",
+  "a": "Compressed air pushes a diaphragm off its seat, a puff escapes into the tube, and the diaphragm snaps back. The cycle repeats hundreds of times a second, and the length of the tube mostly sets the note.",
+  "section": "how"
+ },
+ {
+  "q": "Why does a train horn change pitch as it passes?",
+  "a": "Sound waves bunch up ahead of a moving horn and stretch out behind it. A 150 Hz horn at about 78 mph is heard at 167 Hz approaching and 136 Hz leaving.",
+  "section": "how"
+ },
+ {
+  "q": "Does fog muffle sound?",
+  "a": "Very little. Wind and temperature layers bend sound and matter far more than the fog itself.",
+  "section": "how"
+ },
+ {
+  "q": "Why does a train horn play a chord?",
+  "a": "It is several horns sounded together, each with its own note. American locomotives have usually carried three or five.",
+  "section": "how"
+ }
+]

@@ -1,0 +1,104 @@
+[
+ {
+  "term": "Grade crossing",
+  "definition": "A place where a road crosses railroad tracks at the same level.",
+  "section": "train",
+  "source_url": "https://railroads.dot.gov/railroad-safety/divisions/crossing-safety-and-trespass-prevention/train-horn-rulequiet-zones"
+ },
+ {
+  "term": "Quiet zone",
+  "definition": "A stretch of US track where trains do not routinely sound horns at the crossings.",
+  "section": "train",
+  "source_url": "https://railroads.dot.gov/railroad-safety/divisions/crossing-safety-and-trespass-prevention/train-horn-rulequiet-zones"
+ },
+ {
+  "term": "Wayside horn",
+  "definition": "A stationary horn at a crossing, aimed at road traffic, that stands in for the train's own.",
+  "section": "train",
+  "source_url": "https://www.law.cornell.edu/cfr/text/49/appendix-E_to_part_222"
+ },
+ {
+  "term": "Whistle board",
+  "definition": "A British trackside sign telling the driver to sound the horn for a crossing ahead.",
+  "section": "train",
+  "source_url": "https://www.networkrail.co.uk/wp-content/uploads/2019/06/FAQs-for-Night-Time-Quiet-Period-NTQP.pdf"
+ },
+ {
+  "term": "K5LA",
+  "definition": "A five-bell Nathan locomotive horn tuned to a B major sixth chord.",
+  "section": "train",
+  "source_url": "https://trains.com/?p=39344"
+ },
+ {
+  "term": "Four-quadrant gates",
+  "definition": "Crossing gates on both sides of the road in both directions, closing off every lane.",
+  "section": "train",
+  "source_url": "https://www.gao.gov/assets/gao-18-97.pdf"
+ },
+ {
+  "term": "Rule 14(l)",
+  "definition": "The Canadian operating rule for the long, long, short, long crossing signal.",
+  "section": "train",
+  "source_url": "https://tc.canada.ca/en/rail-transportation/rules/2024-2025/canadian-rail-operating-rules/signals-general"
+ },
+ {
+  "term": "Whistle (ship)",
+  "definition": "The rulebook word for a ship's horn, whatever makes the sound.",
+  "section": "ship",
+  "source_url": "https://www.navcen.uscg.gov/node/584"
+ },
+ {
+  "term": "Short blast",
+  "definition": "A blast of about one second in the ships' rules.",
+  "section": "ship",
+  "source_url": "https://www.navcen.uscg.gov/node/584"
+ },
+ {
+  "term": "Prolonged blast",
+  "definition": "A blast of four to six seconds in the ships' rules.",
+  "section": "ship",
+  "source_url": "https://www.navcen.uscg.gov/node/584"
+ },
+ {
+  "term": "COLREGs",
+  "definition": "The international regulations for preventing collisions at sea.",
+  "section": "ship",
+  "source_url": "https://www.navcen.uscg.gov/node/584"
+ },
+ {
+  "term": "Annex III",
+  "definition": "The part of the collision rules that sets pitch and strength for ships' horns.",
+  "section": "ship",
+  "source_url": "https://www.ecfr.gov/current/title-33/chapter-I/subchapter-E/part-86"
+ },
+ {
+  "term": "CEVNI",
+  "definition": "The European code of rules and signals for inland waterways.",
+  "section": "ship",
+  "source_url": "https://ls-fts.unog.ch/sites/default/files/Traduction/Transports_Documents/Navigation%20interieure/CEVNI_Rev.5_EN.pdf"
+ },
+ {
+  "term": "Diaphone",
+  "definition": "A foghorn using a slotted piston that chops compressed air, often ending on a low grunt.",
+  "section": "ship",
+  "source_url": "https://patents.google.com/patent/US1175656"
+ },
+ {
+  "term": "Daboll trumpet",
+  "definition": "An early American fog signal blown with compressed air; Celadon Daboll patented his fog alarm in 1860.",
+  "section": "ship",
+  "source_url": "https://patents.google.com/patent/US28837A"
+ },
+ {
+  "term": "MRASS",
+  "definition": "Mariner Radio Activated Sound Signal, a fog signal that a boater switches on by marine radio.",
+  "section": "ship",
+  "source_url": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/244a015"
+ },
+ {
+  "term": "Drawbridge signal",
+  "definition": "One prolonged and one short blast, the usual US request for a bridge to open.",
+  "section": "ship",
+  "source_url": "https://www.law.cornell.edu/cfr/text/33/117.15"
+ }
+]

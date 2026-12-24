@@ -1,0 +1,64 @@
+# The Horn: air horns, train horns, foghorns, goal horns and the DJ airhorn
+
+> An independent, cited guide to horns: where the DJ air horn came from, how NHL goal horns started on a yacht, why trains blow long-long-short-long, what ship signals mean, how horns work, the vuvuzela, the Klaxon and Foghorn Requiem.
+
+Independent cited field guide, 23,822 words, 393 sources, updated December 2026. Independent. Not affiliated with any maker, team, league, railroad, venue or artist. General information. At sea and at crossings, follow the official rules.
+
+## Sections
+- [One note, very loud](https://horn.cold.fyi/basics/): A signal horn turns air, steam or electricity into one loud, steady note that means pay attention. The word began on an animal's head, moved to the instrument made from it, and by 1901 meant the warning signal on a car. A car horn at 5 meters is about 105 dB, so the thing that saves your skin can also cost you hearing.
+- [Air, a diaphragm and a bell](https://horn.cold.fyi/how/): Compressed air lifts a thin metal disk off its seat, escapes, and lets the disk snap shut again, hundreds of times a second. The length of the tube mostly sets the note and the flare hands it to the open air. After that, wind and temperature decide who hears it.
+- [From a shell to a Klaxon](https://horn.cold.fyi/history/): People have been buzzing their lips into shells, tusks, wood and bronze for about 18,000 years, mostly to be noticed by someone too far away to shout at. The motor age swapped lungs for bulbs, exhaust gas and electric motors. Then the Klaxon, pushed hard by advertising, went to the trenches as a gas alarm and never quite recovered.
+- [Bwaap bwaap bwaaaap](https://horn.cold.fyi/dj/): The DJ air horn comes from Jamaican dances, where the crowd blew real horns at a record it loved and the selector answered by playing it again. New York radio turned that noise into a stuttering button around 2001, chiefly through Cipha Sounds at Hot 97. From there it went onto mixtapes, into DJ software and out to raves, EDM and carnival.
+- [The loudest second in hockey](https://horn.cold.fyi/goal/): The NHL goal horn goes back to Chicago Stadium in 1973, where Blackhawks owner Bill Wirtz wanted the sound of his yacht in his rink. Kahlenberg of Two Rivers, Wisconsin, a marine horn maker, sold him the yacht's horn and went on to supply much of the league. Today's rinks mix ship horns, train horns, truck horns, recordings and one replica cannon, each set off by a person with a finger on a button and an eye on the referee.
+- [Long, long, short, long](https://horn.cold.fyi/train/): A US train sounds two long blasts, a short and a long because federal rules require it at public road crossings, starting 15 to 20 seconds out and holding until the engine is on the road. The chord behind it comes largely from a Canadian steam-whistle builder who wanted diesels to sound like trains again. Take the sound away and somebody has to add something else at the crossing, from a median to a horn on a pole.
+- [I am turning to port](https://horn.cold.fyi/ship/): Ships speak in a small international code: one short blast for a turn to starboard, two for port, three for engines astern, five or more for alarm. In fog they repeat a long blast at least every two minutes so others know they are there. The great shore foghorns that answered them have mostly gone quiet, replaced by satellites, small electric horns and signals a boater switches on by radio.
+- [The horn on the wheel](https://horn.cold.fyi/car/): The law gives a car horn one job, to warn somebody of danger, and drivers have given it a dozen others. The familiar US and European sound is two notes at once. Cities from New York to Kathmandu have tried signs, fines and even a traffic light that punishes honking, and the honking has mostly outlasted them.
+- [Everybody brought one](https://horn.cold.fyi/crowd/): The vuvuzela is a plastic one-note horn that South African football made famous; a fan and a church each claim to have started it, and a South African company turned it into a business. At the 2010 World Cup FIFA defended it; by the 2026 tournament it was banned from all 16 stadiums, along with air horns and whistles. It is a hard thing to sit in front of: a vuvuzela measured 113 dBA at 2 meters, a level NIOSH says nobody should take for more than 45 seconds a day.
+- [Everybody's got one now](https://horn.cold.fyi/now/): By December 2026 the horn is a phone app, a chat-room button, a movie cliche and a concert instrument. Composers have written for taxi horns, car horns and whole harbors. Meanwhile some foghorns now wait to be asked, and some ballparks and cities have told horn blowers to stop.
+
+## Tools and data
+- Famous horns: ships, trains, rinks, roads, shells and sound systems: https://horn.cold.fyi/horns/ (data https://horn.cold.fyi/horns.json)
+- What the blasts mean: horn signals at sea, on the rails, in sport and at work: https://horn.cold.fyi/signals/ (data https://horn.cold.fyi/signals.json)
+- https://horn.cold.fyi/sections.json, https://horn.cold.fyi/sources.json, https://horn.cold.fyi/timeline.json
+- Everything on one page: https://horn.cold.fyi/all/
+
+## Sister guides
+- https://deepdive.cold.fyi/ - Deepdive: every deep dive in one pool
+- https://mirrorball.cold.fyi/ - The Mirror Ball: how mirror balls work
+- https://banned.cold.fyi/ - Banned in Boston: strange Massachusetts laws, checked
+- https://laugh.cold.fyi/ - The Laugh: how laugh tracks and audiences work
+- https://countdown.cold.fyi/ - The Countdown: why we count backward
+- https://jingle.cold.fyi/ - The Jingle: how radio jingles work
+- https://truck.cold.fyi/ - The Truck: how ice cream truck music works
+- https://testcard.cold.fyi/ - The Test Card: what TV showed when nothing was on
+- https://chime.cold.fyi/ - The Chime: how short sounds work
+- https://library.cold.fyi/ - The Library: how library music works
+- https://hold.cold.fyi/ - The Hold: how hold music works
+- https://mic.cold.fyi/ - The Mic: how microphones work
+- https://fog.cold.fyi/ - The Fog: how stage fog and haze work
+- https://alarm.cold.fyi/ - The Alarm: how cities raise the alarm
+- https://rider.cold.fyi/ - The Rider: what's really in an artist rider
+- https://screen.cold.fyi/ - The Screen: how screens and show visuals work
+- https://tape.cold.fyi/ - The Tape: how magnetic tape works
+- https://neon.cold.fyi/ - The Neon: how signs light up the world
+- https://merch.cold.fyi/ - The Merch: the band t-shirt economy
+- https://split.cold.fyi/ - The Split: how a song gets paid
+- https://flyer.cold.fyi/ - The Flyer: gig posters and party flyers
+- https://stack.cold.fyi/ - The Stack: how sound systems work
+- https://run.cold.fyi/ - The Run: how touring works
+- https://exit.cold.fyi/ - The Exit: the American highway exit and the strip mall
+- https://finale.cold.fyi/ - The Finale: how fireworks work
+- https://beam.cold.fyi/ - The Beam: how lasers work
+- https://noise.cold.fyi/ - The Noise: every sound in a city
+- https://wristband.cold.fyi/ - The Wristband: how music festivals work
+- https://showfile.cold.fyi/ - The Show File: how a dance music show is made
+- https://flip.cold.fyi/ - The Flip: how sampling works
+- https://groove.cold.fyi/ - The Groove: how a vinyl record is made
+- https://radiowheel.cold.fyi/ - The Radio Wheel: every GTA radio station, song and talk show
+- https://polo.cold.fyi/ - Polo: how Coachella works
+- https://lastcall.cold.fyi/ - Last Call: how nightlife works
+- https://tickets.cold.fyi/ - The Ticket: how a concert ticket gets from artist to fan
+- https://airwaves.cold.fyi/ - The Airwaves: every radio signal over a city
+- https://streetcode.cold.fyi/ - Street Code: every mark on the street
+- https://works.cold.fyi/ - How a City Works: the systems under every street
+- https://penamnesty.cold.fyi/ - The Pens Went Away: pharma swag

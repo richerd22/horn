@@ -1,0 +1,122 @@
+[
+ {
+  "q": "What was the oldest known horn mistaken for when it was dug up in 1931?",
+  "options": [
+   "A ceremonial cup",
+   "A lamp",
+   "A fossil",
+   "A necklace"
+  ],
+  "answer": 0,
+  "why": "Its broken tip was put down to an accident. It had been knocked off on purpose.",
+  "section": "history"
+ },
+ {
+  "q": "Where did the Blackhawks' owner find the sound for his rink?",
+  "options": [
+   "A fire station",
+   "His yacht",
+   "A locomotive yard",
+   "A lighthouse"
+  ],
+  "answer": 1,
+  "why": "Bill Wirtz bought the horn from Kahlenberg, a marine horn maker in Wisconsin.",
+  "section": "goal"
+ },
+ {
+  "q": "At a Jamaican dance, what was a horn blast asking for?",
+  "options": [
+   "Quiet",
+   "A new DJ",
+   "The record again",
+   "More bass"
+  ],
+  "answer": 2,
+  "why": "The selector answers by rewinding the tune.",
+  "section": "dj"
+ },
+ {
+  "q": "What mostly sets the pitch of an air horn?",
+  "options": [
+   "The air pressure",
+   "The paint",
+   "The size of the button",
+   "The length of the tube"
+  ],
+  "answer": 3,
+  "why": "A longer column of air gives a lower note.",
+  "section": "how"
+ },
+ {
+  "q": "Which job took the Klaxon to the trenches in the First World War?",
+  "options": [
+   "Warning of gas",
+   "Calling lunch",
+   "Signaling retreat",
+   "Scaring horses"
+  ],
+  "answer": 0,
+  "why": "A hand-cranked version did it.",
+  "section": "history"
+ },
+ {
+  "q": "How did the New York Islanders' 2015 Brooklyn horn go down?",
+  "options": [
+   "It won an award",
+   "Fans complained at once",
+   "Nobody could hear it",
+   "It broke on opening night"
+  ],
+  "answer": 1,
+  "why": "It was modeled on a subway train. The old Coliseum horn was promised back by October 1.",
+  "section": "goal"
+ },
+ {
+  "q": "What did Gershwin's circled letters for the taxi horns probably mean?",
+  "options": [
+   "Musical notes",
+   "Street names",
+   "Which horn to squeeze",
+   "The driver's initials"
+  ],
+  "answer": 2,
+  "why": "Orchestras have been reading them as notes since at least 1945.",
+  "section": "now"
+ },
+ {
+  "q": "What do ship rules call the horn?",
+  "options": [
+   "A trumpet",
+   "A siren",
+   "A hooter",
+   "A whistle"
+  ],
+  "answer": 3,
+  "why": "The rules say whistle whatever is making the noise.",
+  "section": "basics"
+ },
+ {
+  "q": "What does Columbus fire after a goal?",
+  "options": [
+   "A replica cannon",
+   "A flare",
+   "A T-shirt gun",
+   "A steam whistle"
+  ],
+  "answer": 0,
+  "why": "It's a reproduction of an 1857 Napoleon, a 12-pounder.",
+  "section": "goal"
+ },
+ {
+  "q": "How do you read the score of a Harbour Symphony?",
+  "options": [
+   "Upside down",
+   "One box per second, one dot per blast",
+   "By the tide",
+   "From the flags"
+  ],
+  "answer": 1,
+  "why": "Nobody on the ships needs to read music.",
+  "section": "now"
+ }
+]

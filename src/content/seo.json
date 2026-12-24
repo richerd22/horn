@@ -1,0 +1,70 @@
+{
+ "title": "The Horn: air horns, train horns, foghorns, goal horns and the DJ airhorn",
+ "description": "An independent, cited guide to horns: where the DJ air horn came from, how NHL goal horns started on a yacht, why trains blow long-long-short-long, what ship signals mean, how horns work, the vuvuzela, the Klaxon and Foghorn Requiem.",
+ "paths": [
+  {
+   "who": "Hits the button",
+   "title": "The booth",
+   "blurb": "Jamaican dances, Hot 97 and when to leave it alone.",
+   "slugs": [
+    "dj",
+    "now"
+   ]
+  },
+  {
+   "who": "Sits in the stands",
+   "title": "The rink",
+   "blurb": "Goal horns, cannons, vuvuzelas and what gets confiscated.",
+   "slugs": [
+    "goal",
+    "crowd"
+   ]
+  },
+  {
+   "who": "Hears it at 2 a.m.",
+   "title": "The crossing",
+   "blurb": "Train signals, ship signals and the law on honking.",
+   "slugs": [
+    "train",
+    "ship",
+    "car"
+   ]
+  },
+  {
+   "who": "Wants to know why",
+   "title": "The workshop",
+   "blurb": "Diaphragms, flares, chords and an 18,000-year-old shell.",
+   "slugs": [
+    "how",
+    "basics",
+    "history"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where does the DJ air horn sound come from?",
+   "a": "Jamaican dancehall. Crowds blew real horns when they wanted a record played again, and New York radio, chiefly Cipha Sounds at Hot 97 around 2001, turned it into a layered sample."
+  },
+  {
+   "q": "Why do NHL teams have goal horns?",
+   "a": "Chicago started it in 1973. Blackhawks owner Bill Wirtz liked the horn on his yacht and wanted the sound in Chicago Stadium."
+  },
+  {
+   "q": "Why do trains blow long, long, short, long?",
+   "a": "US federal rules set that pattern for public road crossings. It starts 15 to 20 seconds before the crossing and is held until the engine is on the road."
+  },
+  {
+   "q": "How loud is an air horn?",
+   "a": "Pocket gas horns are sold at about 112 dB at 10 feet. A large ship's horn is rated at 144 dB at 1 meter."
+  },
+  {
+   "q": "How does an air horn work?",
+   "a": "Compressed air lifts a metal diaphragm off its seat, escapes down the tube and lets the disk snap shut, hundreds of times a second. The length of the tube mostly sets the note."
+  },
+  {
+   "q": "What is the oldest horn?",
+   "a": "The strongest candidate is a conch shell from the Marsoulas cave in France, dated to about 18,000 years ago."
+  }
+ ]
+}

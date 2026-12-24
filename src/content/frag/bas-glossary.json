@@ -1,0 +1,92 @@
+[
+ {
+  "term": "Diaphragm",
+  "definition": "The thin disk in a horn that vibrates against the narrow end of the tube, driven by compressed air or an electromagnet.",
+  "section": "how",
+  "source_url": "https://patents.google.com/patent/US2884892A/en"
+ },
+ {
+  "term": "Bell",
+  "definition": "The flared open end of a horn, which helps sound pass from the tube into the open air.",
+  "section": "how",
+  "source_url": "https://phys.unsw.edu.au/jw/brassacoustics.html"
+ },
+ {
+  "term": "Throat",
+  "definition": "The narrow end of a horn, where the diaphragm sits.",
+  "section": "how",
+  "source_url": "https://patents.google.com/patent/US3670690A/en"
+ },
+ {
+  "term": "Fundamental",
+  "definition": "The lowest frequency in a horn's note, which the harmonics are multiples of.",
+  "section": "how",
+  "source_url": "https://libraryarchives.metro.net:443/DPGTL/usdot/1993-safety-of-highway-railroad-crossings-study-of-acoustic-characteristics-of-railroad-horn-systems-final-report-july.pdf"
+ },
+ {
+  "term": "Harmonics",
+  "definition": "Fainter tones at whole-number multiples of the fundamental that give a horn its color.",
+  "section": "how",
+  "source_url": "https://libraryarchives.metro.net:443/DPGTL/usdot/1993-safety-of-highway-railroad-crossings-study-of-acoustic-characteristics-of-railroad-horn-systems-final-report-july.pdf"
+ },
+ {
+  "term": "Chime",
+  "definition": "Railroad word for each single horn in a multi-horn cluster.",
+  "section": "how",
+  "source_url": "https://libraryarchives.metro.net:443/DPGTL/usdot/1993-safety-of-highway-railroad-crossings-study-of-acoustic-characteristics-of-railroad-horn-systems-final-report-july.pdf"
+ },
+ {
+  "term": "Acoustic impedance",
+  "definition": "A medium's density multiplied by its speed of sound; a mismatch keeps sound from passing between a source and its surroundings.",
+  "section": "how",
+  "source_url": "https://acousticstoday.org/7-the-world-through-sound-acoustic-impedance/"
+ },
+ {
+  "term": "Doppler effect",
+  "definition": "The higher pitch heard while a sound source approaches and the lower pitch heard while it moves away.",
+  "section": "how",
+  "source_url": "https://hyperphysics.gsu.edu/hbase/Sound/dopp.html"
+ },
+ {
+  "term": "Refraction",
+  "definition": "The bending of sound as it crosses air of different temperature or wind speed.",
+  "section": "how",
+  "source_url": "https://www.nature.com/articles/009513a0.pdf"
+ },
+ {
+  "term": "Temperature inversion",
+  "definition": "Warm air lying over cooler air, often on a clear night, which bends sound back toward the ground.",
+  "section": "how",
+  "source_url": "https://www.nap.edu/read/25226/chapter/3"
+ },
+ {
+  "term": "Acoustic cloud",
+  "definition": "John Tyndall's name for invisible patches of uneven air that he believed blocked sound on clear days.",
+  "section": "how",
+  "source_url": "https://gutenberg.org/files/54969/54969-h/54969-h.htm"
+ },
+ {
+  "term": "Siren",
+  "definition": "A device that makes its note by interrupting a stream of air or steam, usually with a spinning perforated disk.",
+  "section": "basics",
+  "source_url": "https://www.dictionary.com/browse/siren"
+ },
+ {
+  "term": "Steam whistle",
+  "definition": "A signal with no moving parts that sounds when steam is blown through it.",
+  "section": "basics",
+  "source_url": "https://www.steamlocomotive.com/appliances/whistle.php"
+ },
+ {
+  "term": "Post horn",
+  "definition": "A coiled brass horn used by mail coach drivers to announce themselves, and now a postal symbol.",
+  "section": "basics",
+  "source_url": "https://brandenburg.museum-digital.de/pdf/object/44652.pdf?lang=en"
+ },
+ {
+  "term": "Recommended exposure limit",
+  "definition": "NIOSH's advised ceiling for noise at work: 85 dBA averaged over eight hours.",
+  "section": "basics",
+  "source_url": "https://www.cdc.gov/niosh/noise/prevent/understand.html"
+ }
+]

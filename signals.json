@@ -1,0 +1,434 @@
+[
+ {
+  "signal": "One prolonged note",
+  "where": "Golf championships",
+  "meaning": "Stop play at once because of imminent danger such as lightning",
+  "rule": "Rules of Golf, Rule 5.7b(1)",
+  "detail": "No player may make another stroke until play resumes.",
+  "source_url": "https://www.usga.org/rules-hub/2019-rules-notebook--amateur-championships/evacuation-suspending-resuming-play.html",
+  "group": "In sport"
+ },
+ {
+  "signal": "Three consecutive notes",
+  "where": "Golf championships",
+  "meaning": "Normal suspension, for example for darkness or an unplayable course",
+  "rule": "Rules of Golf, Rule 5.7b(2)",
+  "detail": "Players may stop or finish the hole they are on.",
+  "source_url": "https://www.usga.org/rules-hub/2019-rules-notebook--amateur-championships/evacuation-suspending-resuming-play.html",
+  "group": "In sport"
+ },
+ {
+  "signal": "Two short notes",
+  "where": "Golf championships",
+  "meaning": "Play resumes",
+  "rule": "Rules of Golf, Rule 5.7b",
+  "detail": "The signals are given by air horn.",
+  "source_url": "https://www.usga.org/rules-hub/2019-rules-notebook--amateur-championships/evacuation-suspending-resuming-play.html",
+  "group": "In sport"
+ },
+ {
+  "signal": "One long sound",
+  "where": "Sailboat race start",
+  "meaning": "One minute to the start",
+  "rule": "Racing Rules of Sailing 2025-2028, Rule 26",
+  "detail": "Single sounds also mark the warning, preparatory and starting signals.",
+  "source_url": "https://svensksegling.se/om-oss/dokumentbanken/904-rrs-2025-2028-final.pdf",
+  "group": "In sport"
+ },
+ {
+  "signal": "Two sounds with the First Substitute flag",
+  "where": "Sailboat race start",
+  "meaning": "General recall: the whole fleet comes back",
+  "rule": "Racing Rules of Sailing 2025-2028, Rule 29.2",
+  "detail": "An individual recall gets one sound and flag X.",
+  "source_url": "https://svensksegling.se/om-oss/dokumentbanken/904-rrs-2025-2028-final.pdf",
+  "group": "In sport"
+ },
+ {
+  "signal": "Three sounds with flag N",
+  "where": "Sailboat racing",
+  "meaning": "The race is abandoned",
+  "rule": "Racing Rules of Sailing 2025-2028, Rules 27.3 and 32.3",
+  "detail": "These are race signals, separate from the navigation rules at sea.",
+  "source_url": "https://svensksegling.se/om-oss/dokumentbanken/904-rrs-2025-2028-final.pdf",
+  "group": "In sport"
+ },
+ {
+  "signal": "Automatic sound device",
+  "where": "NHL ice hockey",
+  "meaning": "End of the period",
+  "rule": "NHL Official Rules 2024-25, Rule 4.1",
+  "detail": "A green light behind the net marks the same moment; no goal can be scored while it shows.",
+  "source_url": "https://media.nhl.com/site/asset/public/ext/2024-25/2024-25Rules.pdf",
+  "group": "In sport"
+ },
+ {
+  "signal": "Siren sounded twice",
+  "where": "Australian football",
+  "meaning": "Two minutes to the scheduled start of the quarter",
+  "rule": "Laws of Australian Football 2026, Law 10.3",
+  "detail": "One more siren follows a minute before the start.",
+  "source_url": "https://play.afl/sites/default/files/2026-02/Laws%20of%20Australian%20Football%202026.pdf",
+  "group": "In sport"
+ },
+ {
+  "signal": "Siren at the end of a quarter",
+  "where": "Australian football",
+  "meaning": "The quarter ends when an umpire first hears it",
+  "rule": "Laws of Australian Football 2026, Law 10.5",
+  "detail": "The timekeeper keeps sounding it until a field umpire acknowledges.",
+  "source_url": "https://play.afl/sites/default/files/2026-02/Laws%20of%20Australian%20Football%202026.pdf",
+  "group": "In sport"
+ },
+ {
+  "signal": "Automatic final signal",
+  "where": "Handball",
+  "meaning": "End of playing time",
+  "rule": "IHF Rules of the Game, Rules 2:3 and 2:4",
+  "detail": "A free throw or 7-meter throw under way at the signal is retaken.",
+  "source_url": "https://www.ihf.info/sites/default/files/2022-03/09A%20-%20Rules%20of%20the%20Game_Indoor%20Handball_E.pdf",
+  "group": "In sport"
+ },
+ {
+  "signal": "Double horn",
+  "where": "US high school boys lacrosse",
+  "meaning": "The timer's table wants the officials' attention",
+  "rule": "NFHS Boys Lacrosse Official Timer Guidelines (no rule number given)",
+  "detail": "Used only during a dead ball.",
+  "source_url": "https://assets.nfhs.org/umbraco/media/7213508/nfhs-boys-lacrosse-official-timer-guidelines.pdf",
+  "group": "In sport"
+ },
+ {
+  "signal": "Short whistles, then one long whistle",
+  "where": "Swimming",
+  "meaning": "Get ready, then take your positions",
+  "rule": "World Aquatics Competition Regulations (January 1, 2024), Part Two, Article 2.1.5",
+  "detail": "The starter's signal follows once every swimmer is still.",
+  "source_url": "https://resources.fina.org/fina/document/2024/03/19/e27c972a-b19d-4289-997e-427718461f82/Competition-Regulations-version-1st-January-2024-.pdf",
+  "group": "In sport"
+ },
+ {
+  "signal": "One short blast",
+  "where": "International waters",
+  "meaning": "I am altering my course to starboard",
+  "rule": "COLREGs, Rule 34(a)",
+  "detail": "A short blast lasts about one second. Given by a power-driven vessel under way, to another in sight.",
+  "source_url": "https://www.navcen.uscg.gov/node/584",
+  "group": "At sea"
+ },
+ {
+  "signal": "Two short blasts",
+  "where": "International waters",
+  "meaning": "I am altering my course to port",
+  "rule": "COLREGs, Rule 34(a)",
+  "detail": "May be backed up with two flashes of light.",
+  "source_url": "https://www.navcen.uscg.gov/node/584",
+  "group": "At sea"
+ },
+ {
+  "signal": "Three short blasts",
+  "where": "International waters",
+  "meaning": "I am operating astern propulsion",
+  "rule": "COLREGs, Rule 34(a)",
+  "detail": "Describes the engines, whatever the hull is still doing.",
+  "source_url": "https://www.navcen.uscg.gov/node/584",
+  "group": "At sea"
+ },
+ {
+  "signal": "Five or more short, rapid blasts",
+  "where": "International waters",
+  "meaning": "Doubt about the other vessel's intentions, or whether it is doing enough to avoid a collision",
+  "rule": "COLREGs, Rule 34(d)",
+  "detail": "May be backed up with at least five quick flashes of light.",
+  "source_url": "https://www.navcen.uscg.gov/node/584",
+  "group": "At sea"
+ },
+ {
+  "signal": "One prolonged blast",
+  "where": "Bends and blind spots in a channel",
+  "meaning": "Vessel nearing a bend or an obstructed stretch",
+  "rule": "COLREGs, Rule 34(e)",
+  "detail": "An approaching vessel that hears it answers with the same.",
+  "source_url": "https://www.navcen.uscg.gov/node/584",
+  "group": "At sea"
+ },
+ {
+  "signal": "Two prolonged, one short",
+  "where": "Narrow channels",
+  "meaning": "I intend to overtake you on your starboard side",
+  "rule": "COLREGs, Rule 34(c)",
+  "detail": "The vessel ahead agrees with prolonged, short, prolonged, short, or signals doubt.",
+  "source_url": "https://www.navcen.uscg.gov/node/584",
+  "group": "At sea"
+ },
+ {
+  "signal": "Two prolonged, two short",
+  "where": "Narrow channels",
+  "meaning": "I intend to overtake you on your port side",
+  "rule": "COLREGs, Rule 34(c)",
+  "detail": "A prolonged blast lasts four to six seconds.",
+  "source_url": "https://www.navcen.uscg.gov/node/584",
+  "group": "At sea"
+ },
+ {
+  "signal": "One short blast",
+  "where": "US inland waters",
+  "meaning": "I intend to leave you on my port side",
+  "rule": "33 CFR 83.34(a)",
+  "detail": "For power-driven vessels meeting or crossing within half a mile of each other. The other vessel repeats it to agree.",
+  "source_url": "https://www.law.cornell.edu/cfr/text/33/83.34",
+  "group": "At sea"
+ },
+ {
+  "signal": "One prolonged blast every 2 minutes or less",
+  "where": "Fog or other poor visibility",
+  "meaning": "Power-driven vessel making way",
+  "rule": "33 CFR 83.35(a)",
+  "detail": "US text of Rule 35.",
+  "source_url": "https://www.ecfr.gov/current/title-33/chapter-I/subchapter-E/part-83/subpart-D/section-83.35",
+  "group": "At sea"
+ },
+ {
+  "signal": "Two prolonged blasts every 2 minutes or less",
+  "where": "Fog or other poor visibility",
+  "meaning": "Power-driven vessel under way but stopped",
+  "rule": "33 CFR 83.35(b)",
+  "detail": "About 2 seconds between the two blasts.",
+  "source_url": "https://www.ecfr.gov/current/title-33/chapter-I/subchapter-E/part-83/subpart-D/section-83.35",
+  "group": "At sea"
+ },
+ {
+  "signal": "One prolonged, two short every 2 minutes or less",
+  "where": "Fog or other poor visibility",
+  "meaning": "Vessel sailing, fishing, towing or pushing, restricted in its ability to maneuver, or not under command",
+  "rule": "33 CFR 83.35(c)",
+  "detail": "One signal for all vessels that have trouble keeping clear.",
+  "source_url": "https://www.ecfr.gov/current/title-33/chapter-I/subchapter-E/part-83/subpart-D/section-83.35",
+  "group": "At sea"
+ },
+ {
+  "signal": "Rapid bell for about 5 seconds each minute",
+  "where": "At anchor in poor visibility",
+  "meaning": "Vessel at anchor",
+  "rule": "33 CFR 83.35(g)",
+  "detail": "Vessels of 100 m or more add a gong aft.",
+  "source_url": "https://www.ecfr.gov/current/title-33/chapter-I/subchapter-E/part-83/subpart-D/section-83.35",
+  "group": "At sea"
+ },
+ {
+  "signal": "Continuous sounding of a fog signal",
+  "where": "At sea",
+  "meaning": "Distress",
+  "rule": "COLREGs, Annex IV, 1(b)",
+  "detail": "Not to be used for anything except distress.",
+  "source_url": "https://www.navcen.uscg.gov/node/584",
+  "group": "At sea"
+ },
+ {
+  "signal": "One prolonged, one short",
+  "where": "US drawbridges",
+  "meaning": "Vessel asks for the bridge to open",
+  "rule": "33 CFR 117.15(b)(3)",
+  "detail": "The short blast follows within 3 seconds. The tender repeats the signal within 30 seconds if the draw can open at once.",
+  "source_url": "https://www.law.cornell.edu/cfr/text/33/117.15",
+  "group": "At sea"
+ },
+ {
+  "signal": "Five short, rapid blasts",
+  "where": "US drawbridges",
+  "meaning": "The bridge cannot open at once, or is open and must close promptly",
+  "rule": "33 CFR 117.15(b)(5)",
+  "detail": "Repeated until the vessel acknowledges.",
+  "source_url": "https://www.law.cornell.edu/cfr/text/33/117.15",
+  "group": "At sea"
+ },
+ {
+  "signal": "Prolonged, short, prolonged, short",
+  "where": "Aerial Lift Bridge, Duluth, Minnesota",
+  "meaning": "Vessel asks for the bridge to open",
+  "rule": "33 CFR 117.661",
+  "detail": "A local signal for the ship canal.",
+  "source_url": "https://www.law.cornell.edu/cfr/text/33/117.661",
+  "group": "At sea"
+ },
+ {
+  "signal": "Four short blasts",
+  "where": "European inland waterways",
+  "meaning": "I am unable to maneuver",
+  "rule": "CEVNI, Annex 6, section A",
+  "detail": "Not part of the ordinary set used at sea.",
+  "source_url": "https://ls-fts.unog.ch/sites/default/files/Traduction/Transports_Documents/Navigation%20interieure/CEVNI_Rev.5_EN.pdf",
+  "group": "At sea"
+ },
+ {
+  "signal": "Repeated long blasts",
+  "where": "European inland waterways",
+  "meaning": "Distress",
+  "rule": "CEVNI, Annex 6, section A, and Article 4.04",
+  "detail": "A long blast lasts about four seconds.",
+  "source_url": "https://ls-fts.unog.ch/sites/default/files/Traduction/Transports_Documents/Navigation%20interieure/CEVNI_Rev.5_EN.pdf",
+  "group": "At sea"
+ },
+ {
+  "signal": "One long, one short",
+  "where": "European inland waterways",
+  "meaning": "I am going to turn to starboard",
+  "rule": "CEVNI, Article 6.13 and Annex 6, section D",
+  "detail": "One long and two short is the version for port.",
+  "source_url": "https://ls-fts.unog.ch/sites/default/files/Traduction/Transports_Documents/Navigation%20interieure/CEVNI_Rev.5_EN.pdf",
+  "group": "At sea"
+ },
+ {
+  "signal": "One prolonged blast",
+  "where": "Berths at Newcastle Harbour, Australia",
+  "meaning": "Communication with the tugs has failed; tugs to stop what they are doing and steady the ship",
+  "rule": "Port Authority of NSW notice HMI 18-010E",
+  "detail": "Sounded by the ship when the pilot cannot reach the tugs.",
+  "source_url": "https://www.portauthoritynsw.com.au/media/3806/hmi-18-010e-newcastle-harbour-tug-loss-of-communications-warning-sig.pdf",
+  "group": "At sea"
+ },
+ {
+  "signal": "Two long, one short, one long",
+  "where": "US public crossings",
+  "meaning": "Train approaching",
+  "rule": "49 CFR 222.21(a)",
+  "detail": "Starts 15 to 20 seconds ahead and repeats or stretches until the locomotive occupies the crossing.",
+  "source_url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-II/part-222/subpart-B",
+  "group": "On the rails"
+ },
+ {
+  "signal": "Two long, one short, one long",
+  "where": "Canadian public crossings",
+  "meaning": "Train approaching",
+  "rule": "Canadian Rail Operating Rules, Rule 14(l)",
+  "detail": "At the whistle post, a quarter mile out, above 44 mph; at 44 mph or less, timed to give 20 seconds of warning.",
+  "source_url": "https://tc.canada.ca/en/rail-transportation/rules/2024-2025/canadian-rail-operating-rules/signals-general",
+  "group": "On the rails"
+ },
+ {
+  "signal": "Six short sounds",
+  "where": "Canadian railways",
+  "meaning": "Fire on or near the right of way",
+  "rule": "Canadian Rail Operating Rules, Rule 14(e)",
+  "detail": "Addressed to track crews.",
+  "source_url": "https://tc.canada.ca/en/rail-transportation/rules/2024-2025/canadian-rail-operating-rules/signals-general",
+  "group": "On the rails"
+ },
+ {
+  "signal": "Succession of short sounds",
+  "where": "Canadian railways",
+  "meaning": "Alarm for people or animals on or near the track",
+  "rule": "Canadian Rail Operating Rules, Rule 14(f)",
+  "detail": "No fixed count.",
+  "source_url": "https://tc.canada.ca/en/rail-transportation/rules/2024-2025/canadian-rail-operating-rules/signals-general",
+  "group": "On the rails"
+ },
+ {
+  "signal": "One long blast",
+  "where": "British railways",
+  "meaning": "Urgent warning of immediate danger",
+  "rule": "Rule Book GERT8000-TW1, section 48.3b",
+  "detail": "A continuous series of long blasts means a train in distress.",
+  "source_url": "https://vgcgroup.co.uk/wp-content/uploads/2026/06/RB-Module-TW1-Preparation-and-movement-of-trains-Issue-22-June-2026.pdf",
+  "group": "On the rails"
+ },
+ {
+  "signal": "Low tone",
+  "where": "British whistle boards",
+  "meaning": "Train passing a whistle board",
+  "rule": "Rule Book GERT8000-TW1, section 48.3d",
+  "detail": "Only between 0600 and 2359, except in an emergency or when anyone is on or near the line.",
+  "source_url": "https://vgcgroup.co.uk/wp-content/uploads/2026/06/RB-Module-TW1-Preparation-and-movement-of-trains-Issue-22-June-2026.pdf",
+  "group": "On the rails"
+ },
+ {
+  "signal": "Whistle sounded repeatedly",
+  "where": "Sydney Trains network",
+  "meaning": "Stop immediately",
+  "rule": "Network Rule NTR 408",
+  "detail": "The same rule requires a whistle approaching level crossings unless signs say otherwise.",
+  "source_url": "https://railsafe.org.au/__data/assets/pdf_file/0018/54252/NTR-408-Using-whistles-V4.1.pdf",
+  "group": "On the rails"
+ },
+ {
+  "signal": "Continuous long whistle",
+  "where": "India, dedicated freight corridors",
+  "meaning": "Approaching a level crossing, tunnel, curve or other hazard",
+  "rule": "DFCCIL General Rules 2018, Rule 192(2)",
+  "detail": "The same sound has several other uses.",
+  "source_url": "https://dfccil.com/images/uploads/img/DFCCIL_GR_OUQS.pdf",
+  "group": "On the rails"
+ },
+ {
+  "signal": "1-minute series of long blasts",
+  "where": "US construction blasting",
+  "meaning": "Warning: 5 minutes to the blast signal",
+  "rule": "29 CFR 1926.909, Table U-1",
+  "detail": "First of three signals.",
+  "source_url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.909",
+  "group": "At work"
+ },
+ {
+  "signal": "Series of short blasts",
+  "where": "US construction blasting",
+  "meaning": "Blast signal: 1 minute to the shot",
+  "rule": "29 CFR 1926.909, Table U-1",
+  "detail": "Second of three signals.",
+  "source_url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.909",
+  "group": "At work"
+ },
+ {
+  "signal": "One prolonged blast",
+  "where": "US construction blasting",
+  "meaning": "All clear",
+  "rule": "29 CFR 1926.909, Table U-1",
+  "detail": "Given only after the blast area has been inspected.",
+  "source_url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.909",
+  "group": "At work"
+ },
+ {
+  "signal": "Horn at cross aisles",
+  "where": "US workplaces with forklifts",
+  "meaning": "Truck coming where the view is blocked",
+  "rule": "29 CFR 1910.178(n)(4)",
+  "detail": "The driver must slow down as well.",
+  "source_url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.178",
+  "group": "At work"
+ },
+ {
+  "signal": "Audible warning before starting or moving",
+  "where": "US surface metal and nonmetal mines",
+  "meaning": "Crusher starting or mobile equipment about to move",
+  "rule": "30 CFR 56.14200",
+  "detail": "Must be heard above the surrounding noise, or another effective method used to warn everyone exposed.",
+  "source_url": "https://codes.findlaw.com/cfr/title-30-mineral-resources/cfr-sect-30-56-14200/",
+  "group": "At work"
+ },
+ {
+  "signal": "Warning device on a moving crane",
+  "where": "California workplaces",
+  "meaning": "Overhead crane starting to travel, or its load or hook nearing people",
+  "rule": "California Code of Regulations, Title 8, section 4889(b)",
+  "detail": "A crane with a broken device is out of use unless a spotter covers it.",
+  "source_url": "https://dir.ca.gov/Title8/4889.html",
+  "group": "At work"
+ },
+ {
+  "signal": "One bell",
+  "where": "Arizona mine hoists",
+  "meaning": "Stop at once if moving",
+  "rule": "Arizona Revised Statutes 27-359",
+  "detail": "Also used to hoist muck, after a preliminary signal. Two bells lower, three raise.",
+  "source_url": "https://www.azleg.gov/ars/27/00359.htm",
+  "group": "At work"
+ },
+ {
+  "signal": "Posted hoist signal code",
+  "where": "US underground metal and nonmetal mines",
+  "meaning": "Each mine's own standard code for the shaft",
+  "rule": "30 CFR 57.19093 and 57.19094",
+  "detail": "Moving the conveyance on a one-bell signal is prohibited.",
+  "source_url": "https://www.ecfr.gov/current/title-30/chapter-I/subchapter-K/part-57/subpart-R/subject-group-ECFRecc1e82c33085f8",
+  "group": "At work"
+ }
+]

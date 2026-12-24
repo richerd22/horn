@@ -1,0 +1,992 @@
+[
+ {
+  "name": "Beavertail horse-powered trumpet",
+  "place": "Jamestown, Rhode Island",
+  "year": "1851",
+  "kind": "Air",
+  "detail": "A horse on a treadmill pumped the air for a Daboll trumpet.",
+  "source_url": "https://www.beavertaillight.org/?p=1527"
+ },
+ {
+  "name": "Royal Bavarian post horn",
+  "place": "Museum Alte Posthalterei, Beelitz, Germany",
+  "year": "1856",
+  "kind": "Natural",
+  "detail": "A brass horn with two coils. Mail coach drivers used it to announce arrival and had to master set signals.",
+  "source_url": "https://brandenburg.museum-digital.de/pdf/object/44652.pdf?lang=en"
+ },
+ {
+  "name": "Daboll fog alarm",
+  "place": "New London, Connecticut",
+  "year": "1860",
+  "kind": "Air",
+  "detail": "Patent for a whistle or trumpet blown by compressed air from a tank, timed by a cam.",
+  "source_url": "https://patents.google.com/patent/US28837A"
+ },
+ {
+  "name": "Swindon railway works hooter",
+  "place": "Swindon, England",
+  "year": "1860s to 1986",
+  "kind": "Steam",
+  "sound": "Said to be heard 12 to 15 miles away in the right conditions",
+  "detail": "Marked shift times; also announced war on August 4, 1914.",
+  "source_url": "https://nrmfriends.org.uk/post/noisy-neighbours"
+ },
+ {
+  "name": "New London Daboll trumpet",
+  "place": "New London Harbor, Connecticut",
+  "year": "1874",
+  "detail": "Ran for 553 hours in 1875; fog signal discontinued in 1911.",
+  "source_url": "https://www.history.uscg.mil/Browse-by-Topic/Assets/Land/All/Article/1968928/new-london-harbor-lighthouse/"
+ },
+ {
+  "name": "Point Bonita steam siren",
+  "place": "Marin County, California",
+  "year": "1874",
+  "kind": "Steam",
+  "detail": "Followed a cannon and a bell at the same station.",
+  "source_url": "https://www.nps.gov/places/000/how-frequently-does-the-fog-horn-blow.htm"
+ },
+ {
+  "name": "Ailsa Craig foghorns",
+  "place": "Firth of Clyde, Scotland",
+  "year": "1883-1886",
+  "kind": "Air",
+  "detail": "Two horns with gas-engine compressors, at up to 75 psi. Replaced in November 1966.",
+  "source_url": "https://canmore.org.uk/site/157548"
+ },
+ {
+  "name": "Brass bulb horn",
+  "place": "Henry Ford Museum, Michigan",
+  "year": "1895 to 1915",
+  "kind": "Hand",
+  "detail": "Brass and rubber horn, 17.5 inches long.",
+  "source_url": "https://www.thehenryford.org/collections/explore/artifact/44400"
+ },
+ {
+  "name": "Ivory hunting horn (oliphant)",
+  "place": "Attributed to India",
+  "year": "18th century",
+  "kind": "Natural",
+  "detail": "Carved tusk with gilded silver mounts, 48 1/2 inches along the curve.",
+  "source_url": "https://metmuseum.org/art/collection/search/446987"
+ },
+ {
+  "name": "Akohen",
+  "place": "Court of Benin, Nigeria",
+  "year": "18th to 19th century",
+  "kind": "Natural",
+  "detail": "Side-blown ivory trumpet, 46 3/4 inches long, by the Igbesanmwa carvers' guild.",
+  "source_url": "https://www.metmuseum.org/art/collection/search/316573"
+ },
+ {
+  "name": "Daimler Kimberley horn and bulb",
+  "place": "Science Museum Group, UK",
+  "year": "1901",
+  "kind": "Hand",
+  "detail": "Horn and bulb from a 4 1/2 hp Daimler.",
+  "source_url": "https://collection.sciencemuseumgroup.org.uk/objects/co26419"
+ },
+ {
+  "name": "Pointe-au-Père diaphone",
+  "place": "Quebec, St. Lawrence River",
+  "year": "1904",
+  "kind": "Air",
+  "detail": "Followed cannon, explosives and a siren; electronic from 1972.",
+  "source_url": "https://pc.gc.ca/lhn-nhs/qc/pointeaupere/culture/Histoire-history/corne-de-brume-fog-horn"
+ },
+ {
+  "name": "Gabriel horn",
+  "place": "Cleveland, Ohio",
+  "year": "1905",
+  "kind": "Air",
+  "sound": "Several pitches from pipes of different lengths",
+  "detail": "Blown by exhaust gas; worked by a foot lever or a steering-wheel button.",
+  "source_url": "https://collection.ingenium.ca/en/id/1971.0442.001"
+ },
+ {
+  "name": "Volier & Fils horn",
+  "place": "Paris, France",
+  "year": "1905 to 1910",
+  "kind": "Hand",
+  "detail": "Brass and rubber horn marked Dragon, sold in the US through Hartford, Connecticut.",
+  "source_url": "https://www.thehenryford.org/collections/explore/artifact/71291"
+ },
+ {
+  "name": "Sumburgh Head foghorn",
+  "place": "Shetland, Scotland",
+  "year": "1906",
+  "kind": "Air",
+  "sound": "A 7-second blast every 90 seconds; said to be heard up to 20 miles away in poor visibility",
+  "detail": "Compressed air at around 25 psi passes over a siren. Built in 1905, silent from 1987, since restored for special occasions.",
+  "source_url": "https://www.sumburghhead.com/foghorn"
+ },
+ {
+  "name": "Partridge Island diaphone",
+  "place": "Saint John, New Brunswick",
+  "year": "1906",
+  "kind": "Air",
+  "sound": "Two 2.5-second blasts every 30 seconds",
+  "detail": "The station's foghorn fell silent in 1999.",
+  "source_url": "https://lighthousefriends.com/light.asp?ID=1377"
+ },
+ {
+  "name": "Split Rock siren",
+  "place": "Minnesota, Lake Superior",
+  "year": "1910-1935",
+  "kind": "Air",
+  "sound": "2-second blast, 18 seconds silent; 5 miles",
+  "detail": "Gasoline compressors; swapped for a diaphone in 1936.",
+  "source_url": "https://www.mnhs.org/splitrock/learn/technology"
+ },
+ {
+  "name": "Titanic forward funnel whistle",
+  "place": "Recovered from the North Atlantic; sounded in St. Paul, Minnesota",
+  "year": "1912; sounded again 1999",
+  "kind": "Steam",
+  "detail": "Bronze, 750 pounds. Blown with compressed air in February 1999.",
+  "source_url": "https://copper.org/publications/newsletters/discover/1999/Ct87"
+ },
+ {
+  "name": "Symphony of Sirens",
+  "place": "Moscow, Russia",
+  "year": "1923",
+  "sound": "Factory sirens, steam whistles and barge foghorns",
+  "detail": "Arseny Avraamov's city-wide piece for the November celebrations; a 2020 study questions the legend around it.",
+  "source_url": "https://99percentinvisible.org/episode/episode-79-symphony-of-sirens-revisited/"
+ },
+ {
+  "name": "Sheringham Point diaphone",
+  "place": "Vancouver Island, British Columbia",
+  "year": "1925",
+  "kind": "Air",
+  "sound": "6 seconds, high then low; 54 seconds silent",
+  "detail": "Started by the keeper with a Lister diesel.",
+  "source_url": "https://sheringhamlighthouse.ca/?p=4463"
+ },
+ {
+  "name": "An American in Paris taxi horns",
+  "place": "Paris and New York",
+  "year": "1928",
+  "kind": "Hand",
+  "sound": "A-flat, B-flat, high D and low A on the 1929 recording; A, B, C and D by later tradition",
+  "detail": "George Gershwin bought the squeeze-bulb horns in Paris.",
+  "source_url": "https://chicagosymphony.org/inside-the-music/article/3117/honk-if-you-love-taxi-horns-how-the-cso-is-li"
+ },
+ {
+  "name": "RMS Queen Mary whistles",
+  "place": "Long Beach, California",
+  "year": "1936",
+  "kind": "Steam",
+  "detail": "Three steam whistles on the forward funnel, by a Cunard writer's account, which has one sounded daily at noon.",
+  "source_url": "https://www.chriscunard.com/queen-mary/the-whistle-of-rms-queen-mary/"
+ },
+ {
+  "name": "Queen Mary 2 heritage horn",
+  "place": "Aboard Queen Mary 2",
+  "year": "1936 horn on a modern ship",
+  "sound": "Deep bass A; 10 miles",
+  "detail": "A whistle from the first Queen Mary, refurbished and carried on the funnel.",
+  "source_url": "https://travelmole.com/news/queen-mary-2-makes-history-in-namesake-meeting"
+ },
+ {
+  "name": "Split Rock diaphone",
+  "place": "Minnesota, Lake Superior",
+  "year": "1936-1961",
+  "kind": "Air",
+  "sound": "Two-tone \"be-you\"; 5 miles",
+  "detail": "A Type F, sounded when visibility fell below about 5 miles.",
+  "source_url": "https://www.mnhs.org/splitrock/learn/technology"
+ },
+ {
+  "name": "Golden Gate Bridge south tower horns",
+  "place": "San Francisco, California",
+  "year": "1937",
+  "sound": "2-second low blast, 18 seconds silent",
+  "detail": "Two horns about 40 feet above the water, sounding as one.",
+  "source_url": "https://www.goldengate.org/bridge/history-research/bridge-features/foghorns-beacons/"
+ },
+ {
+  "name": "Golden Gate Bridge mid-span horns",
+  "place": "San Francisco, California",
+  "year": "1937; replaced 1985",
+  "kind": "Air",
+  "sound": "Two 1-second blasts at two pitches",
+  "detail": "Three horns below the roadway, run on compressed air; ships entering keep to the right of them.",
+  "source_url": "https://www.goldengate.org/bridge/history-research/bridge-features/foghorns-beacons/"
+ },
+ {
+  "name": "Leslie five-chime Supertyfon",
+  "place": "North American locomotives",
+  "year": "1951",
+  "kind": "Air",
+  "sound": "Five notes; pitches not stated",
+  "detail": "A Supertyfon S series horn with five bells of different lengths.",
+  "source_url": "https://soundtraxx.com/reference/locomotive-airhorn-history/"
+ },
+ {
+  "name": "Canned signal horn (Reeves patent)",
+  "place": "Summit, New Jersey",
+  "year": "1958",
+  "kind": "Gas can",
+  "detail": "US patent 2,840,032 for a small diaphragm horn run by a can of liquefied gas, meant for civil defense, boats, schools and mines.",
+  "source_url": "https://patents.google.com/patent/US2840032"
+ },
+ {
+  "name": "Cadillac optional horns",
+  "place": "United States",
+  "year": "1960s and 1970s",
+  "kind": "Electric",
+  "sound": "C and D, where A and F were usual",
+  "detail": "Extra-choice horn notes on some Cadillacs.",
+  "source_url": "https://www.butlereagle.com/?p=182725"
+ },
+ {
+  "name": "Heritage Horns",
+  "place": "Vancouver, Canada",
+  "year": "1967",
+  "kind": "Air",
+  "sound": "Opening of O Canada, in six seconds",
+  "detail": "Ten horns on 115 pounds of air, installed by Robert Swanson.",
+  "source_url": "https://globalnews.ca/news/2513044/who-maintains-vancouvers-10-heritage-horns"
+ },
+ {
+  "name": "Ravers Version horn",
+  "place": "Jamaica",
+  "year": "1972",
+  "kind": "Air",
+  "sound": "One blast about 3 minutes 5 seconds in",
+  "detail": "Wailers B-side on Tuff Gong; Roger Steffens says it may be the first air horn on record.",
+  "source_url": "https://daily.redbullmusicacademy.com/2013/06/in-search-of-the-air-horn"
+ },
+ {
+  "name": "Chicago Blackhawks goal horn",
+  "place": "Chicago Stadium, then United Center, Chicago",
+  "year": "1973",
+  "detail": "The team says the horn from the Blackhawks' yacht was added in 1973. The Kahlenberg family's account is that Bill Wirtz liked the yacht's horn and had one put in the rink.",
+  "source_url": "https://www.nhl.com/blackhawks/news/feature-blackhawks-pop-culture-moments-you-forgot-and-the-stadium-that-started-it-all"
+ },
+ {
+  "name": "Le Grand Macabre car horns",
+  "place": "Score published by Schott",
+  "year": "1974-1977",
+  "sound": "12 car horns; pitches not stated",
+  "detail": "Gyorgy Ligeti's preludes give three players four horns each, for hands and feet.",
+  "source_url": "https://www.schott-music.com/en/2-preludes-and-intermezzo-from-le-grand-macabre-noc303377.html"
+ },
+ {
+  "name": "Fog Tropes",
+  "place": "San Francisco, US",
+  "year": "1981",
+  "sound": "Six amplified brass players over taped maritime sounds",
+  "detail": "Ingram Marshall wrote it at the behest of John Adams.",
+  "source_url": "https://www.hollywoodbowl.com/musicdb/pieces/1802/fog-tropes-brass-version"
+ },
+ {
+  "name": "Harbour Symphony",
+  "place": "St. John's, Newfoundland, Canada",
+  "year": "1983",
+  "sound": "One-second grid; each blast is a dot",
+  "detail": "Volunteers play the horns of docked ships at 12:30 p.m. during the Sound Symposium.",
+  "source_url": "https://prd.ctvnews.ca/canada/article/love-it-or-hate-it-theres-no-escaping-this-weeks-symphony-in-the-st-johns-harbour"
+ },
+ {
+  "name": "Car horn organ",
+  "place": "US",
+  "year": "1983",
+  "kind": "Electric",
+  "sound": "25 horns played from a keyboard",
+  "detail": "Invented by Wendy Mae Chambers.",
+  "source_url": "https://jalopnik.com/how-to-build-a-car-horn-organ-part-one-the-first-part-5933404"
+ },
+ {
+  "name": "Maritime Rites",
+  "place": "US Eastern Seaboard and New Brunswick, Canada",
+  "year": "1985",
+  "sound": "Foghorns, bells, gongs and whistles",
+  "detail": "Alvin Curran's ten radio concerts, with players including Pauline Oliveros and Steve Lacy.",
+  "source_url": "https://musicweb-international.com/classrev/2010/Nov10/Curran_MaritimeRites_806252.htm"
+ },
+ {
+  "name": "Maritime Rites Philadelphia",
+  "place": "Philadelphia, US",
+  "year": "1987",
+  "sound": "Ship horns with brass and percussion on boats",
+  "detail": "Alvin Curran scored it for imported ship horns.",
+  "source_url": "https://brahms.ircam.fr/en/work/maritime-rites-philadelphia"
+ },
+ {
+  "name": "Utica Comets goal horn",
+  "place": "Utica, New York",
+  "year": "1991",
+  "kind": "Air",
+  "sound": "142 hertz",
+  "detail": "A brass Kahlenberg T-3, serial number 21483, bought by the Utica Devils Fan Club on December 10, 1991.",
+  "source_url": "https://www.uticacomets.com/news/detail/ring-in-the-new-year-with-a-history-of-the-comets-goal-horn"
+ },
+ {
+  "name": "Ottawa Senators goal horn",
+  "place": "Ottawa",
+  "year": "1992",
+  "kind": "Air",
+  "sound": "Chords in D minor",
+  "detail": "An Airchime M3H from a VIA Rail train; two of its three manifolds work.",
+  "source_url": "https://www.cbc.ca/news/canada/edmonton/hockey-horns-nhl-edmonton-1.4851991"
+ },
+ {
+  "name": "Wheel Up siren",
+  "place": "UK",
+  "year": "1994",
+  "detail": "DJ Gunshot's track made the siren a jungle fixture.",
+  "source_url": "https://musicradar.com/music-tech/recording/i-cant-really-say-why-it-caught-on-but-if-people-think-something-sounds-good-theyll-use-it-a-brief-history-of-the-dub-siren"
+ },
+ {
+  "name": "San Francisco Giants foghorn",
+  "place": "Candlestick Park, then Oracle Park, San Francisco",
+  "year": "1994",
+  "detail": "Brought in by the ownership group to sound for home runs.",
+  "source_url": "https://www.nbcsportsbayarea.com/news/ever-wonder-how-foghorn-at-giants-home-baseball-games-originated/1290006/"
+ },
+ {
+  "name": "Carolina Hurricanes goal horn",
+  "place": "Lenovo Center, Raleigh",
+  "year": "1997",
+  "detail": "A ship's horn brought from Hartford when the Whalers moved; sounded by the director of event presentation.",
+  "source_url": "https://abc11.com/post/history-behind-hurricanes-horn-hartford-whalers-moved-nc-piece-traveled-hear-every-game/19296322/"
+ },
+ {
+  "name": "Horagai (Penn Museum A726)",
+  "place": "Japan",
+  "year": "19th century",
+  "kind": "Natural",
+  "detail": "Conch trumpet of a type used by temple priests and as a samurai army signal.",
+  "source_url": "https://collections.penn.museum/collections/object/109791"
+ },
+ {
+  "name": "Śankh",
+  "place": "Kerala, India",
+  "year": "19th century",
+  "kind": "Natural",
+  "detail": "Conch shell with brass fittings and wax, carrying symbols of Shiva.",
+  "source_url": "https://www.metmuseum.org/art/collection/search/503672"
+ },
+ {
+  "name": "Minnesota Vikings Gjallarhorn",
+  "place": "Minneapolis",
+  "year": "2007",
+  "kind": "Natural",
+  "detail": "Blown by a guest before home games; one shattered in extreme cold in January 2016.",
+  "source_url": "https://www.startribune.com/article/571412602"
+ },
+ {
+  "name": "Horn Concerto",
+  "place": "Houston, Texas, US",
+  "year": "2008",
+  "detail": "Stephen Montague's piece, played by art cars at the opening of Discovery Green on April 13.",
+  "source_url": "https://glasstire.com/?p=6656"
+ },
+ {
+  "name": "Inception braam",
+  "place": "Film trailers",
+  "year": "2009-2010",
+  "sound": "Low brass blast",
+  "detail": "Mike Zarin, Zack Hemsey and Hans Zimmer give different accounts of its origin.",
+  "source_url": "https://www.hollywoodreporter.com/news/braaams-beginners-how-a-horn-793220"
+ },
+ {
+  "name": "Air Horn app",
+  "place": "App Store",
+  "year": "2010",
+  "kind": "Digital",
+  "detail": "Simpaddico's free app reached number one; it took about 188,000 downloads a day.",
+  "source_url": "https://fastcompany.com/1658868/what-happens-when-a-dumb-iphone-app-hits-the-app-lotto"
+ },
+ {
+  "name": "dannyeye2k6's air horn clip",
+  "place": "YouTube",
+  "year": "2010",
+  "kind": "Digital",
+  "detail": "Uploaded January 6, 2010; more than 889,000 views in five years.",
+  "source_url": "https://knowyourmeme.com/memes/airhorn-remixes"
+ },
+ {
+  "name": "I-Octane's crowd",
+  "place": "Montego Bay, Jamaica",
+  "year": "2011",
+  "sound": "Horns, whistles and firecrackers",
+  "detail": "Noise from an estimated 20,000 patrons at Reggae Sumfest before the singer came on.",
+  "source_url": "https://www.jamaicaobserver.com/2011/07/22/i-octane-rules-dancehall-night/"
+ },
+ {
+  "name": "Entropy Symphony, third movement",
+  "place": "Los Angeles, US",
+  "year": "2012",
+  "sound": "Drivers asked to honk along to an MP3 matched to their horn's tone",
+  "detail": "Zefrey Throwell planned it for 1,000 cars across the city.",
+  "source_url": "https://laist.com/news/kpcc-archive/l-artist-zefrey-throwell-create-car-horn-symphony"
+ },
+ {
+  "name": "Foghorn Requiem",
+  "place": "Souter Lighthouse, England",
+  "year": "2013",
+  "sound": "55 ships, three brass bands and one foghorn",
+  "detail": "Computers with GPS allowed for the time sound took to reach shore.",
+  "source_url": "https://www.guinnessworldrecords.com/world-records/498049-most-ship-horns-in-a-piece-of-music"
+ },
+ {
+  "name": "San Francisco 49ers foghorn",
+  "place": "Levi's Stadium, Santa Clara",
+  "year": "2014",
+  "kind": "Air",
+  "detail": "A Kahlenberg model for ships over 200 meters; bursts mark 90, 60 and 30 minutes to kickoff.",
+  "source_url": "https://www.levisstadium.com/?p=7915"
+ },
+ {
+  "name": "Drive-in traffic piece",
+  "place": "Austin, Texas, US",
+  "year": "2015",
+  "sound": "About 40 cars, with a trombone choir on pedicabs",
+  "detail": "Organized by the trombonist Steve Parker.",
+  "source_url": "https://www.texasstandard.org/?p=6690"
+ },
+ {
+  "name": "New York Islanders goal horn",
+  "place": "Barclays Center, Brooklyn",
+  "year": "2015",
+  "detail": "The Nassau Coliseum horn, brought back in October 2015 after fans objected to a subway-style replacement.",
+  "source_url": "https://www.cbssports.com/nhl/news/islanders-ditch-unpopular-new-goal-horn-go-back-to-coliseum-horn"
+ },
+ {
+  "name": "FRA Acoustic Warning Device",
+  "place": "Pueblo, Colorado",
+  "year": "2016",
+  "kind": "Digital",
+  "sound": "96 dBA at 100 feet",
+  "detail": "Six horn loudspeakers on a locomotive playing digital recordings of a Nathan K5LA, steered by GPS. The report came out in February 2022.",
+  "source_url": "https://railroads.dot.gov/sites/fra.dot.gov/files/2022-02/AWD%20for%20Locomotive%20Horns.pdf"
+ },
+ {
+  "name": "Om telolet om bus horns",
+  "place": "Central Java, Indonesia",
+  "year": "2016",
+  "detail": "Children's roadside signs set off a craze, and DJs sampled the horns.",
+  "source_url": "https://www.npr.org/sections/thetwo-way/2016/12/23/506713677/honk-if-you-love-memes-the-om-telolet-om-phenomenon-explained"
+ },
+ {
+  "name": "Airhorn Bot",
+  "place": "Discord",
+  "year": "2016",
+  "kind": "Digital",
+  "detail": "Sent more than 500,000 horns in its first week as a sample project.",
+  "source_url": "https://medium.com/discord-engineering/airhorn-bot-has-a-secret-identity-619ba4900367"
+ },
+ {
+  "name": "Air Horn Orchestra",
+  "place": "Raleigh, North Carolina, US",
+  "year": "2016",
+  "kind": "Air",
+  "detail": "343 demonstrators joined the last Wednesday protest against House Bill 2.",
+  "source_url": "https://abc11.com/post/final-air-horn-protest-may-have-set-a-world-record/1586678/"
+ },
+ {
+  "name": "Six air horns for Timothy Hutchings",
+  "place": "Roosevelt Island, New York, US",
+  "year": "2017",
+  "kind": "Gas can",
+  "sound": "Three horns, then three more an hour later; the first two at once",
+  "detail": "Performed across the river from the art event it belonged to, by a writer wearing earplugs.",
+  "source_url": "https://news.artnet.com/art-world/timothy-hutchings-air-horns-skowhegan-performs-1125896"
+ },
+ {
+  "name": "Vegas Golden Knights goal horn",
+  "place": "Las Vegas",
+  "year": "2017",
+  "detail": "Unveiled in November 2017, when the mascot Chance pressed the button before the planned guest could.",
+  "source_url": "https://nhl.com/news/vegas-golden-knights-goal-horn-chance-the-mascot-292935298"
+ },
+ {
+  "name": "Atlanta Falcons train horn",
+  "place": "Mercedes-Benz Stadium, Atlanta",
+  "year": "2017",
+  "kind": "Air",
+  "sound": "Five chimes",
+  "detail": "A Nathan AirChime K5LA with a push button, a remote and a pull cord for fans.",
+  "source_url": "https://hornblasters.com/pages/atlanta-falcons-stadium-train-horn-install"
+ },
+ {
+  "name": "Fog Horns",
+  "place": "Piraeus, Greece",
+  "year": "2019",
+  "sound": "Boat horns recorded with two microphones",
+  "detail": "Felix Blume's record; one side plays with the speed.",
+  "source_url": "https://felixblume.com/foghorns/"
+ },
+ {
+  "name": "Foghorn Elegy",
+  "place": "Austin, Texas, US",
+  "year": "2021",
+  "sound": "11-track soundscape recorded on brass",
+  "detail": "Steve Parker's foghorn sculptures were made from salvaged marching-band instruments.",
+  "source_url": "https://www.austinchronicle.com/arts/steve-parkers-foghorn-elegy-12141314/"
+ },
+ {
+  "name": "Seattle Kraken goal horn",
+  "place": "Climate Pledge Arena, Seattle",
+  "year": "2021",
+  "detail": "A Washington State ferry horn, installed in the opening weeks of the team's first season.",
+  "source_url": "https://nhl.com/kraken/news/seattle-kraken-game-presentation-light-show-goal-horn-327574718"
+ },
+ {
+  "name": "Detroit Red Wings goal horn",
+  "place": "Little Caesars Arena, Detroit",
+  "year": "2023",
+  "kind": "Air",
+  "detail": "Same model as the Joe Louis Arena horn. It replaced a recording used when the building opened in 2017 and runs on compressed air.",
+  "source_url": "https://ilitchnewshub.com/post/new-classic-hockeytown-goal-horn-installed-at-little-caesars-arena"
+ },
+ {
+  "name": "Utah Mammoth goal horn",
+  "place": "Delta Center, Salt Lake City",
+  "year": "2024",
+  "sound": "Four notes",
+  "detail": "A custom horn in the rafters.",
+  "source_url": "https://www.sltrib.com/sports/utah-hockey-club/2026/04/23/utah-mammoth-traditions-are/"
+ },
+ {
+  "name": "Disney Destiny horn",
+  "place": "Aboard Disney Destiny",
+  "year": "2025",
+  "kind": "Air",
+  "sound": "18 horns, one note each",
+  "detail": "Plays melodies live; air supply limits the big chords.",
+  "source_url": "https://www.techradar.com/streaming/entertainment/exclusive-why-disney-destinys-ship-horn-is-built-like-an-instrument-not-a-speaker"
+ },
+ {
+  "name": "Horn & Whistle Section",
+  "place": "Brooklyn, New York, US",
+  "year": "2026",
+  "detail": "A promoter's listing for the Labor Day carnival on Eastern Parkway, September 7.",
+  "source_url": "https://www.eventbrite.com/e/horn-whistle-section-labor-day-parade-nyc-2026eastern-parkway-carnival-tickets-1986747195343?aff=ebdssbdestsearch"
+ },
+ {
+  "name": "Toronto Maple Leafs goal horn",
+  "place": "Toronto",
+  "year": "2026",
+  "detail": "A new-sounding horn was heard on opening night of 2026-27; Calgary fans said it matched theirs.",
+  "source_url": "https://dailyhive.com/calgary/flames-fans-think-maple-leafs-stole-saddledome-goal-horn"
+ },
+ {
+  "name": "Kahlenberg KM-135-DVM-H",
+  "place": "Two Rivers, Wisconsin (maker)",
+  "kind": "Air",
+  "sound": "135 Hz; 144 dB at 1 meter",
+  "detail": "A ship's horn certified for vessels over 200 meters, rated for 75 to 580 psi.",
+  "source_url": "https://www.shipserv.com/ShipServ/pages/profiles/54216/specsheets/1060SS0619w.pdf"
+ },
+ {
+  "name": "HELLA TE20 trumpet horn",
+  "kind": "Electric",
+  "sound": "400 Hz low, 500 Hz high; 110 dB(A), plus or minus 3, at 2 meters",
+  "detail": "A car horn in which an electromagnet pulls a diaphragm and breaks its own circuit, over and over.",
+  "source_url": "https://www.hella.com/horns/assets/documents/1942_KI_TE20_TE22_HELLA_EN.pdf"
+ },
+ {
+  "name": "Falcon FSH1 signal horn",
+  "kind": "Gas can",
+  "sound": "112 dB at 10 feet",
+  "detail": "A 1-ounce pocket horn with up to 12 blasts per can. The propellant is flammable.",
+  "source_url": "https://defender.com/en_us/falcon-safety-signal-horn-1-ounce-fsh1"
+ },
+ {
+  "name": "Kakaki",
+  "place": "West Africa (Hausa)",
+  "kind": "Natural",
+  "detail": "Long trumpet that marks royal or noble rank, usually played in groups of at least four.",
+  "source_url": "https://www.horniman.ac.uk/object/36.64/"
+ },
+ {
+  "name": "Morlais Colliery klaxon",
+  "place": "Wales",
+  "kind": "Electric",
+  "detail": "Colliery klaxon that replaced a steam hooter.",
+  "source_url": "https://museum.wales/collections/online/object/ed79f619-a05a-3347-971e-6bd601f21de5?page=79"
+ },
+ {
+  "name": "Fulton automobile steam horn",
+  "place": "Milwaukee, Wisconsin",
+  "kind": "Steam",
+  "detail": "Steam whistle made for automobiles.",
+  "source_url": "https://hub.catalogit.app/museum-of-american-heritage/folder/entry/automobile-steam-horn-(whistle)"
+ },
+ {
+  "name": "Submarine diving alarm",
+  "place": "US diesel submarines",
+  "kind": "Electric",
+  "sound": "Two klaxon blasts to dive, three to surface",
+  "detail": "Electric klaxons were spread through the diesel boats, according to a submarine veterans' glossary.",
+  "source_url": "https://perch-base.org/glossary.htm"
+ },
+ {
+  "name": "Dixie horn",
+  "place": "United States",
+  "kind": "Air",
+  "sound": "11 notes from five trumpets",
+  "detail": "Musical horn known from the General Lee in The Dukes of Hazzard; the note count is one maker's version.",
+  "source_url": "https://hornblasters.com/pages/the-dixie-horn-the-sound-made-iconic-by-the-general-lee"
+ },
+ {
+  "name": "Il sorpasso horn (FIAMM 921977)",
+  "place": "Italy",
+  "kind": "Air",
+  "sound": "High volume; no level given",
+  "detail": "12-volt electro-pneumatic horn named for the 1962 film.",
+  "source_url": "https://shop.carraro.com/en/electropneumatic-horns/87-avvisatore-acustico-il-sorpasso.html"
+ },
+ {
+  "name": "NJD SE-1 dub siren",
+  "place": "St Helens, England",
+  "kind": "Electric",
+  "sound": "Synthesized; pitch and speed set by knobs",
+  "detail": "Siren box from a firm set up in 1973, widely thought to be the first to catch on in the UK.",
+  "source_url": "https://musicradar.com/music-tech/recording/i-cant-really-say-why-it-caught-on-but-if-people-think-something-sounds-good-theyll-use-it-a-brief-history-of-the-dub-siren"
+ },
+ {
+  "name": "Harbour Symphony, Toronto version",
+  "place": "Toronto, Canada",
+  "sound": "Five to six minutes",
+  "detail": "Played by smaller boats, able to move as they sounded, for the Toronto Biennial of Art; composer Raven Chacon suggested it.",
+  "source_url": "https://ca.news.yahoo.com/st-johns-harbour-symphony-floating-140000296.html"
+ },
+ {
+  "name": "Edmonton Oilers goal horn",
+  "place": "Edmonton",
+  "kind": "Air",
+  "sound": "Two-tone",
+  "detail": "A Nathan Airchime locomotive-style horn set off by a mouse click.",
+  "source_url": "https://www.cbc.ca/news/canada/edmonton/hockey-horns-nhl-edmonton-1.4851991"
+ },
+ {
+  "name": "Calgary Flames goal horn",
+  "place": "Scotiabank Saddledome, Calgary",
+  "kind": "Air",
+  "detail": "Four truck horns fed by four compressors above the scoreboard.",
+  "source_url": "https://www.cbc.ca/news/canada/edmonton/hockey-horns-nhl-edmonton-1.4851991"
+ },
+ {
+  "name": "Winnipeg Jets goal horn",
+  "place": "Winnipeg",
+  "detail": "The horn is followed by the team's goal anthem, a jet-engine whoosh and then the scorer's own song.",
+  "source_url": "https://globalnews.ca/news/9230984/jets-among-nhlers-tooting-their-own-horn-with-personalized-goal-songs"
+ },
+ {
+  "name": "Philadelphia Flyers goal horn",
+  "place": "Philadelphia",
+  "detail": "A game presentation director gives the cue; a sound operator turns a key and presses a yellow button.",
+  "source_url": "https://metro.us/exclusive-behind-the-scenes-look-inside-flyers-control-room"
+ },
+ {
+  "name": "St. Louis Blues goal horn",
+  "place": "St. Louis",
+  "detail": "The horn sounds first, then the arena organist plays, then the goal song.",
+  "source_url": "https://www.nhl.com/blues/news/blues-partner-with-the-urge-for-new-goal-song-300496464"
+ },
+ {
+  "name": "New England Patriots stadium horn",
+  "place": "Gillette Stadium, Foxborough",
+  "kind": "Air",
+  "detail": "A Kahlenberg horn, taken to Super Bowl LX in February 2026 and sounded on Seattle's third downs.",
+  "source_url": "https://www.nbc26.com/tworivers/horn-used-at-the-super-bowl-made-by-two-rivers-company-kahlenberg-industries"
+ },
+ {
+  "name": "Vuvuzela",
+  "place": "South Africa",
+  "kind": "Natural",
+  "sound": "131 dBA at the opening, 113 dBA at 2 meters",
+  "detail": "Mouth-blown stadium horn, measured in a preliminary report quoted in a 2010 South African Medical Journal study of spectators.",
+  "source_url": "https://repository.up.ac.za/bitstreams/690f95e4-711c-4e3f-8291-302265298364/download"
+ },
+ {
+  "name": "Westinghouse E2",
+  "place": "North American locomotives",
+  "kind": "Air",
+  "sound": "Single note",
+  "detail": "Westinghouse's largest bell, often mistaken for a Leslie A200.",
+  "source_url": "https://soundtraxx.com/reference/locomotive-airhorn-history/"
+ },
+ {
+  "name": "Leslie A200",
+  "place": "North American locomotives",
+  "kind": "Air",
+  "sound": "Single note, known as a \"blat\"",
+  "detail": "Made in bronze and aluminum, and fitted to some steam locomotives too.",
+  "source_url": "https://soundtraxx.com/reference/locomotive-airhorn-history/"
+ },
+ {
+  "name": "Leslie S-3L",
+  "place": "North American locomotives",
+  "kind": "Air",
+  "sound": "B, D#, A",
+  "detail": "Three-chime member of the Supertyfon family.",
+  "source_url": "https://trains.com/?p=39344"
+ },
+ {
+  "name": "Nathan K5LA",
+  "place": "North American locomotives",
+  "kind": "Air",
+  "sound": "D#, F#, G#, B, D# (B major sixth)",
+  "detail": "Five bells sounding a major chord with an added sixth.",
+  "source_url": "https://trains.com/?p=39344"
+ },
+ {
+  "name": "Marsoulas conch",
+  "place": "Marsoulas Cave, French Pyrenees",
+  "year": "About 18,000 years old",
+  "kind": "Natural",
+  "sound": "Three sounds close to C, C-sharp and D",
+  "detail": "A sea snail shell found in 1931, with its tip broken to leave a 3.5 cm opening. A horn player sounded it for researchers; CNRS published the result in 2021.",
+  "source_url": "https://www.cnrs.fr/en/ancient-seashell-resonates-after-18000-years"
+ },
+ {
+  "name": "Marsoulas shell horn",
+  "place": "Marsoulas cave, French Pyrenees",
+  "year": "About 18,000 years old",
+  "kind": "Natural",
+  "sound": "Three sounds close to C, C-sharp and D",
+  "detail": "Conch with its tip removed and an inner coil pierced; found in 1931.",
+  "source_url": "https://www.cnrs.fr/en/ancient-seashell-resonates-after-18000-years"
+ },
+ {
+  "name": "Brass automobile bulb horn",
+  "place": "Great Britain; now in The Henry Ford",
+  "year": "About 1905",
+  "kind": "Hand",
+  "detail": "Brass with a rubber bulb the driver squeezed.",
+  "source_url": "https://www.thehenryford.org/collections/explore/artifact/163156"
+ },
+ {
+  "name": "Snake-shaped bulb horn",
+  "place": "Great Britain",
+  "year": "About 1905",
+  "kind": "Hand",
+  "detail": "Brass and rubber horn, 79 inches long, shaped to hurry people out of the way.",
+  "source_url": "https://www.thehenryford.org/collections/explore/artifact/163156"
+ },
+ {
+  "name": "Klaxon automobile horn",
+  "place": "Newark, New Jersey",
+  "year": "About 1908",
+  "kind": "Electric",
+  "detail": "Built by the Lovell-McConnell Manufacturing Company. A button set an electrically operated metal diaphragm vibrating.",
+  "source_url": "https://www.thehenryford.org/collections/explore/artifact/349546?AssetId=THF152953"
+ },
+ {
+  "name": "Klaxon",
+  "place": "Newark, New Jersey",
+  "year": "About 1908",
+  "kind": "Electric",
+  "detail": "Electrically driven diaphragm horn by Lovell-McConnell, sounded with a button.",
+  "source_url": "https://www.thehenryford.org/collections/explore/artifact/349546"
+ },
+ {
+  "name": "German trench klaxon, Mont St Quentin",
+  "place": "France (made in Germany)",
+  "year": "About 1916 to 1918",
+  "kind": "Hand",
+  "sound": "A regular, sharp clacking",
+  "detail": "Hand-cranked gas alarm captured by the 20th Battalion, AIF, on August 31, 1918.",
+  "source_url": "https://www.awm.gov.au/collection/C166277"
+ },
+ {
+  "name": "German trench klaxon, Suzanne",
+  "place": "France (made in Germany)",
+  "year": "About 1916 to 1918",
+  "kind": "Hand",
+  "detail": "Geared gas alarm with a six-block disc, captured by the 39th Battalion, AIF, on August 26, 1918.",
+  "source_url": "https://www.awm.gov.au/collection/C166280?image=1"
+ },
+ {
+  "name": "Cipha Sounds' Hot 97 horn",
+  "place": "New York, US",
+  "year": "About 2001",
+  "kind": "Digital",
+  "sound": "Four blasts in rapid succession",
+  "detail": "Layered in a basic digital editor and copied onto mixtapes in the mid-2000s.",
+  "source_url": "https://daily.redbullmusicacademy.com/2013/06/in-search-of-the-air-horn"
+ },
+ {
+  "name": "Deskford carnyx",
+  "place": "Deskford, Banffshire, Scotland",
+  "year": "About AD 80 to 250; found 1816",
+  "kind": "Natural",
+  "detail": "Head of a Celtic trumpet in sheet bronze and brass, left in a peat bog.",
+  "source_url": "https://www.nms.ac.uk/explore/stories/scottish-history-and-archaeology/deskford-carnyx/"
+ },
+ {
+  "name": "Maserati musical horn kit",
+  "place": "Italy",
+  "year": "Advertised August 1969",
+  "kind": "Air",
+  "sound": "La Cucaracha",
+  "detail": "Aftermarket air horn set; other tunes were sold too.",
+  "source_url": "https://jalopnik.com/this-may-be-the-last-thing-id-ever-guess-maserati-made-1785474681"
+ },
+ {
+  "name": "Sulzberger family shofar",
+  "place": "Germany; now in the National Museum of American History",
+  "year": "Before 1838",
+  "kind": "Natural",
+  "detail": "A ram's horn with a straightened shaft and flattened mouthpiece. The shofar is blown at Rosh ha-Shanah and to close Yom Kippur.",
+  "source_url": "https://si.edu/object/shofar:nmah_1160973"
+ },
+ {
+  "name": "Brudevælte lurs",
+  "place": "Northern Zealand, Denmark",
+  "year": "Bronze Age; found 1797",
+  "kind": "Natural",
+  "detail": "Six curved metal horns found in a bog by a farmer; the mouthpieces turned up a week later.",
+  "source_url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-bronze-age/the-lurs-of-the-bronze-age/the-lurs-from-brudevaelte/"
+ },
+ {
+  "name": "East Brother Island diaphone",
+  "place": "San Francisco Bay, California",
+  "year": "Compressor from the 1920s",
+  "kind": "Air",
+  "sound": "Two-tone \"BEEE-ohhh\"",
+  "detail": "No longer a navigation signal; kept working for demonstrations.",
+  "source_url": "https://ww2.kqed.org/climatewatch/?p=21300"
+ },
+ {
+  "name": "Chemainus sawmill whistle",
+  "place": "Chemainus, British Columbia",
+  "year": "First blown May 10, 1940",
+  "kind": "Steam",
+  "sound": "Five notes forming a chord",
+  "detail": "Built by Robert Swanson, then the mill's chief engineer.",
+  "source_url": "https://nauticapedia.ca/Gallery/Airchime.php"
+ },
+ {
+  "name": "Shofar",
+  "place": "Jewish communities",
+  "year": "Hebrew Bible to the present",
+  "kind": "Natural",
+  "sound": "Blast patterns, including the staccato teruah",
+  "detail": "A ram's or antelope's horn sounded at Rosh Hashanah.",
+  "source_url": "https://www.opb.org/article/2026/09/11/how-shofars-became-the-spiritual-soundtrack-of-rosh-hashanah/"
+ },
+ {
+  "name": "Duluth diaphone",
+  "place": "Duluth, Minnesota",
+  "year": "Installed 1923; second one in full service 1995",
+  "kind": "Air",
+  "sound": "About 250 Hz, then a grunt at about 93-150 Hz",
+  "detail": "A residents' group formed in 1976 to bring the old tone back. Dismantled 2006.",
+  "source_url": "https://www.perfectduluthday.com/2024/05/01/duluthileaks-duluth-foghorn-facts/"
+ },
+ {
+  "name": "Köhler coach horn",
+  "place": "London, England",
+  "year": "Late 19th century",
+  "kind": "Natural",
+  "detail": "Coach horn of the kind nicknamed the yard of tin.",
+  "source_url": "https://collections.ed.ac.uk/mimed/record/18073"
+ },
+ {
+  "name": "Souter Lighthouse foghorn",
+  "place": "Whitburn, England",
+  "year": "Light in service 1871-1988",
+  "detail": "Siren that sounded for about three weeks after the 1918 Armistice.",
+  "source_url": "https://lighthousekeepers.co.uk/narratives/alightkeeperslife.html"
+ },
+ {
+  "name": "Nathan M5",
+  "place": "North American locomotives",
+  "year": "M series introduced 1949",
+  "kind": "Air",
+  "sound": "C#, E, G, A, C# (A dominant seventh), as first tuned",
+  "detail": "Robert Swanson design.",
+  "source_url": "https://trains.com/?p=39344"
+ },
+ {
+  "name": "Nathan K-5-LA",
+  "place": "United States",
+  "year": "Measured in a 1993 federal study",
+  "kind": "Air",
+  "sound": "311, 370, 415, 494 and 622 Hz; 114.2 dB(A) at 100 feet",
+  "detail": "A five-chime locomotive horn, about 5 dB louder to the front than to the sides.",
+  "source_url": "https://libraryarchives.metro.net:443/DPGTL/usdot/1993-safety-of-highway-railroad-crossings-study-of-acoustic-characteristics-of-railroad-horn-systems-final-report-july.pdf"
+ },
+ {
+  "name": "Tutankhamun's trumpets",
+  "place": "Tomb of Tutankhamun, Egypt",
+  "year": "Over 3,000 years old; broadcast April 16, 1939",
+  "kind": "Natural",
+  "detail": "One silver, one bronze; played on a live BBC broadcast by Bandsman James Tappern.",
+  "source_url": "https://4barsrest.com/articles/2020/1881.asp"
+ },
+ {
+  "name": "Nathan P5",
+  "place": "North American locomotives",
+  "year": "P series introduced early 1950s",
+  "kind": "Air",
+  "detail": "The castings changed around 1977.",
+  "source_url": "https://soundtraxx.com/reference/locomotive-airhorn-history/"
+ },
+ {
+  "name": "Klaxon 3",
+  "place": "Newark, New Jersey",
+  "year": "Patent dated 1910",
+  "kind": "Hand",
+  "detail": "Mechanical Klaxon, black, 9 by 5 by 7 inches.",
+  "source_url": "https://hub.catalogit.app/museum-of-american-heritage/folder/entry/mechanical-auto-horn"
+ },
+ {
+  "name": "Portland Bill diaphone",
+  "place": "Dorset, England",
+  "year": "Recorded 1993",
+  "detail": "In a keepers' association sound archive.",
+  "source_url": "https://alk.org.uk/sound-clips/"
+ },
+ {
+  "name": "Swiss alphorn",
+  "place": "Switzerland",
+  "year": "Recorded from the mid-16th century",
+  "kind": "Natural",
+  "sound": "Pitched in F-sharp/G-flat at 3.5 meters long",
+  "detail": "Herders' horn for calling cows and signaling to herders on neighboring mountains.",
+  "source_url": "https://www.myswitzerland.com/en/planning/about-switzerland/custom-and-tradition/alphorn-the-sound-of-natural-tones"
+ },
+ {
+  "name": "Electric-car warning sound (AVAS)",
+  "place": "European Union",
+  "year": "Required on all new hybrids and electric cars from July 1, 2021",
+  "kind": "Digital",
+  "sound": "No louder than a comparable combustion car",
+  "detail": "Sounds from start-up to about 20 km/h and in reverse.",
+  "source_url": "https://www.legislation.gov.uk/eur/2017/1576/data.html"
+ },
+ {
+  "name": "Mull of Galloway foghorn",
+  "place": "Mull of Galloway, Scotland",
+  "year": "Restored 2018",
+  "kind": "Air",
+  "detail": "Siren fed by three Kelvin K2 diesels; timing by an air-wound coder.",
+  "source_url": "https://mull-of-galloway.co.uk/?p=229772"
+ },
+ {
+  "name": "Chavín pututus",
+  "place": "Chavín de Huántar, Peru",
+  "year": "Site about 3,000 years old; excavated 2001 and 2018",
+  "kind": "Natural",
+  "detail": "A set of 21 intact shell horns, linked to long-distance signaling and ritual.",
+  "source_url": "https://ccrma.stanford.edu/groups/chavin/pututus.html"
+ },
+ {
+  "name": "Partridge Island steam whistle",
+  "place": "Saint John, New Brunswick",
+  "year": "Tested November 14, 1859",
+  "kind": "Steam",
+  "sound": "10 seconds a minute from 1861",
+  "detail": "Built from plans by Robert Foulis, recognized as the inventor in 1864.",
+  "source_url": "https://lighthousefriends.com/light.asp?ID=1377"
+ }
+]

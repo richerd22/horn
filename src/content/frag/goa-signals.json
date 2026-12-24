@@ -1,0 +1,110 @@
+[
+ {
+  "signal": "One prolonged note",
+  "where": "Golf championships",
+  "meaning": "Stop play at once because of imminent danger such as lightning",
+  "rule": "Rules of Golf, Rule 5.7b(1)",
+  "detail": "No player may make another stroke until play resumes.",
+  "source_url": "https://www.usga.org/rules-hub/2019-rules-notebook--amateur-championships/evacuation-suspending-resuming-play.html",
+  "group": "In sport"
+ },
+ {
+  "signal": "Three consecutive notes",
+  "where": "Golf championships",
+  "meaning": "Normal suspension, for example for darkness or an unplayable course",
+  "rule": "Rules of Golf, Rule 5.7b(2)",
+  "detail": "Players may stop or finish the hole they are on.",
+  "source_url": "https://www.usga.org/rules-hub/2019-rules-notebook--amateur-championships/evacuation-suspending-resuming-play.html",
+  "group": "In sport"
+ },
+ {
+  "signal": "Two short notes",
+  "where": "Golf championships",
+  "meaning": "Play resumes",
+  "rule": "Rules of Golf, Rule 5.7b",
+  "detail": "The signals are given by air horn.",
+  "source_url": "https://www.usga.org/rules-hub/2019-rules-notebook--amateur-championships/evacuation-suspending-resuming-play.html",
+  "group": "In sport"
+ },
+ {
+  "signal": "One long sound",
+  "where": "Sailboat race start",
+  "meaning": "One minute to the start",
+  "rule": "Racing Rules of Sailing 2025-2028, Rule 26",
+  "detail": "Single sounds also mark the warning, preparatory and starting signals.",
+  "source_url": "https://svensksegling.se/om-oss/dokumentbanken/904-rrs-2025-2028-final.pdf",
+  "group": "In sport"
+ },
+ {
+  "signal": "Two sounds with the First Substitute flag",
+  "where": "Sailboat race start",
+  "meaning": "General recall: the whole fleet comes back",
+  "rule": "Racing Rules of Sailing 2025-2028, Rule 29.2",
+  "detail": "An individual recall gets one sound and flag X.",
+  "source_url": "https://svensksegling.se/om-oss/dokumentbanken/904-rrs-2025-2028-final.pdf",
+  "group": "In sport"
+ },
+ {
+  "signal": "Three sounds with flag N",
+  "where": "Sailboat racing",
+  "meaning": "The race is abandoned",
+  "rule": "Racing Rules of Sailing 2025-2028, Rules 27.3 and 32.3",
+  "detail": "These are race signals, separate from the navigation rules at sea.",
+  "source_url": "https://svensksegling.se/om-oss/dokumentbanken/904-rrs-2025-2028-final.pdf",
+  "group": "In sport"
+ },
+ {
+  "signal": "Automatic sound device",
+  "where": "NHL ice hockey",
+  "meaning": "End of the period",
+  "rule": "NHL Official Rules 2024-25, Rule 4.1",
+  "detail": "A green light behind the net marks the same moment; no goal can be scored while it shows.",
+  "source_url": "https://media.nhl.com/site/asset/public/ext/2024-25/2024-25Rules.pdf",
+  "group": "In sport"
+ },
+ {
+  "signal": "Siren sounded twice",
+  "where": "Australian football",
+  "meaning": "Two minutes to the scheduled start of the quarter",
+  "rule": "Laws of Australian Football 2026, Law 10.3",
+  "detail": "One more siren follows a minute before the start.",
+  "source_url": "https://play.afl/sites/default/files/2026-02/Laws%20of%20Australian%20Football%202026.pdf",
+  "group": "In sport"
+ },
+ {
+  "signal": "Siren at the end of a quarter",
+  "where": "Australian football",
+  "meaning": "The quarter ends when an umpire first hears it",
+  "rule": "Laws of Australian Football 2026, Law 10.5",
+  "detail": "The timekeeper keeps sounding it until a field umpire acknowledges.",
+  "source_url": "https://play.afl/sites/default/files/2026-02/Laws%20of%20Australian%20Football%202026.pdf",
+  "group": "In sport"
+ },
+ {
+  "signal": "Automatic final signal",
+  "where": "Handball",
+  "meaning": "End of playing time",
+  "rule": "IHF Rules of the Game, Rules 2:3 and 2:4",
+  "detail": "A free throw or 7-meter throw under way at the signal is retaken.",
+  "source_url": "https://www.ihf.info/sites/default/files/2022-03/09A%20-%20Rules%20of%20the%20Game_Indoor%20Handball_E.pdf",
+  "group": "In sport"
+ },
+ {
+  "signal": "Double horn",
+  "where": "US high school boys lacrosse",
+  "meaning": "The timer's table wants the officials' attention",
+  "rule": "NFHS Boys Lacrosse Official Timer Guidelines (no rule number given)",
+  "detail": "Used only during a dead ball.",
+  "source_url": "https://assets.nfhs.org/umbraco/media/7213508/nfhs-boys-lacrosse-official-timer-guidelines.pdf",
+  "group": "In sport"
+ },
+ {
+  "signal": "Short whistles, then one long whistle",
+  "where": "Swimming",
+  "meaning": "Get ready, then take your positions",
+  "rule": "World Aquatics Competition Regulations (January 1, 2024), Part Two, Article 2.1.5",
+  "detail": "The starter's signal follows once every swimmer is still.",
+  "source_url": "https://resources.fina.org/fina/document/2024/03/19/e27c972a-b19d-4289-997e-427718461f82/Competition-Regulations-version-1st-January-2024-.pdf",
+  "group": "In sport"
+ }
+]

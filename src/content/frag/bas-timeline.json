@@ -1,0 +1,86 @@
+[
+ {
+  "date": "1712",
+  "label": "Prussia protects the post horn",
+  "detail": "A postal ordinance sets heavy fines for unauthorized use of the horn.",
+  "source_url": "https://brandenburg.museum-digital.de/pdf/object/44652.pdf?lang=en",
+  "era": "Before 1900"
+ },
+ {
+  "date": "1842",
+  "label": "Doppler describes his effect",
+  "detail": "Christian Doppler sets out how pitch shifts when a source moves.",
+  "source_url": "https://www.knmi.nl/over-het-knmi/nieuws/doppler-experiment-buys-ballot-160-jaar-geleden",
+  "era": "Before 1900"
+ },
+ {
+  "date": "1845-06-03",
+  "label": "Horn players on a train",
+  "detail": "Buys Ballot tests the Doppler effect between Utrecht and Maarssen with musicians on a train and listeners on the platforms.",
+  "source_url": "https://www.knmi.nl/over-het-knmi/nieuws/doppler-experiment-buys-ballot-160-jaar-geleden",
+  "era": "Before 1900"
+ },
+ {
+  "date": "1874-01-29",
+  "label": "Tyndall on acoustic clouds",
+  "detail": "Nature prints John Tyndall's account of fog-signal trials in which the range swung widely from day to day.",
+  "source_url": "https://www.nature.com/articles/009251a0.pdf",
+  "era": "Before 1900"
+ },
+ {
+  "date": "1874-04-30",
+  "label": "Reynolds on wind",
+  "detail": "Osborne Reynolds explains that wind lifts sound off the ground instead of destroying it.",
+  "source_url": "https://www.nature.com/articles/009513a0.pdf",
+  "era": "Before 1900"
+ },
+ {
+  "date": "1886-03-02",
+  "label": "A steam or air signal horn",
+  "detail": "Charles A. Volke of Staten Island patents a horn for steamboats, lighthouses and signal stations.",
+  "source_url": "https://patents.google.com/patent/US337098A/en",
+  "era": "Before 1900"
+ },
+ {
+  "date": "1901",
+  "label": "Cars get horns, in print",
+  "detail": "The word \"horn\" is recorded for automobile warning signals.",
+  "source_url": "https://www.etymonline.com/word/Horn",
+  "era": "1900-1949"
+ },
+ {
+  "date": "1906",
+  "label": "Sumburgh Head sounds",
+  "detail": "The Shetland foghorn goes into operation on compressed air.",
+  "source_url": "https://www.sumburghhead.com/foghorn",
+  "era": "1900-1949"
+ },
+ {
+  "date": "1934-12-18",
+  "label": "Olson's horn patent",
+  "detail": "Harry F. Olson of RCA patents an acoustic device that uses a horn to couple a diaphragm to the air.",
+  "source_url": "https://patents.google.com/patent/US1984542",
+  "era": "1900-1949"
+ },
+ {
+  "date": "1959-05-05",
+  "label": "Length sets the pitch",
+  "detail": "Robert E. Swanson's patent for Nathan ties an air horn's note to its air column.",
+  "source_url": "https://patents.google.com/patent/US2884892A/en",
+  "era": "1950-1989"
+ },
+ {
+  "date": "1972-06-20",
+  "label": "A horn on an aerosol can",
+  "detail": "A US patent describes a push-button horn run from a gas cartridge.",
+  "source_url": "https://patents.google.com/patent/US3670690A/en",
+  "era": "1950-1989"
+ },
+ {
+  "date": "2010",
+  "label": "The postal horn goes digital",
+  "detail": "Unicode version 6.0 adds U+1F4EF POSTAL HORN.",
+  "source_url": "https://codepoints.net/U+1F4EF",
+  "era": "1990-now"
+ }
+]

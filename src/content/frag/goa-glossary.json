@@ -1,0 +1,116 @@
+[
+ {
+  "term": "Goal horn",
+  "definition": "A loud horn sounded in a rink when the home team scores.",
+  "section": "goal",
+  "source_url": "https://www.cbc.ca/news/canada/edmonton/hockey-horns-nhl-edmonton-1.4851991"
+ },
+ {
+  "term": "Goal light",
+  "definition": "The red lamp behind a hockey net that signals a goal.",
+  "section": "goal",
+  "source_url": "https://media.nhl.com/site/asset/public/ext/2024-25/2024-25Rules.pdf"
+ },
+ {
+  "term": "Green light",
+  "definition": "The lamp behind an NHL net that marks the end of a period; no goal can count while it is lit.",
+  "section": "goal",
+  "source_url": "https://media.nhl.com/site/asset/public/ext/2024-25/2024-25Rules.pdf"
+ },
+ {
+  "term": "Game presentation",
+  "definition": "The staff who run a venue's horn, lights, music and scoreboard.",
+  "section": "goal",
+  "source_url": "https://metro.us/exclusive-behind-the-scenes-look-inside-flyers-control-room"
+ },
+ {
+  "term": "Kahlenberg T-3",
+  "definition": "A brass air horn model; the one in Utica is listed at 142 hertz.",
+  "section": "goal",
+  "source_url": "https://www.uticacomets.com/news/detail/ring-in-the-new-year-with-a-history-of-the-comets-goal-horn"
+ },
+ {
+  "term": "Airchime M3H",
+  "definition": "A train horn model; Ottawa's came off a VIA Rail train.",
+  "section": "goal",
+  "source_url": "https://www.cbc.ca/news/canada/edmonton/hockey-horns-nhl-edmonton-1.4851991"
+ },
+ {
+  "term": "Gjallarhorn",
+  "definition": "The large horn blown by a guest before Minnesota Vikings home games.",
+  "section": "goal",
+  "source_url": "https://www.startribune.com/article/571412602"
+ },
+ {
+  "term": "Siren (Australian football)",
+  "definition": "The timekeeper's signal that starts and ends each quarter.",
+  "section": "goal",
+  "source_url": "https://play.afl/sites/default/files/2026-02/Laws%20of%20Australian%20Football%202026.pdf"
+ },
+ {
+  "term": "Final signal",
+  "definition": "In handball, the automatic sound that ends playing time.",
+  "section": "goal",
+  "source_url": "https://www.ihf.info/sites/default/files/2022-03/09A%20-%20Rules%20of%20the%20Game_Indoor%20Handball_E.pdf"
+ },
+ {
+  "term": "Vuvuzela",
+  "definition": "A plastic one-note horn blown by football fans, made famous by South Africa.",
+  "section": "crowd",
+  "source_url": "https://www.smithsonianmag.com/travel/vuvuzela-the-buzz-of-the-world-cup-416350/"
+ },
+ {
+  "term": "Imbomu",
+  "definition": "The horn made and blown by members of South Africa's Nazareth Baptist (Shembe) Church.",
+  "section": "crowd",
+  "source_url": "https://www.iol.co.za/news/south-africa/we-invented-vuvuzelas-in-1910-says-church-213817"
+ },
+ {
+  "term": "Corneta",
+  "definition": "A plastic horn blown by soccer fans in Mexico.",
+  "section": "crowd",
+  "source_url": "https://krdo.com/news/2026/06/08/from-the-wave-to-ole-ole-ole-mexicos-world-cup-soccer-traditions-explained/"
+ },
+ {
+  "term": "Matraca",
+  "definition": "A wooden ratchet that clatters when spun, common at Mexican soccer matches.",
+  "section": "crowd",
+  "source_url": "https://krdo.com/news/2026/06/08/from-the-wave-to-ole-ole-ole-mexicos-world-cup-soccer-traditions-explained/"
+ },
+ {
+  "term": "Caxirola",
+  "definition": "A Brazilian hand shaker measured at 82 decibels at the user's ear when held upright.",
+  "section": "crowd",
+  "source_url": "https://www.uai.com.br/app/noticia/saude/2013/12/10/noticias-saude,193316/pesquisa-conclui-que-a-caxirola-nao-representa-riscos-a-audicao-instr.shtml"
+ },
+ {
+  "term": "Oendan",
+  "definition": "Organized cheering squads at Japanese baseball games, with trumpets and drums.",
+  "section": "crowd",
+  "source_url": "https://www.mlb.com/news/japan-baseball-cheer-squads-oendan-history"
+ },
+ {
+  "term": "Canned air horn",
+  "definition": "A small diaphragm horn powered by a can of liquefied gas.",
+  "section": "crowd",
+  "source_url": "https://patents.google.com/patent/US2840032"
+ },
+ {
+  "term": "Propellant",
+  "definition": "The liquefied gas that turns to vapor and drives a canned horn.",
+  "section": "crowd",
+  "source_url": "https://patents.google.com/patent/US2840032"
+ },
+ {
+  "term": "Notch filter",
+  "definition": "An audio filter that removes a narrow band of frequencies, such as a vuvuzela's note.",
+  "section": "crowd",
+  "source_url": "https://www.qmul.ac.uk/news/latest-news/2010/se/trumping-the-trumpets-how-audio-engineering-helps-tone-down-vuvuzela-disruption.html"
+ },
+ {
+  "term": "dBA",
+  "definition": "A decibel reading weighted to match human hearing; it needs a distance to mean much.",
+  "section": "crowd",
+  "source_url": "https://www.cdc.gov/niosh/bulletin/2010/vuvuzelas.html"
+ }
+]

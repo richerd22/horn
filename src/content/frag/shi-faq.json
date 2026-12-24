@@ -1,0 +1,42 @@
+[
+ {
+  "q": "Why do trains honk long, long, short, long?",
+  "a": "It is the pattern US federal rules require at public road crossings, and Canada's rules use it too. In the US it starts 15 to 20 seconds before the crossing and lasts until the engine occupies it.",
+  "section": "train"
+ },
+ {
+  "q": "Do trains blow their horns in quiet zones?",
+  "a": "Not routinely. Engineers can still sound the horn in an emergency or to meet other railroad rules.",
+  "section": "train"
+ },
+ {
+  "q": "What chord is a train horn?",
+  "a": "It varies by model. The Nathan K5LA, developed for Amtrak, plays D#, F#, G#, B and a higher D#, a B major sixth.",
+  "section": "train"
+ },
+ {
+  "q": "Can British trains sound their horns at night?",
+  "a": "Between 23:59 and 06:00 drivers skip the routine blasts at whistle boards. They still sound the horn in an emergency or when anyone is on or near the line.",
+  "section": "train"
+ },
+ {
+  "q": "What does one blast of a ship's horn mean?",
+  "a": "One short blast means the ship is altering course to starboard under the international rules. One prolonged blast can mean a blind bend or, repeated in fog, a vessel under way.",
+  "section": "ship"
+ },
+ {
+  "q": "What do five short blasts from a ship mean?",
+  "a": "At least five short, rapid blasts mean the ship does not understand what another vessel intends, or doubts it is doing enough to avoid a collision.",
+  "section": "ship"
+ },
+ {
+  "q": "Are foghorns still used?",
+  "a": "Yes, but far fewer. Some, like those on the Golden Gate Bridge, still sound in fog; many US ones start only when a boater keys a marine radio five times.",
+  "section": "ship"
+ },
+ {
+  "q": "Who invented the foghorn?",
+  "a": "Robert Foulis of Saint John, New Brunswick, was recognized in 1864 as inventor of the steam foghorn first tested there in 1859. Beavertail Lighthouse in Rhode Island dates its own steam foghorn to 1857, and Celadon Daboll patented a compressed-air fog alarm in 1860.",
+  "section": "ship"
+ }
+]

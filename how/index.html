@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Air, a diaphragm and a bell | The Horn</title><meta name="description" content="Compressed air lifts a thin metal disk off its seat, escapes, and lets the disk snap shut again, hundreds of times a second. The length of the tube mostly sets the note and the flare hands it to the open air. After that, wind and temperature decide who hears it."><link rel="canonical" href="https://horn.cold.fyi/how/"><meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0b1b3f"><meta property="og:type" content="article"><meta property="og:site_name" content="cold.fyi">
+<meta property="og:title" content="Air, a diaphragm and a bell | The Horn"><meta property="og:description" content="Compressed air lifts a thin metal disk off its seat, escapes, and lets the disk snap shut again, hundreds of times a second. The length of the tube mostly sets the note and the flare hands it to the open air. After that, wind and temperature decide who hears it."><meta property="og:url" content="https://horn.cold.fyi/how/">
+<meta property="og:image" content="https://horn.cold.fyi/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="preload" href="/fonts/bungee-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{var t=localStorage.getItem('horn-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Air, a diaphragm and a bell", "description": "Compressed air lifts a thin metal disk off its seat, escapes, and lets the disk snap shut again, hundreds of times a second. The length of the tube mostly sets the note and the flare hands it to the open air. After that, wind and temperature decide who hears it.", "url": "https://horn.cold.fyi/how/", "inLanguage": "en", "datePublished": "2026-12-24", "dateModified": "2026-12-24", "image": "https://horn.cold.fyi/og.png", "author": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "publisher": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "isPartOf": {"@type": "CreativeWork", "name": "The Horn: how horns work and what they mean", "url": "https://horn.cold.fyi/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "The Horn", "item": "https://horn.cold.fyi/"}, {"@type": "ListItem", "position": 2, "name": "Air, a diaphragm and a bell", "item": "https://horn.cold.fyi/how/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How does an air horn work?", "acceptedAnswer": {"@type": "Answer", "text": "Compressed air pushes a diaphragm off its seat, a puff escapes into the tube, and the diaphragm snaps back. The cycle repeats hundreds of times a second, and the length of the tube mostly sets the note."}}, {"@type": "Question", "name": "Why does a train horn change pitch as it passes?", "acceptedAnswer": {"@type": "Answer", "text": "Sound waves bunch up ahead of a moving horn and stretch out behind it. A 150 Hz horn at about 78 mph is heard at 167 Hz approaching and 136 Hz leaving."}}, {"@type": "Question", "name": "Does fog muffle sound?", "acceptedAnswer": {"@type": "Answer", "text": "Very little. Wind and temperature layers bend sound and matter far more than the fog itself."}}, {"@type": "Question", "name": "Why does a train horn play a chord?", "acceptedAnswer": {"@type": "Answer", "text": "It is several horns sounded together, each with its own note. American locomotives have usually carried three or five."}}]}</script><style>@font-face{font-family:'Bungee';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/bungee-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-latin-400-italic.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/source-serif-4-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-400-normal.woff2) format('woff2')}/* The Horn: a hand-painted truck tailgate - marigold, signal red and peacock blue inside black outlines, with milestones for chapter numbers. The hub's instrument is a horn you can blow and a road for the sound to travel. */
+:root{
+  color-scheme:light;
+  --bg:#ffe38a; --paper:#fff6d6; --paper2:#ffd24a; --ink:#14110a; --muted:#5a4714; --line:rgba(20,17,10,.24); --beam:#c4160f; --beam-ink:#fff8e2; --red:#c4160f; --blue:#0a45a0; --link:#0a45a0; --hl:#ffbf0f; --glow:rgba(0,0,0,0); --case:#0b1b3f; --case2:#10244f; --etch:#c9d4ea; --gold:#c4160f;
+  --f-display:"Bungee","Rubik Mono One",Impact,"Arial Black",sans-serif; --f-body:"Source Serif 4","Iowan Old Style",Georgia,serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --measure:66ch;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){color-scheme:dark;
+  --bg:#08132b; --paper:#10224a; --paper2:#1a3266; --ink:#fff3d6; --muted:#b5bfd6; --line:rgba(255,243,214,.18); --beam:#ffbf0f; --beam-ink:#14110a; --red:#ff6a55; --blue:#8fc1ff; --link:#8fc1ff; --hl:#6b4a12; --glow:rgba(255,191,15,.35); --case:#050d22; --case2:#10244f; --etch:#c9d4ea; --gold:#ffbf0f}}
+:root[data-theme="dark"]{color-scheme:dark;
+  --bg:#08132b; --paper:#10224a; --paper2:#1a3266; --ink:#fff3d6; --muted:#b5bfd6; --line:rgba(255,243,214,.18); --beam:#ffbf0f; --beam-ink:#14110a; --red:#ff6a55; --blue:#8fc1ff; --link:#8fc1ff; --hl:#6b4a12; --glow:rgba(255,191,15,.35); --case:#050d22; --case2:#10244f; --etch:#c9d4ea; --gold:#ffbf0f}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.14rem/1.62 var(--f-body)}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--beam);outline-offset:2px;border-radius:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.5rem 1rem;z-index:9}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.progress{position:fixed;top:0;left:0;height:2px;width:0;background:var(--beam);box-shadow:0 0 10px var(--glow);z-index:20}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem max(16px,env(safe-area-inset-right,0px)) .8rem max(16px,env(safe-area-inset-left,0px));
+  font:600 .74rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;background:var(--case);color:#f0e9dc;border-bottom:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.mast a{color:#f0e9dc;text-decoration:none}.mast .sep{margin:0 .5rem;color:#6d655a}.mast .nm{color:var(--beam)}
+.theme-btn{font:600 .68rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;background:transparent;color:#f0e9dc;border:1px solid rgba(230,235,238,.35);border-radius:3px;padding:.5rem .7rem;cursor:pointer}
+
+/* hero: the dome and the console */
+.hero{padding:clamp(1.5rem,5vw,3.6rem) max(16px,env(safe-area-inset-right,0px)) 2.4rem max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line);overflow:hidden}
+.hero-in{max-width:78rem;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,3.2rem);align-items:center}
+.kicker,.k{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 .9rem}
+.title{font:400 clamp(3.3rem,8.4vw,7.2rem)/.94 var(--f-display);letter-spacing:-.015em;text-transform:none;margin:0 0 1.4rem;max-width:min-content}
+@keyframes fire{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.dek{font:italic 400 clamp(1.2rem,2.4vw,1.5rem)/1.38 var(--f-body);max-width:33rem;margin:0 0 1rem}
+.stats{font:400 .78rem/1.7 var(--f-mono);color:var(--muted)}.stats b{color:var(--ink);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.cta a{font:600 .74rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--ink);border:1px solid var(--ink);border-radius:3px;padding:.85rem 1rem}
+.cta a.primary{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0}
+
+/* contents: the cue list */
+.back{max-width:78rem;margin:2.5rem auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.tracks{background:var(--case);color:var(--etch);border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:clamp(1rem,2.6vw,1.6rem)}
+.tracks .sl{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0 0 .7rem}
+.tracks ol{list-style:none;margin:0;padding:0}
+.back .tracks ol{columns:22rem;column-gap:2.4rem}
+.tracks li{break-inside:avoid}
+.tracks li.part{padding:1rem 0 .5rem;font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);border-top:1px solid color-mix(in srgb,var(--beam) 35%,transparent);margin-top:.4rem}
+.tracks li a{display:grid;grid-template-columns:2.3rem 1fr auto;gap:.6rem;align-items:baseline;padding:.45rem 0;border-bottom:1px solid rgba(230,235,238,.09);text-decoration:none;color:var(--etch)}
+.tracks .tn{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tracks .tt{font:400 1rem/1.25 var(--f-body);color:#f0e9dc}
+.tracks .td{font:400 .68rem/1 var(--f-mono);color:#6f7a86}
+.tracks li a:hover .tt{color:#fff}.tracks li a.on{background:var(--beam);border-radius:3px;padding-left:.5rem;padding-right:.5rem;border-color:transparent}
+.tracks li a.on .tt,.tracks li a.on .tn,.tracks li a.on .td{color:var(--beam-ink)}
+
+/* lede, paths */
+.col{max-width:var(--measure);margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));min-width:0;overflow-wrap:anywhere}
+.lede{font-size:1.22rem;padding-top:2rem}.lede p:first-of-type::first-letter{font:400 3.2em/.85 var(--f-display);float:left;margin:.1em .14em 0 0;color:var(--beam)}
+.paths{max-width:78rem;margin:0 auto 3rem;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.paths h2{font:400 1.8rem/1.15 var(--f-display);text-transform:none}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+.path{background:var(--paper);border:1px solid var(--line);border-top:2px solid var(--beam);border-radius:6px;padding:1.1rem 1.2rem 1.2rem}
+.path b{font:400 1.3rem/1.2 var(--f-display);text-transform:none;display:block;margin-bottom:.4rem}.path p{font-size:1rem;margin:.2rem 0 .6rem}
+.path a{font:600 .74rem/1.9 var(--f-mono);margin-right:.5rem}
+
+/* sections */
+.layout{display:grid;grid-template-columns:19rem minmax(0,1fr);gap:2rem;max-width:84rem;margin:0 auto;padding-top:1.4rem}
+.layout>.col{width:100%}.layout>.col.wide{max-width:66rem}.col.wide h1{max-width:22ch}
+.layout>.tracks{position:sticky;top:1rem;align-self:start;max-height:calc(100vh - 2rem);overflow:auto;margin-left:max(16px,env(safe-area-inset-left,0px));font-size:.95rem}
+.layout>.tracks .tt{font-size:.93rem}
+h1{font:400 clamp(1.9rem,4.4vw,3.1rem)/1.08 var(--f-display);text-transform:none;letter-spacing:0;margin:.5rem 0 1.1rem;text-wrap:balance}
+article h3,.col h2{font:600 clamp(1.4rem,3vw,1.8rem)/1.2 var(--f-body);margin:2.4rem 0 .6rem;text-wrap:balance}
+article h3 .anchor,article h4 .anchor{margin-left:.35rem;color:var(--muted);text-decoration:none;opacity:0;font-size:.7em}
+article h3:hover .anchor{opacity:1}
+article h4{font:600 1.15rem/1.3 var(--f-body);margin:1.6rem 0 .3rem}
+.readmeta{font:400 .76rem/1.4 var(--f-mono);color:var(--muted);margin:0}.readmeta .tn{color:var(--beam);font-weight:600}
+p.short{background:var(--paper);border-left:2px solid var(--beam);padding:1rem 1.2rem;border-radius:0 6px 6px 0;font-size:1.12rem}
+.intoc{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:.9rem 1.1rem;margin:1rem 0}
+.intoc ol{margin:.2rem 0 0;padding-left:1.2rem;font-size:.98rem;columns:2;column-gap:2rem}.intoc li{break-inside:avoid}
+sup.fn{font:600 .6em/0 var(--f-mono);margin-left:.08em}sup.fn a{text-decoration:none;color:var(--beam)}
+sup.fn .fc{margin-right:.1em}
+article table{width:100%;border-collapse:collapse;font-size:.98rem;margin:1rem 0;display:block;overflow-x:auto}
+article th,article td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+article th{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+blockquote{margin:1.4rem 0;padding:.2rem 0 .2rem 1.2rem;border-left:2px solid var(--blue);font-style:italic}
+.qa{margin:2.6rem 0;background:var(--paper);border-radius:6px;padding:1rem 1.3rem}.qa dt{font-weight:600;margin-top:.8rem}.qa dd{margin:.2rem 0 0}
+.fix{font:400 .8rem/1.4 var(--f-mono)}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:2.4rem 0}
+nav.pn a{display:block;padding:1rem;border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--ink);font:600 1.05rem/1.25 var(--f-body);background:var(--paper)}
+nav.pn a span{display:block;font:600 .68rem/1.4 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}nav.pn .nx{text-align:right}
+.refs{font-size:.93rem;border-top:1px solid var(--line);margin-top:2rem}.refs li{margin:.25rem 0;overflow-wrap:anywhere}
+.allsec{border-top:1px solid var(--beam);margin-top:3rem;padding-top:1rem}
+
+/* modules: always dark, like the room */
+.mod{background:var(--case);color:#f0e9dc;border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:1.2rem clamp(1rem,3vw,1.6rem);margin:2rem 0;min-width:0;max-width:100%;border-top:1px solid var(--beam);
+  --ink:#f0e9dc;--muted:#a39a8c;--line:rgba(240,233,220,.13);--link:#ff4b2b;--paper:#161412;--beam:#ff4b2b;--beam-ink:#ffffff}
+.mod .kick{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0}
+.mod h3{font:400 1.5rem/1.2 var(--f-display);text-transform:none;margin:.6rem 0 .5rem;color:#fff}
+.mod-head p{font-size:.98rem;color:#aab4be;margin:.2rem 0 1rem}
+.tools{display:flex;flex-wrap:wrap;gap:.5rem .8rem;align-items:center;margin:.4rem 0 .8rem}
+.tools input{font:400 1rem/1.2 var(--f-mono);padding:.6rem .7rem;border:1px solid var(--line);border-radius:4px;background:#020305;color:#f0e9dc;min-width:min(100%,20rem);flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:.3rem}
+.chips button{font:600 .66rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;padding:.5rem .65rem;border-radius:3px;border:1px solid var(--line);background:transparent;color:#f0e9dc;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.cnt{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tbl{overflow-x:auto;max-width:100%}
+.dc{width:100%;border-collapse:collapse;font-size:.96rem;min-width:38rem}
+.dc th,.dc td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+.dc th{white-space:nowrap;font:600 .66rem/1.3 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:#8d98a4}
+.dc th,.dc td{overflow-wrap:break-word}
+.dc td.nm{font:600 1.02rem/1.25 var(--f-body);color:#fff;min-width:11rem}
+.dc .ex{font:400 .72rem/1.4 var(--f-mono);color:#8d98a4}
+.dc td.k{text-transform:none;letter-spacing:0;font:400 .78rem/1.45 var(--f-mono);color:#c6ced6;overflow-wrap:normal}
+.dc .st{display:inline-block;white-space:nowrap;overflow-wrap:normal;font:600 .6rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;padding:.3rem .4rem;border:1px solid currentColor;border-radius:2px;color:#8d98a4}
+.dc .st.law{color:#ff4257}.dc .st.condition{color:#ffb347}.dc .st.guidance{color:#6f97ff}.dc .st.standard{color:var(--beam)}
+.dc tr.hide,.gl li.hide,.tl li.hide{display:none}
+a.s{font:400 .7rem/1 var(--f-mono);margin-left:.25rem}
+.tl{list-style:none;margin:0;padding:0;border-left:1px solid var(--beam);max-height:34rem;overflow:auto}
+.tl li{padding:.4rem 0 .6rem 1rem;position:relative;font-size:.98rem}.tl li::before{content:"";position:absolute;left:-.3rem;top:.8rem;width:.55rem;height:.55rem;border-radius:50%;background:var(--beam);box-shadow:0 0 8px color-mix(in srgb,var(--beam) 70%,transparent)}
+.tl .d{display:block;font:600 .66rem/1.5 var(--f-mono);color:var(--beam)}
+.gl{list-style:none;margin:0;padding:0;columns:20rem;column-gap:2rem}.gl li{break-inside:avoid;margin:0 0 .7rem;font-size:.98rem}.gl dfn{font:600 1.05rem/1.2 var(--f-body);font-style:normal;color:#fff;display:block}
+.res li{margin:.4rem 0;font-size:.98rem}
+#quiz .q{margin:0 0 1.2rem}#quiz .q p{margin:.2rem 0 .5rem;font-size:1.06rem}
+#quiz button{display:block;width:100%;text-align:left;font:400 1rem/1.3 var(--f-body);background:#0c1118;color:#f0e9dc;border:1px solid var(--line);border-radius:4px;padding:.6rem .8rem;margin:.3rem 0;cursor:pointer}
+#quiz button.right{border-color:var(--beam);background:#0a2415}#quiz button.wrong{border-color:#ff4257;background:#2a0a10}
+#quiz .why{font-size:.96rem;color:#aab4be}
+
+/* footer */
+.foot{background:var(--case);color:var(--etch);margin-top:3rem;padding:2rem max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));font-size:.93rem;border-top:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.foot-in{max-width:78rem;margin:0 auto}.foot a{color:#f0e9dc}.foot .k{color:var(--beam)}
+.sis{list-style:none;padding:0;columns:18rem;column-gap:2rem;margin:0 0 1.4rem}.sis li{margin:.2rem 0}.sis span{color:var(--etch)}
+
+@media (max-width:980px){.layout{grid-template-columns:minmax(0,1fr)}.layout>.tracks{position:static;max-height:none;margin:0 max(16px,env(safe-area-inset-right,0px)) 1rem max(16px,env(safe-area-inset-left,0px));order:2}}
+@media (max-width:760px){.hero-in{grid-template-columns:minmax(0,1fr)}.intoc ol{columns:1}.pn{grid-template-columns:1fr}nav.pn .nx{text-align:left}}
+@media print{.mast,.tracks,.foot,.progress,.cta,.console{display:none}}
+
+article th,article td{overflow-wrap:normal}
+
+/* the tailgate: marigold paint, black outlines, a pinstriped border */
+.mast{border-bottom:0}.mast::after{content:"";position:absolute;left:0;right:0;top:100%;height:12px;background:conic-gradient(from 135deg at 50% 0,#ffbf0f 90deg,#d8201c 0) 0 0/24px 12px;z-index:2}.mast{position:relative;padding-bottom:.85rem}
+.hero{position:relative;background:#ffbf0f;color:#14110a;--ink:#14110a;--muted:#4a3708;--beam:#c4160f;--beam-ink:#fff8e2;padding-top:clamp(2.2rem,4.6vw,3.8rem);padding-bottom:0;border-bottom:0}
+.title{font:400 clamp(4rem,13.2vw,11.6rem)/.86 var(--f-display);letter-spacing:-.02em;color:#d8201c;margin:0 0 1.5rem;max-width:min-content;text-shadow:.012em .012em 0 #fff8e2,.024em .024em 0 #fff8e2,.036em .036em 0 #0a4fb0,.05em .05em 0 #0a4fb0,.064em .064em 0 #0a4fb0,.078em .078em 0 #0a4fb0,.09em .09em 0 #14110a}
+.hero-in{grid-template-columns:minmax(0,1.08fr) minmax(0,1fr)}.dek{font-style:normal;font-weight:600}
+.cta a{border-width:2px}.hero .stats{color:#4a3708}
+.hn-top{display:flex;flex-direction:column;gap:.9rem;min-width:0}
+.hn-b{display:block;width:100%;padding:0;border:0;background:none;cursor:pointer;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;color:inherit;border-radius:12px}
+.hn-b svg{display:block;width:100%;aspect-ratio:33/23;height:auto;overflow:visible;pointer-events:none}.hn-b svg[hidden]{display:none}
+.hn-b strong{display:block;width:max-content;margin:.5rem auto 0;font:400 1.15rem/1 var(--f-display);background:#d8201c;color:#fff8e2;border:4px solid #14110a;border-radius:10px;padding:.75rem 1.2rem .7rem;box-shadow:0 6px 0 #14110a}
+.on .hn-b strong{transform:translateY(5px);box-shadow:0 1px 0 #14110a}
+@media (prefers-reduced-motion:no-preference){.on .hn-b svg{animation:shake .07s linear infinite}@keyframes shake{0%{transform:translate(-1.5px,1px) rotate(-.4deg)}50%{transform:translate(2px,-1.5px) rotate(.4deg)}}}
+.hn-p{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:.45rem}
+.hn-p button{min-height:4.6rem;padding:.4rem .2rem .45rem;border:3px solid #14110a;border-radius:8px;background:#fff8e2;color:#14110a;cursor:pointer;font:600 .74rem/1 var(--f-mono)}.hn-p svg{display:block;width:78%;aspect-ratio:33/23;margin:0 auto .35rem}
+.hn-p button[aria-pressed="true"]{background:#0a4fb0;color:#fff8e2}
+.hn-p button:focus-visible,.hn-b:focus-visible,.hn-r input:focus-visible{outline:4px solid #0a4fb0;outline-offset:3px}
+/* the road: a log scale from arm's length to 3 km, with a listener you can walk down it */
+.hn-r{position:relative;margin:clamp(1.6rem,3.4vw,2.6rem) calc(-1*max(16px,env(safe-area-inset-right,0px))) 0 calc(-1*max(16px,env(safe-area-inset-left,0px)));background:#1b1b22;color:#fff8e2;height:11.5rem;border-top:6px solid #14110a}
+.hn-r::before{content:"";position:absolute;left:0;right:0;top:56%;height:5px;margin-top:-2px;background:repeating-linear-gradient(90deg,#fff8e2 0 34px,transparent 34px 64px);opacity:.32}
+.hn-in{position:absolute;inset:0 max(2.6rem,calc((100vw - 78rem)/2)) 0 max(2.6rem,calc((100vw - 78rem)/2))}
+.hn-in canvas{position:absolute;inset:0;width:100%;height:100%}
+.hn-r input{position:absolute;inset:0 -1.75rem;width:calc(100% + 3.5rem);height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.hn-r input:focus-visible~.hn-e{outline:4px solid #ffbf0f;outline-offset:2px;border-radius:8px}
+.hn-e{position:absolute;top:56%;width:3.5rem;margin:-3.1rem 0 0 -1.75rem;pointer-events:none}.hn-e svg{display:block;width:100%}.hn-e .up{display:none}.hn-e.hit .up{display:block}.hn-e.hit .dn{display:none}
+.hn-o{position:absolute;left:0;right:0;top:.75rem;text-align:center;font:600 1rem/1.2 var(--f-mono);pointer-events:none;margin:0}.hn-o b{font:400 1.3rem/1 var(--f-display);color:#ffbf0f;margin-right:.5rem}
+.hn-mk i{position:absolute;bottom:0;width:3rem;margin-left:-1.5rem;height:2.5rem;border-radius:1.5rem 1.5rem 0 0;background:linear-gradient(#ffbf0f 42%,#fff8e2 42%);color:#14110a;text-align:center;font:600 .74rem/1 var(--f-mono);padding-top:1.35rem}.hn-mk b{margin-right:.15em}
+@media (max-width:760px){.hero-in{grid-template-columns:minmax(0,1fr);gap:1.8rem}.hero{padding-top:2rem}.title{font-size:clamp(4rem,25vw,7rem);margin-bottom:1.1rem}.hn-top{order:0}.hn-p{grid-template-columns:repeat(3,minmax(0,1fr))}.hn-b svg{max-width:21rem;margin:auto}.hn-r{height:10.5rem}.hn-in{inset:0 2.1rem}}
+/* chapters: a milestone for the number, painted rules */
+h1{font:400 clamp(1.9rem,4.6vw,3.3rem)/1.04 var(--f-display);letter-spacing:-.015em}
+.readmeta .tn{display:inline-grid;place-items:end center;width:2.3rem;height:2.5rem;padding-bottom:.35rem;margin-right:.35rem;border-radius:1.2rem 1.2rem 3px 3px;border:2px solid #14110a;background:linear-gradient(#ffbf0f 40%,#fff8e2 40%);color:#14110a;font-size:.95rem;vertical-align:middle}
+p.short{border-left:0;border:3px solid var(--rule);border-radius:10px;box-shadow:5px 5px 0 var(--beam)}
+.path{border:3px solid var(--rule);border-radius:10px;border-top-width:3px;box-shadow:5px 5px 0 var(--link)}.path b{font-size:1.15rem;line-height:1.15}
+.tracks{border:3px solid #14110a;border-radius:10px;box-shadow:inset 0 0 0 3px #ffbf0f}.mod{border:3px solid #14110a;box-shadow:inset 0 0 0 3px #ffbf0f;border-radius:10px}.mod h3{font-size:1.3rem}.paths h2{font-size:1.6rem}
+:root{--rule:#14110a}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--rule:#ffbf0f}}:root[data-theme="dark"]{--rule:#ffbf0f}
+.lede p:first-of-type::first-letter{font-size:3.1em;color:var(--red);text-shadow:.03em .03em 0 #0a4fb0}
+.mast,.tracks,.mod,.foot{--beam:#ffbf0f;--beam-ink:#14110a;--link:#ffd968;--red:#ffbf0f}
+.mod{--paper:#10244f}.tools input{background:#050d22}#quiz button{background:#10244f}#quiz button.right{border-color:#7fe0a4;background:#0d3f2a}#quiz button.wrong{background:#4a120f;border-color:#ff7a63}
+.dc .st{color:#c9d4ea}.dc .st.air{color:#ffbf0f}.dc .st.electric{color:#8fc1ff}.dc .st.steam{color:#fff8e2}.dc .st.hand{color:#7fe0a4}.dc .st.gas{color:#ff9a85}.dc .st.digital{color:#d6b8ff}.dc .st.natural{color:#f3b27a}
+/* dataset tables become cards on a phone */
+@media (max-width:640px){.dc{min-width:0;display:block}.dc thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.dc tbody{display:block}.dc tr{display:block;padding:.85rem 0;border-bottom:1px solid var(--line)}.dc tr.hide{display:none}.dc td{display:block;border:0;padding:.15rem 0}.dc td.nm{min-width:0;padding-bottom:.3rem}.dc td:empty{display:none}.dc td[data-l]::before{content:attr(data-l) " ";font:600 .62rem/1.6 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:#a3aebb;margin-right:.45rem}}
+</style>
+<!-- tpa-meta-pixel: Meta base code. Measurement only - see the footer note. -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2368576097306858');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2368576097306858&amp;ev=PageView&amp;noscript=1"/></noscript>
+<style>.px-note{display:block;margin-top:.6em;font-size:.82em;opacity:.72}.px-note a{color:inherit}</style>
+</head><body><a class="skip" href="#main">Skip to the text</a><div class="progress" id="progress" aria-hidden="true"></div>
+<header class="mast"><span><a href="https://cold.fyi">cold.fyi</a><span class="sep">/</span><a href="/" class="nm">The Horn</a></span><button class="theme-btn" id="theme-btn" type="button">Daylight</button></header>
+<div class="layout"><nav class="tracks" aria-label="Sections"><p class="sl">Contents</p><ol><li><a href="/basics/"><span class="tn">01</span><span class="tt">One note, very loud</span><span class="td">7 min</span></a></li><li><a href="/how/" aria-current=page class=on><span class="tn">02</span><span class="tt">Air, a diaphragm and a bell</span><span class="td">9 min</span></a></li><li><a href="/history/"><span class="tn">03</span><span class="tt">From a shell to a Klaxon</span><span class="td">8 min</span></a></li><li><a href="/dj/"><span class="tn">04</span><span class="tt">Bwaap bwaap bwaaaap</span><span class="td">8 min</span></a></li><li><a href="/goal/"><span class="tn">05</span><span class="tt">The loudest second in hockey</span><span class="td">23 min</span></a></li><li><a href="/train/"><span class="tn">06</span><span class="tt">Long, long, short, long</span><span class="td">9 min</span></a></li><li><a href="/ship/"><span class="tn">07</span><span class="tt">I am turning to port</span><span class="td">16 min</span></a></li><li><a href="/car/"><span class="tn">08</span><span class="tt">The horn on the wheel</span><span class="td">8 min</span></a></li><li><a href="/crowd/"><span class="tn">09</span><span class="tt">Everybody brought one</span><span class="td">8 min</span></a></li><li><a href="/now/"><span class="tn">10</span><span class="tt">Everybody&#x27;s got one now</span><span class="td">7 min</span></a></li><li><a href="/horns/"><span class="tn">DB</span><span class="tt">Famous horns</span><span class="td"></span></a></li><li><a href="/signals/"><span class="tn">DB</span><span class="tt">What the blasts mean</span><span class="td"></span></a></li><li><a href="/glossary/"><span class="tn">DB</span><span class="tt">Glossary</span><span class="td"></span></a></li><li><a href="/all/"><span class="tn">DB</span><span class="tt">Everything on one page</span><span class="td"></span></a></li></ol></nav><main class="col" id="main">
+<p class="readmeta"><span class="tn">02</span> about 9 min · updated December 2026</p>
+<h1>Air, a diaphragm and a bell</h1>
+<nav class="intoc" aria-label="On this page"><p class="k">In this chapter</p><ol><li><a href="#how-does-an-air-horn-make-its-note">How does an air horn make its note?</a></li><li><a href="#why-does-a-flared-bell-make-a-horn-louder">Why does a flared bell make a horn louder?</a></li><li><a href="#why-do-several-horns-together-make-a-chord">Why do several horns together make a chord?</a></li><li><a href="#how-do-electric-and-digital-horns-work">How do electric and digital horns work?</a></li><li><a href="#do-all-horns-use-a-diaphragm">Do all horns use a diaphragm?</a></li><li><a href="#where-does-the-air-come-from">Where does the air come from?</a></li><li><a href="#why-do-low-notes-travel-farther">Why do low notes travel farther?</a></li><li><a href="#does-fog-muffle-a-horn">Does fog muffle a horn?</a></li><li><a href="#why-does-a-passing-horn-drop-in-pitch">Why does a passing horn drop in pitch?</a></li><li><a href="#how-do-makers-measure-how-loud-a-horn-is">How do makers measure how loud a horn is?</a></li></ol></nav>
+<article><p class="short"><strong>The short version:</strong> Compressed air lifts a thin metal disk off its seat, escapes, and lets the disk snap shut again, hundreds of times a second. The length of the tube mostly sets the note and the flare hands it to the open air.<sup class="fn"><a href="#src-5" data-n="5">5</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-46" data-n="46">46</a></sup> After that, wind and temperature decide who hears it.<sup class="fn"><a href="#src-47" data-n="47">47</a></sup></p>
+<h3 id="how-does-an-air-horn-make-its-note">How does an air horn make its note?<a class="anchor" href="#how-does-an-air-horn-make-its-note" aria-label="Link to this">#</a></h3>
+<p>A springy metal disk, the diaphragm, sits against the narrow end of a tube and keeps getting blown off it. Air builds up behind the seal until it lifts the disk. A puff escapes down the tube, the pressure drops, and the disk slaps back onto its seat.<sup class="fn"><a href="#src-5" data-n="5">5</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-48" data-n="48">48</a></sup> Then it all happens again. A horn sounding 311 Hz, a common locomotive note, runs that cycle 311 times a second.<sup class="fn"><a href="#src-17" data-n="17">17</a></sup></p>
+<p>For the noise it makes, there isn't much in there. A 1979 patent suggests a stainless steel diaphragm three thousandths of an inch thick, with a stop so it can travel only about fifty thousandths, and claims it will run on anything from 5 to 225 psi.<sup class="fn"><a href="#src-48" data-n="48">48</a></sup></p>
+<p>The pitch comes mainly from the column of air in the tube, not from the size of the disk. Robert E. Swanson's 1959 patent for Nathan, the locomotive horn maker, says the frequency is "inversely proportional" to the length of that column, and that one size of diaphragm will drive horns from 5 to 60 inches long.<sup class="fn"><a href="#src-5" data-n="5">5</a></sup> Long tube, low note. Brass players work by the same rule when they push out a trombone slide.<sup class="fn"><a href="#src-4" data-n="4">4</a></sup></p>
+<h3 id="why-does-a-flared-bell-make-a-horn-louder">Why does a flared bell make a horn louder?<a class="anchor" href="#why-does-a-flared-bell-make-a-horn-louder" aria-label="Link to this">#</a></h3>
+<p>The flare gets more of the sound out of the tube and into the air. In a narrow pipe it takes a lot of pressure to move a little air, while the open air gives way easily, and where the two meet abruptly, much of the sound bounces back. A flare makes the change gradual. Engineers call it impedance matching, and they compare the horn to an electrical transformer.<sup class="fn"><a href="#src-46" data-n="46">46</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-4" data-n="4">4</a></sup></p>
+<p>The University of Maryland has a lecture demonstration for this: hold a small loudspeaker behind a flared horn and "the sound becomes much louder, especially in the bass."<sup class="fn"><a href="#src-49" data-n="49">49</a></sup> Nothing about the speaker has changed. Harry F. Olson of RCA, patenting a horn device in 1934, described the benefit as cutting the losses between the diaphragm and the air at low frequencies.<sup class="fn"><a href="#src-50" data-n="50">50</a></sup></p>
+<p>The bell also aims. A ship's whistle may be up to 10 dB weaker to the sides and rear than it is dead ahead, and still meet the US rules.<sup class="fn"><a href="#src-10" data-n="10">10</a></sup> In brass instruments the bell is especially good at throwing out the higher harmonics, which fall where human ears are most sensitive.<sup class="fn"><a href="#src-4" data-n="4">4</a></sup> The loudspeaker horns in <a href="https://stack.cold.fyi/">a sound system</a> work on the same principle.</p>
+<h3 id="why-do-several-horns-together-make-a-chord">Why do several horns together make a chord?<a class="anchor" href="#why-do-several-horns-together-make-a-chord" aria-label="Link to this">#</a></h3>
+<p>Each horn in the cluster has its own note, and they are all sounded at once. Railroads call the individual horns chimes. American locomotives have usually carried three or five.<sup class="fn"><a href="#src-17" data-n="17">17</a></sup></p>
+<p>A federal study in 1993 listed the notes in hertz. Set beside a standard tuning table with A at 440 Hz, most of them land close to the keys of a piano:</p>
+<table>
+<thead>
+<tr>
+<th>Horn</th>
+<th>Frequencies</th>
+<th>Nearest notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nathan K-5-LA, five chimes</td>
+<td>311, 370, 415, 494, 622 Hz<sup class="fn"><a href="#src-17" data-n="17">17</a></sup></td>
+<td>D-sharp, F-sharp, G-sharp, B, D-sharp<sup class="fn"><a href="#src-51" data-n="51">51</a></sup></td>
+</tr>
+<tr>
+<td>Leslie RS-3L, three chimes</td>
+<td>255, 311, 440 Hz<sup class="fn"><a href="#src-17" data-n="17">17</a></sup></td>
+<td>Between B and C, D-sharp, A<sup class="fn"><a href="#src-51" data-n="51">51</a></sup></td>
+</tr>
+<tr>
+<td>Kahlenberg T-3A yacht horn</td>
+<td>208, 261, 311 Hz<sup class="fn"><a href="#src-29" data-n="29">29</a></sup></td>
+<td>G-sharp, C, D-sharp<sup class="fn"><a href="#src-51" data-n="51">51</a></sup></td>
+</tr>
+</tbody>
+</table>
+<p>The chord started as an imitation. Swanson recorded steam whistles, found that their sound was several notes at once, and grouped six air horns to get close to it. Units with five and three followed.<sup class="fn"><a href="#src-52" data-n="52">52</a></sup></p>
+<p>Even a single horn is a small crowd. On top of its lowest note, the fundamental, ride harmonics at two, three and more times the frequency. In the federal tests a 330 Hz horn showed clear peaks at 660 and 990 Hz.<sup class="fn"><a href="#src-17" data-n="17">17</a></sup> Stack five of those and the sound spreads across a wide band, with a lot of its energy up high.<sup class="fn"><a href="#src-17" data-n="17">17</a></sup> Out on the line, <a href="/train/">five chimes have a job to do</a>.</p>
+<h3 id="how-do-electric-and-digital-horns-work">How do electric and digital horns work?<a class="anchor" href="#how-do-electric-and-digital-horns-work" aria-label="Link to this">#</a></h3>
+<p>An electric horn swaps the compressed air for a magnet that keeps interrupting itself. Press the button and an electromagnet pulls the diaphragm in. That movement breaks the circuit, the magnet lets go, the diaphragm springs back, and the contact closes again.<sup class="fn"><a href="#src-6" data-n="6">6</a></sup> The Klaxon of about 1908 also used an electrically driven metal diaphragm, and its button was easier work than squeezing a bulb.<sup class="fn"><a href="#src-53" data-n="53">53</a></sup></p>
+<p>Car horns come in two shapes. The flat disc or plate kind is smaller, lighter and easier to fit. The trumpet kind winds its duct into a spiral like a snail shell, for a fuller tone.<sup class="fn"><a href="#src-16" data-n="16">16</a></sup> Cars often carry a pair, one low and one high.<sup class="fn"><a href="#src-16" data-n="16">16</a></sup> HELLA's TE20 trumpets, for instance, are made at 400 and 500 Hz.<sup class="fn"><a href="#src-6" data-n="6">6</a></sup></p>
+<p>A digital horn has no horn mechanism at all. It is an amplifier and a loudspeaker playing a stored sound. One industrial model from Rockwell comes with 45 alarm tones and will also take a recording or a spoken message.<sup class="fn"><a href="#src-21" data-n="21">21</a></sup></p>
+<p>The hard part is the bottom end. In 2016, engineers in Pueblo, Colorado, mounted six horn loudspeakers on a locomotive and played recordings of a Nathan K5LA through them. The real horn measured 114 dBA at 100 feet and the speakers 96, and the speakers could not match the air horn below about 400 Hz.<sup class="fn"><a href="#src-54" data-n="54">54</a></sup></p>
+<h3 id="do-all-horns-use-a-diaphragm">Do all horns use a diaphragm?<a class="anchor" href="#do-all-horns-use-a-diaphragm" aria-label="Link to this">#</a></h3>
+<p>No. Reeds, spinning disks and plain jets of steam have all done the job.</p>
+<ul>
+<li><strong>Reeds.</strong> The Daboll trumpet, an early American fog signal, blew compressed air past a steel reed 10 inches long, on the same principle as a clarinet.<sup class="fn"><a href="#src-55" data-n="55">55</a></sup> An 1897 bicycle alarm used reeds in two small trumpets, because its inventors wanted something more musical than a bell.<sup class="fn"><a href="#src-56" data-n="56">56</a></sup></li>
+<li><strong>Sirens.</strong> Steam is forced through slots in a spinning disk and a fixed one, so the jet is chopped into pulses. The Lighthouse Service version ran on about 70 pounds of steam.<sup class="fn"><a href="#src-55" data-n="55">55</a></sup></li>
+<li><strong>Whistles.</strong> The jet itself turns unstable and rolls up into vortices, and those make the sound.<sup class="fn"><a href="#src-7" data-n="7">7</a></sup> A whistle has no moving parts.<sup class="fn"><a href="#src-8" data-n="8">8</a></sup></li>
+<li><strong>Lips.</strong> On a trumpet, a conch or a ram's horn, the player is the diaphragm.<sup class="fn"><a href="#src-4" data-n="4">4</a></sup></li>
+</ul>
+<h3 id="where-does-the-air-come-from">Where does the air come from?<a class="anchor" href="#where-does-the-air-come-from" aria-label="Link to this">#</a></h3>
+<p>From a compressor and a tank, from a vehicle's brakes, or from a can. Sumburgh Head's foghorn in Shetland kept its air in receiver tanks filled by engine-driven compressors, then let it out through a valve at around 25 psi for a seven-second blast every 90 seconds.<sup class="fn"><a href="#src-11" data-n="11">11</a></sup></p>
+<p>Trucks already carry compressed air for braking, and horns such as HELLA's twin-tone CA32 are made to run on that supply, at 6 to 8 bar. Its sibling, the CA30, brings its own electric compressor.<sup class="fn"><a href="#src-30" data-n="30">30</a></sup> Ship horns range widely: one large Kahlenberg model is rated for anything from 75 to 580 psi.<sup class="fn"><a href="#src-18" data-n="18">18</a></sup></p>
+<p>The handheld kind carries its supply in an aerosol-style cartridge. A 1972 patent describes the whole machine: a button opens the valve, gas fills a ring-shaped chamber, and the diaphragm lifts off the throat and vibrates until the button is let go.<sup class="fn"><a href="#src-19" data-n="19">19</a></sup> The gas can be flammable, as it is in Falcon's 1-ounce pocket horn.<sup class="fn"><a href="#src-24" data-n="24">24</a></sup></p>
+<h3 id="why-do-low-notes-travel-farther">Why do low notes travel farther?<a class="anchor" href="#why-do-low-notes-travel-farther" aria-label="Link to this">#</a></h3>
+<p>Air soaks up high frequencies much faster than low ones. All sound thins out as it spreads, by about 6 dB for each doubling of distance.<sup class="fn"><a href="#src-28" data-n="28">28</a></sup> Absorption comes on top of that, and it plays favorites:</p>
+<table>
+<thead>
+<tr>
+<th>Frequency</th>
+<th>Lost to the air per kilometer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>125 Hz</td>
+<td>0.35 dB</td>
+</tr>
+<tr>
+<td>250 Hz</td>
+<td>1.3 dB</td>
+</tr>
+<tr>
+<td>500 Hz</td>
+<td>3.6 dB</td>
+</tr>
+<tr>
+<td>1,000 Hz</td>
+<td>7 dB</td>
+</tr>
+<tr>
+<td>2,000 Hz</td>
+<td>12 dB</td>
+</tr>
+<tr>
+<td>4,000 Hz</td>
+<td>25 dB</td>
+</tr>
+</tbody>
+</table>
+<p>Those figures are for 86 F and 50 percent humidity. In very dry air, at 10 percent, the 4,000 Hz loss climbs to 96 dB.<sup class="fn"><a href="#src-57" data-n="57">57</a></sup> A distant horn sounds mellow because its bright upper harmonics fade first.</p>
+<p>Long waves also bend around obstacles more easily.<sup class="fn"><a href="#src-58" data-n="58">58</a></sup> Ship rules match pitch to size. US regulations give the longest vessels the deepest voices, 70 to 200 Hz, and those under 75 meters 250 to 700 Hz.<sup class="fn"><a href="#src-59" data-n="59">59</a></sup></p>
+<h3 id="does-fog-muffle-a-horn">Does fog muffle a horn?<a class="anchor" href="#does-fog-muffle-a-horn" aria-label="Link to this">#</a></h3>
+<p>Very little. Wind and temperature do far more, and it took two stubborn scientists to sort that out.</p>
+<p>John Tyndall ran fog-signal trials at the South Foreland, near Dover, in 1873. July 3 was calm and clear, and the signals failed within 3 miles, "a day of acoustic darkness almost impenetrable." Twelve days later they carried 10 miles while haze hid the cliffs.<sup class="fn"><a href="#src-60" data-n="60">60</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-32" data-n="32">32</a></sup> "Fog has no sensible power to obstruct sound," he wrote.<sup class="fn"><a href="#src-32" data-n="32">32</a></sup> He blamed invisible patches of uneven air, stirred up by the sun, which he called acoustic clouds.<sup class="fn"><a href="#src-60" data-n="60">60</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-32" data-n="32">32</a></sup></p>
+<p>Joseph Henry, working for the US Light-House Board, thought the wind was the culprit. Air moves faster higher up, so sound heading into the wind gets bent upward and passes over the listener's head.<sup class="fn"><a href="#src-61" data-n="61">61</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-47" data-n="47">47</a></sup> Henry credited the idea to a Professor Stokes, who had set it out in 1857.<sup class="fn"><a href="#src-61" data-n="61">61</a></sup> Henry's evidence was a schooner: a signal nobody could hear on deck was heard by climbing the mast.<sup class="fn"><a href="#src-61" data-n="61">61</a></sup> Osborne Reynolds made the same case in 1874, with temperature doing the bending too.<sup class="fn"><a href="#src-47" data-n="47">47</a></sup></p>
+<p>Modern road-noise research backs the bending. Sound turns toward cooler air. Levels upwind are typically 10 to 15 dB lower than downwind, and at night, with warm air sitting over cool, a Phoenix highway measured 5 to 8 dB louder beyond 400 meters.<sup class="fn"><a href="#src-62" data-n="62">62</a></sup> Simon Fraser University's acoustics handbook calls the effect of fog itself insignificant.<sup class="fn"><a href="#src-28" data-n="28">28</a></sup> The signals those trials were for are in <a href="/ship/">the ship chapter</a>.</p>
+<h3 id="why-does-a-passing-horn-drop-in-pitch">Why does a passing horn drop in pitch?<a class="anchor" href="#why-does-a-passing-horn-drop-in-pitch" aria-label="Link to this">#</a></h3>
+<p>The horn is catching up with its own sound on the way in and running away from it on the way out. Each wave leaves from a little closer than the one before, so the waves arrive bunched up and the pitch is higher than the horn's own. Once the horn has passed, they arrive stretched and the pitch is lower.<sup class="fn"><a href="#src-63" data-n="63">63</a></sup> A 150 Hz train horn moving at 35 meters a second, about 78 mph, is heard at 167 Hz coming and 136 Hz going. The engineer hears 150 the whole way.<sup class="fn"><a href="#src-64" data-n="64">64</a></sup></p>
+<p>Christian Doppler described the effect in 1842.<sup class="fn"><a href="#src-65" data-n="65">65</a></sup> The Dutch scientist Christoph Buys Ballot set out to test it with a railroad and some brass. His first try, in February 1845, was beaten by hail and snow, which kept the musicians from playing properly. In June he tried again on the line between Utrecht and Maarssen, riding on the locomotive while trumpeters in the car behind held a steady note.<sup class="fn"><a href="#src-66" data-n="66">66</a></sup></p>
+<p>Musicians standing by the track judged it by ear: half a tone high as the train came on, half a tone low as it left.<sup class="fn"><a href="#src-66" data-n="66">66</a></sup> Buys Ballot accepted the result for sound and went on refusing to believe that light could change color the same way.<sup class="fn"><a href="#src-66" data-n="66">66</a></sup></p>
+<h3 id="how-do-makers-measure-how-loud-a-horn-is">How do makers measure how loud a horn is?<a class="anchor" href="#how-do-makers-measure-how-loud-a-horn-is" aria-label="Link to this">#</a></h3>
+<p>With a microphone at a fixed distance, and the distance changes with the trade. Ship horns are rated at 1 meter, in their strongest one-third-octave band.<sup class="fn"><a href="#src-10" data-n="10">10</a></sup> Car horns tested to the United Nations rule are measured at 2 meters, preferably in an echo-free room, and again on the vehicle from 7 meters in front.<sup class="fn"><a href="#src-67" data-n="67">67</a></sup> US locomotive horns are checked 100 feet ahead of the engine, in dry weather with the wind at 12 mph or less.<sup class="fn"><a href="#src-31" data-n="31">31</a></sup></p>
+<p>So the numbers on two boxes can't be compared until the distances match. The UN rule also sets a ceiling of 118 dB(A) for car and truck horns, asks for at least 105 dB(A) in the band from 1,800 to 3,550 Hz, and makes the horn survive 50,000 one-second blasts before it is tested again.<sup class="fn"><a href="#src-67" data-n="67">67</a></sup></p></article>
+<section class="qa"><h2>Quick answers</h2><dl><dt>How does an air horn work?</dt><dd>Compressed air pushes a diaphragm off its seat, a puff escapes into the tube, and the diaphragm snaps back. The cycle repeats hundreds of times a second, and the length of the tube mostly sets the note.</dd><dt>Why does a train horn change pitch as it passes?</dt><dd>Sound waves bunch up ahead of a moving horn and stretch out behind it. A 150 Hz horn at about 78 mph is heard at 167 Hz approaching and 136 Hz leaving.</dd><dt>Does fog muffle sound?</dt><dd>Very little. Wind and temperature layers bend sound and matter far more than the fog itself.</dd><dt>Why does a train horn play a chord?</dt><dd>It is several horns sounded together, each with its own note. American locomotives have usually carried three or five.</dd></dl></section>
+<p class="fix"><a href="mailto:hello@thirdpolararch.com?subject=horn.cold.fyi%20-%20how">Spot a mistake? Tell us.</a></p>
+<nav class="pn"><a href="/basics/"><span>Previous</span>One note, very loud</a><a class="nx" href="/history/"><span>Next</span>From a shell to a Klaxon</a></nav>
+<section class="refs"><h2>Sources for this chapter</h2><ol><li id="src-4" value="4"><a href="https://phys.unsw.edu.au/jw/brassacoustics.html" rel="noopener" target="_blank">University of New South Wales: Brass instrument (lip reed) acoustics: an introduction</a></li><li id="src-5" value="5"><a href="https://patents.google.com/patent/US2884892A/en" rel="noopener" target="_blank">Google Patents: US2884892A - Pneumatic sound producing device</a></li><li id="src-6" value="6"><a href="https://www.hella.com/horns/assets/documents/1942_KI_TE20_TE22_HELLA_EN.pdf" rel="noopener" target="_blank">HELLA: TE20 and TE22 Trumpet Horn</a></li><li id="src-7" value="7"><a href="https://cam.ac.uk/research/news/how-the-kettle-got-its-whistle" rel="noopener" target="_blank">University of Cambridge: How the kettle got its whistle</a></li><li id="src-8" value="8"><a href="https://www.steamlocomotive.com/appliances/whistle.php" rel="noopener" target="_blank">SteamLocomotive.com: Steam Locomotive Whistles</a></li><li id="src-10" value="10"><a href="https://www.ecfr.gov/current/title-33/chapter-I/subchapter-E/part-86" rel="noopener" target="_blank">eCFR: 33 CFR Part 86 - Annex III: Technical Details of Sound Signal Appliances</a></li><li id="src-11" value="11"><a href="https://www.sumburghhead.com/foghorn" rel="noopener" target="_blank">Sumburgh Head: Foghorn</a></li><li id="src-16" value="16"><a href="https://cecas.clemson.edu/cvel/auto/actuators/horns.html" rel="noopener" target="_blank">Clemson Vehicular Electronics Laboratory: Horns</a></li><li id="src-17" value="17"><a href="https://libraryarchives.metro.net:443/DPGTL/usdot/1993-safety-of-highway-railroad-crossings-study-of-acoustic-characteristics-of-railroad-horn-systems-final-report-july.pdf" rel="noopener" target="_blank">US DOT Volpe Center: The Safety of Highway-Railroad Grade Crossings: Study of the Acoustic Characteristics of Railroad Horn Systems</a></li><li id="src-18" value="18"><a href="https://www.shipserv.com/ShipServ/pages/profiles/54216/specsheets/1060SS0619w.pdf" rel="noopener" target="_blank">Kahlenberg Industries: IMO Certified Air and Electric Horns (SS19-1060)</a></li><li id="src-19" value="19"><a href="https://patents.google.com/patent/US3670690A/en" rel="noopener" target="_blank">Google Patents: US3670690A - Aerosol operated horn</a></li><li id="src-21" value="21"><a href="https://www.rockwellautomation.com/en-no/products/hardware/push-buttons-and-signaling-devices/855h-recordable-horns.html" rel="noopener" target="_blank">Rockwell Automation: 855H Recordable Horns</a></li><li id="src-24" value="24"><a href="https://defender.com/en_us/falcon-safety-signal-horn-1-ounce-fsh1" rel="noopener" target="_blank">Defender Marine: Falcon Safety Signal Horn - 1 oz - FSH1</a></li><li id="src-28" value="28"><a href="https://www.sfu.ca/sonic-studio-webdav/cmns/Handbook5/handbook/Sound_Propagation.html" rel="noopener" target="_blank">Simon Fraser University, Handbook for Acoustic Ecology: Sound Propagation</a></li><li id="src-29" value="29"><a href="https://pdf.nauticexpo.com/pdf/kahlenberg-industries/model-t-3a-yacht-horn/31205-79093.html" rel="noopener" target="_blank">NauticExpo: Model T-3A Yacht Horn - KAHLENBERG INDUSTRIES</a></li><li id="src-30" value="30"><a href="https://www.hella.com/horns/assets/documents/1959_KI_CA30_and_CA32_Compressed_Air_Horn_HELLA_EN.pdf" rel="noopener" target="_blank">HELLA: CA30 and CA32 Compressed Air Horn</a></li><li id="src-31" value="31"><a href="https://codes.findlaw.com/cfr/title-49-transportation/cfr-sect-49-229-129/" rel="noopener" target="_blank">FindLaw: Code of Federal Regulations Title 49. Transportation § 49.229.129 Locomotive horn</a></li><li id="src-32" value="32"><a href="https://gutenberg.org/files/54969/54969-h/54969-h.htm" rel="noopener" target="_blank">Project Gutenberg: Sound, by John Tyndall</a></li><li id="src-46" value="46"><a href="https://acousticstoday.org/7-the-world-through-sound-acoustic-impedance/" rel="noopener" target="_blank">Acoustics Today: 7. The World Through Sound: Acoustic Impedance</a></li><li id="src-47" value="47"><a href="https://www.nature.com/articles/009513a0.pdf" rel="noopener" target="_blank">Nature: On the Refraction of Sound</a></li><li id="src-48" value="48"><a href="https://patents.google.com/patent/US4171678" rel="noopener" target="_blank">Google Patents: US4171678A - Air horn</a></li><li id="src-49" value="49"><a href="https://lecdem.physics.umd.edu/h/h2/1861-h2-33.html" rel="noopener" target="_blank">University of Maryland Physics: H2-33: SPEAKER AND EXPONENTIAL HORN</a></li><li id="src-50" value="50"><a href="https://patents.google.com/patent/US1984542" rel="noopener" target="_blank">Google Patents: US1984542A - Acoustic device</a></li><li id="src-51" value="51"><a href="https://www.sfu.ca/sonic-studio-webdav/cmns/Handbook5/handbook/Appendix_C.html" rel="noopener" target="_blank">Simon Fraser University, Handbook for Acoustic Ecology: Appendix C: Comparison of Tuning Systems</a></li><li id="src-52" value="52"><a href="https://americanheritage.com/whistle-talk" rel="noopener" target="_blank">American Heritage: Whistle Talk</a></li><li id="src-53" value="53"><a href="https://www.thehenryford.org/collections/explore/artifact/349546?AssetId=THF152953" rel="noopener" target="_blank">The Henry Ford: Klaxon Automobile Horn, circa 1908</a></li><li id="src-54" value="54"><a href="https://railroads.dot.gov/sites/fra.dot.gov/files/2022-02/AWD%20for%20Locomotive%20Horns.pdf" rel="noopener" target="_blank">Federal Railroad Administration: Acoustical Warning Device for Locomotive Horns</a></li><li id="src-55" value="55"><a href="https://uslhs.org/node/1725" rel="noopener" target="_blank">US Lighthouse Society: The History of Fog Signals by Wayne Wheeler</a></li><li id="src-56" value="56"><a href="https://patents.google.com/patent/US588573" rel="noopener" target="_blank">Google Patents: US588573A - Bicycle-alarm</a></li><li id="src-57" value="57"><a href="https://www.fs.usda.gov/t-d/programs/im/sound_measure/helo_appendix5.shtml" rel="noopener" target="_blank">USDA Forest Service: Sound Measurements of Helicopters During Logging Operations, Appendix 5: Sound Propagation in the Open Air</a></li><li id="src-58" value="58"><a href="https://hyperphysics.gsu.edu/hbase/Sound/diffrac.html" rel="noopener" target="_blank">HyperPhysics: Diffraction of Sound</a></li><li id="src-59" value="59"><a href="https://www.law.cornell.edu/cfr/text/33/86.01" rel="noopener" target="_blank">Cornell Legal Information Institute: 33 CFR § 86.01 - Whistles</a></li><li id="src-60" value="60"><a href="https://www.nature.com/articles/009251a0.pdf" rel="noopener" target="_blank">Nature: The Acoustic Transparency and Opacity of the Atmosphere</a></li><li id="src-61" value="61"><a href="https://digirepo.nlm.nih.gov/pdf/nlm:nlmuid-101686115-bk" rel="noopener" target="_blank">National Library of Medicine: On Recent Researches in Sound</a></li><li id="src-62" value="62"><a href="https://www.nap.edu/read/25226/chapter/3" rel="noopener" target="_blank">National Academies Press: How Weather Affects the Noise You Hear from Highways - Background</a></li><li id="src-63" value="63"><a href="https://hyperphysics.gsu.edu/hbase/Sound/dopp.html" rel="noopener" target="_blank">HyperPhysics: The Doppler Effect for Sound</a></li><li id="src-64" value="64"><a href="https://courses.lumenlearning.com/suny-physics/chapter/17-4-doppler-effect-and-sonic-booms/" rel="noopener" target="_blank">Lumen Learning: Doppler Effect and Sonic Booms</a></li><li id="src-65" value="65"><a href="https://www.knmi.nl/over-het-knmi/nieuws/doppler-experiment-buys-ballot-160-jaar-geleden" rel="noopener" target="_blank">KNMI: Doppler experiment Buys Ballot 160 jaar geleden</a></li><li id="src-66" value="66"><a href="https://physicstoday.aip.org/features/the-fall-and-rise-of-the-doppler-effect" rel="noopener" target="_blank">Physics Today: The fall and rise of the Doppler effect</a></li><li id="src-67" value="67"><a href="https://eur-lex.europa.eu/eli/reg/2011/28(2)/oj/eng" rel="noopener" target="_blank">EUR-Lex: Regulation No 28 of the Economic Commission for Europe of the United Nations (UN/ECE)</a></li></ol></section>
+</main></div><footer class="foot"><div class="foot-in"><p class="k">More deep dives from cold.fyi</p><ul class="sis"><li><a href="https://deepdive.cold.fyi/">Deepdive</a> <span>- every deep dive in one pool</span></li><li><a href="https://mirrorball.cold.fyi/">The Mirror Ball</a> <span>- how mirror balls work</span></li><li><a href="https://banned.cold.fyi/">Banned in Boston</a> <span>- strange Massachusetts laws, checked</span></li><li><a href="https://laugh.cold.fyi/">The Laugh</a> <span>- how laugh tracks and audiences work</span></li><li><a href="https://countdown.cold.fyi/">The Countdown</a> <span>- why we count backward</span></li><li><a href="https://jingle.cold.fyi/">The Jingle</a> <span>- how radio jingles work</span></li><li><a href="https://truck.cold.fyi/">The Truck</a> <span>- how ice cream truck music works</span></li><li><a href="https://testcard.cold.fyi/">The Test Card</a> <span>- what TV showed when nothing was on</span></li><li><a href="https://chime.cold.fyi/">The Chime</a> <span>- how short sounds work</span></li><li><a href="https://library.cold.fyi/">The Library</a> <span>- how library music works</span></li><li><a href="https://hold.cold.fyi/">The Hold</a> <span>- how hold music works</span></li><li><a href="https://mic.cold.fyi/">The Mic</a> <span>- how microphones work</span></li><li><a href="https://fog.cold.fyi/">The Fog</a> <span>- how stage fog and haze work</span></li><li><a href="https://alarm.cold.fyi/">The Alarm</a> <span>- how cities raise the alarm</span></li><li><a href="https://rider.cold.fyi/">The Rider</a> <span>- what&#x27;s really in an artist rider</span></li><li><a href="https://screen.cold.fyi/">The Screen</a> <span>- how screens and show visuals work</span></li><li><a href="https://tape.cold.fyi/">The Tape</a> <span>- how magnetic tape works</span></li><li><a href="https://neon.cold.fyi/">The Neon</a> <span>- how signs light up the world</span></li><li><a href="https://merch.cold.fyi/">The Merch</a> <span>- the band t-shirt economy</span></li><li><a href="https://split.cold.fyi/">The Split</a> <span>- how a song gets paid</span></li><li><a href="https://flyer.cold.fyi/">The Flyer</a> <span>- gig posters and party flyers</span></li><li><a href="https://stack.cold.fyi/">The Stack</a> <span>- how sound systems work</span></li><li><a href="https://run.cold.fyi/">The Run</a> <span>- how touring works</span></li><li><a href="https://exit.cold.fyi/">The Exit</a> <span>- the American highway exit and the strip mall</span></li><li><a href="https://finale.cold.fyi/">The Finale</a> <span>- how fireworks work</span></li><li><a href="https://beam.cold.fyi/">The Beam</a> <span>- how lasers work</span></li><li><a href="https://noise.cold.fyi/">The Noise</a> <span>- every sound in a city</span></li><li><a href="https://wristband.cold.fyi/">The Wristband</a> <span>- how music festivals work</span></li><li><a href="https://showfile.cold.fyi/">The Show File</a> <span>- how a dance music show is made</span></li><li><a href="https://flip.cold.fyi/">The Flip</a> <span>- how sampling works</span></li><li><a href="https://groove.cold.fyi/">The Groove</a> <span>- how a vinyl record is made</span></li><li><a href="https://radiowheel.cold.fyi/">The Radio Wheel</a> <span>- every GTA radio station, song and talk show</span></li><li><a href="https://polo.cold.fyi/">Polo</a> <span>- how Coachella works</span></li><li><a href="https://lastcall.cold.fyi/">Last Call</a> <span>- how nightlife works</span></li><li><a href="https://tickets.cold.fyi/">The Ticket</a> <span>- how a concert ticket gets from artist to fan</span></li><li><a href="https://airwaves.cold.fyi/">The Airwaves</a> <span>- every radio signal over a city</span></li><li><a href="https://streetcode.cold.fyi/">Street Code</a> <span>- every mark on the street</span></li><li><a href="https://works.cold.fyi/">How a City Works</a> <span>- the systems under every street</span></li><li><a href="https://penamnesty.cold.fyi/">The Pens Went Away</a> <span>- pharma swag</span></li></ul>
+<p>made with &lt;3 in boston · <a href="https://thirdpolararch.com">Third Polar Arch</a> · Independent. Not affiliated with any maker, team, league, railroad, venue or artist named here. General information. At sea and at crossings, follow the official rules.
+<a href="/corrections/">Corrections</a> · <a href="/sources/">All 393 sources</a> · <a href="/llms.txt">llms.txt</a> · <a href="mailto:hello@thirdpolararch.com?subject=horn.cold.fyi">hello@thirdpolararch.com</a></p><span class="px-note">A Meta pixel counts visits from our ads - <a href="https://thirdpolararch.com/privacy">what we collect</a>.</span></div></footer>
+<script>(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var all = function (sel, root) { return [].slice.call((root || document).querySelectorAll(sel)); };
+  var norm = function (s) { return (s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase(); };
+  function readJSON(id) { try { return JSON.parse($(id).textContent); } catch (e) { return null; } }
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+
+  /* theme: system by default, remembered per viewer */
+  var tb = $("theme-btn"), root = document.documentElement;
+  function isDark() { var t = root.dataset.theme; return t ? t === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches; }
+  function label() { if (tb) tb.textContent = isDark() ? "Daylight" : "Night drive"; }
+  if (tb) { label(); tb.addEventListener("click", function () { var n = isDark() ? "light" : "dark"; root.dataset.theme = n; store("horn-theme", n); label(); }); }
+
+  /* reading progress */
+  var pr = $("progress");
+  if (pr) window.addEventListener("scroll", function () {
+    var h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+    pr.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + "%";
+  }, { passive: true });
+
+  /* footnotes: hover or focus shows the source title */
+  all("sup.fn a").forEach(function (a) {
+    var li = $("src-" + a.dataset.n); if (li) a.title = li.textContent.trim();
+  });
+
+  /* chip groups + search filter helper */
+  function filter(input, chipsSel, items, attrS, attrK) {
+    var q = $(input), k = "", chips = all(chipsSel);
+    function go() {
+      var t = norm(q ? q.value.trim() : ""), n = 0;
+      items.forEach(function (el) {
+        var m = (!t || norm(el.dataset[attrS] || el.textContent).indexOf(t) > -1) && (!k || el.dataset[attrK] === k);
+        el.classList.toggle("hide", !m); if (m) n++;
+      });
+      return n;
+    }
+    chips.forEach(function (b) { b.addEventListener("click", function () { k = b.dataset[attrK]; chips.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); after(go()); }); });
+    var cnt = null, after = function (n) { if (cnt) cnt.textContent = n + " of " + items.length; };
+    if (q) q.addEventListener("input", function () { after(go()); });
+    return function (c) { cnt = c; after(go()); };
+  }
+  [["ho", "#horns"], ["si", "#signals"]].forEach(function (t) {
+    var rows = all("#" + t[0] + "-list tr");
+    if (rows.length) filter(t[0] + "-q", t[1] + " .chips button", rows, "s", "k")($(t[0] + "-cnt"));
+  });
+  var gl = all("#gl-list li");
+  if (gl.length) filter("gl-q", "#glossary .chips button", gl, "s", "x")(null);
+  var tl = all("#tl-list li");
+  if (tl.length) filter(null, "#timeline .chips button", tl, "s", "era")(null);
+
+  /* the horn and the road: press to blow, then slide the listener away. Sound leaves at 343 meters a second and arrives when it arrives. */
+  var hn = $("hn");
+  if (hn) {
+    var blow = $("hn-b"), far = $("hn-d"), out = $("hn-o"), cv = $("hn-c"), cx = cv.getContext("2d"), ear = $("hn-e"), C = 343, TOP = Math.log(3000) / Math.LN10;
+    var ac = null, kind = "dj", blasts = [], held = null, raf = 0, W = 0, H = 0, D = 1, calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    /* notes in hertz; peak is the tone's bright spot, end how long it takes to let go, far how well it survives a long road (low notes do better) */
+    var V = {
+      dj: {f: [415, 523, 622], peak: 1500, cut: 5200, end: .07, bend: .93, vol: 1.05, keep: .5},
+      goal: {f: [147, 185, 220], peak: 620, cut: 2600, end: .22, bend: .97, vol: 1, keep: .8},
+      train: {f: [311, 370, 415, 494, 622], peak: 1100, cut: 3800, end: .16, bend: .95, vol: 1, keep: .65},
+      ship: {f: [73, 110], peak: 300, cut: 1300, end: .4, bend: .985, vol: 1.15, keep: 1},
+      car: {f: [330], peak: 1300, cut: 4200, end: .5, bend: .4, vol: .85, keep: .5, growl: 27},
+      vuvu: {f: [233], peak: 900, cut: 3600, end: .09, bend: .9, vol: .8, keep: .55, wob: 5}
+    };
+    function curve(k) { var n = 1024, a = new Float32Array(n); for (var i = 0; i < n; i++) { var x = i / (n - 1) * 2 - 1; a[i] = Math.tanh(k * x) / Math.tanh(k); } return a; }
+    /* one blast, from the diaphragm to the listener's ear; returns the function that lets go */
+    function voice(c, to, name, d, t) {
+      var v = V[name], env = c.createGain(), drive = c.createWaveShaper(), mid = c.createBiquadFilter(), top = c.createBiquadFilter(), air = c.createBiquadFilter(), road = c.createDelay(12), dist = c.createGain(), osc = [];
+      drive.curve = curve(2.6); mid.type = "peaking"; mid.frequency.value = v.peak; mid.Q.value = .8; mid.gain.value = 9; top.type = "lowpass"; top.frequency.value = v.cut;
+      air.type = "lowpass"; air.frequency.value = Math.max(260, 16000 / (1 + d / (170 * v.keep))); road.delayTime.value = d / C; dist.gain.value = v.vol * .3 * Math.pow(10, -(d <= 1 ? 0 : 20 * Math.log(d) / Math.LN10) * (.42 - .12 * v.keep) / 20) * Math.exp(-d / (5200 * v.keep));
+      v.f.forEach(function (f) { [1, 1.004, .5].forEach(function (m, i) { var o = c.createOscillator(), g = c.createGain(); o.type = i === 2 ? "triangle" : "sawtooth"; g.gain.value = (i === 2 ? .35 : .5) / v.f.length; o.frequency.setValueAtTime(f * m * v.bend, t); o.frequency.exponentialRampToValueAtTime(f * m, t + (v.growl ? .34 : .05)); o.connect(g); g.connect(drive); o.start(t); osc.push([o, f * m]); }); });
+      if (v.growl || v.wob) { var l = c.createOscillator(), lg = c.createGain(); l.frequency.value = v.growl || v.wob; l.type = v.growl ? "sawtooth" : "sine"; lg.gain.value = v.growl ? .22 : .12; l.connect(lg); lg.connect(env.gain); l.start(t); osc.push([l, 0]); }
+      drive.connect(mid); mid.connect(top); top.connect(env); env.connect(road); road.connect(air); air.connect(dist); dist.connect(to);
+      env.gain.setValueAtTime(0, t); env.gain.linearRampToValueAtTime(.8, t + .025);
+      return function (t2) {
+        t2 = Math.max(t2, t + .09); env.gain.setValueAtTime(.8, t2); env.gain.linearRampToValueAtTime(0, t2 + v.end);
+        osc.forEach(function (o) { if (v.growl && o[1]) { o[0].frequency.setValueAtTime(o[1], t2); o[0].frequency.exponentialRampToValueAtTime(o[1] * .36, t2 + v.end); } o[0].stop(t2 + v.end + .05); });
+      };
+    }
+    hn.voice = voice; /* for the test */
+    function meters() { return Math.pow(10, far.value / 1000 * TOP); }
+    function words(d) { return d < 1000 ? (d < 10 ? Math.round(d) : Math.round(d / (d < 100 ? 1 : 10)) * (d < 100 ? 1 : 10)) + (Math.round(d) === 1 ? " meter" : " meters") : (d / 1000).toFixed(1) + " km"; }
+    function say() { var d = meters(), s = d / C, w = words(d); out.innerHTML = "<b>" + w + "</b> " + (s < .05 ? "right away" : s.toFixed(s < 1 ? 2 : 1) + " s late"); far.setAttribute("aria-valuetext", w + ", heard " + (s < .05 ? "right away" : s.toFixed(1) + " seconds late")); ear.style.left = far.value / 10 + "%"; }
+    function now() { return performance.now() / 1000; }
+    function press() {
+      if (held) return; if (!ac) { var K = window.AudioContext || window.webkitAudioContext; if (K) { ac = new K(); var lim = ac.createDynamicsCompressor(); lim.threshold.value = -8; lim.ratio.value = 12; lim.connect(ac.destination); ac.bus = lim; } }
+      if (ac && ac.state !== "running") ac.resume();
+      held = {a: now(), b: 0, off: ac ? voice(ac, ac.bus, kind, meters(), ac.currentTime + .01) : null}; blasts.push(held); hn.classList.add("on"); spin();
+    }
+    function let_go() { if (!held) return; held.b = now(); if (held.off) held.off(ac.currentTime + .01); held = null; hn.classList.remove("on"); }
+    blow.addEventListener("pointerdown", function (e) { e.preventDefault(); try { blow.setPointerCapture(e.pointerId); } catch (x) {} press(); });
+    ["pointerup", "pointercancel", "lostpointercapture"].forEach(function (n) { blow.addEventListener(n, let_go); });
+    blow.addEventListener("keydown", function (e) { if (e.key === " " || e.key === "Enter") { e.preventDefault(); if (!e.repeat) press(); } });
+    blow.addEventListener("keyup", function (e) { if (e.key === " " || e.key === "Enter") let_go(); });
+    blow.addEventListener("contextmenu", function (e) { e.preventDefault(); }); blow.addEventListener("blur", let_go); window.addEventListener("blur", let_go);
+    all("[data-horn]", hn).forEach(function (b) { b.addEventListener("click", function () { let_go(); kind = b.dataset.horn; all("[data-horn]", hn).forEach(function (o) { o.setAttribute("aria-pressed", o === b); }); all("[data-art]", blow).forEach(function (o) { o.toggleAttribute("hidden", o.dataset.art !== kind); }); blow.setAttribute("aria-label", "Blow the " + b.textContent.trim() + " horn. Press and hold."); }); });
+    far.addEventListener("input", function () { say(); draw(); });
+    function at(d) { return Math.max(0, Math.log(Math.max(1, d)) / Math.LN10 / TOP); }
+    function draw() {
+      var c = cx, t = now(), pad = W * .0, y = H * .56, hit = false, me = far.value / 1000; c.setTransform(D, 0, 0, D, 0, 0); c.clearRect(0, 0, W, H);
+      blasts = blasts.filter(function (b) { return !b.b || t - b.b < 3000 / C + .3; });
+      blasts.forEach(function (b) {
+        var x1 = at((t - b.a) * C), x0 = b.b ? at((t - b.b) * C) : 0; if (x0 >= 1) return; if (x1 >= me && x0 <= me && (t - b.a) * C >= 1) hit = true;
+        var n = calm ? 1 : Math.max(1, Math.ceil((x1 - x0) * 26)); for (var i = 0; i <= n; i++) { var x = x0 + (Math.min(1, x1) - x0) * i / n, r = H * (.16 + .28 * Math.min(1, x * 1.6 + .12)); c.globalAlpha = Math.max(.12, 1 - x * .82); c.strokeStyle = i % 2 ? "#ffbf0f" : "#fff8e2"; c.lineWidth = 5; c.beginPath(); c.arc(pad + x * W - r * .8, y, r, -.95, .95); c.stroke(); }
+      });
+      c.globalAlpha = 1; ear.classList.toggle("hit", hit);
+    }
+    function spin() { cancelAnimationFrame(raf); (function f() { draw(); if (blasts.length) raf = requestAnimationFrame(f); })(); }
+    function size() { var b = cv.getBoundingClientRect(); W = b.width; H = b.height; D = Math.min(2, window.devicePixelRatio || 1); cv.width = W * D; cv.height = H * D; draw(); }
+    if (window.ResizeObserver) new ResizeObserver(size).observe(cv); else window.addEventListener("resize", size);
+    say(); size();
+  }
+
+  /* quiz */
+  var qd = readJSON("quiz-data"), qz = $("quiz");
+  if (qd && qz) {
+    var score = 0, done = 0;
+    qd.forEach(function (q, i) {
+      var d = document.createElement("div"); d.className = "q";
+      d.innerHTML = "<p><b>" + (i + 1) + ".</b> " + q.q.replace(/</g, "&lt;") + "</p>";
+      q.options.forEach(function (o, j) {
+        var b = document.createElement("button"); b.type = "button"; b.textContent = o;
+        b.addEventListener("click", function () {
+          if (d.dataset.done) return; d.dataset.done = 1; done++;
+          if (j === q.answer) { score++; b.classList.add("right"); } else { b.classList.add("wrong"); d.querySelectorAll("button")[q.answer].classList.add("right"); }
+          var w = document.createElement("p"); w.className = "why";
+          w.innerHTML = q.why.replace(/</g, "&lt;") + (q.section ? ' <a href="/' + q.section + '/">Read more</a>' : "") + (done === qd.length ? " <b>Score: " + score + " of " + qd.length + ".</b>" : "");
+          d.appendChild(w);
+        });
+        d.appendChild(b);
+      });
+      qz.appendChild(d);
+    });
+  }
+})();
+</script></body></html>

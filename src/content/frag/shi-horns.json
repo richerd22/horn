@@ -1,0 +1,263 @@
+[
+ {
+  "name": "Westinghouse E2",
+  "place": "North American locomotives",
+  "year": "Not stated",
+  "kind": "Air",
+  "sound": "Single note",
+  "detail": "Westinghouse's largest bell, often mistaken for a Leslie A200.",
+  "source_url": "https://soundtraxx.com/reference/locomotive-airhorn-history/"
+ },
+ {
+  "name": "Leslie A200",
+  "place": "North American locomotives",
+  "year": "Not stated",
+  "kind": "Air",
+  "sound": "Single note, known as a \"blat\"",
+  "detail": "Made in bronze and aluminum, and fitted to some steam locomotives too.",
+  "source_url": "https://soundtraxx.com/reference/locomotive-airhorn-history/"
+ },
+ {
+  "name": "Leslie S-3L",
+  "place": "North American locomotives",
+  "year": "Not stated",
+  "kind": "Air",
+  "sound": "B, D#, A",
+  "detail": "Three-chime member of the Supertyfon family.",
+  "source_url": "https://trains.com/?p=39344"
+ },
+ {
+  "name": "Leslie five-chime Supertyfon",
+  "place": "North American locomotives",
+  "year": "1951",
+  "kind": "Air",
+  "sound": "Five notes; pitches not stated",
+  "detail": "A Supertyfon S series horn with five bells of different lengths.",
+  "source_url": "https://soundtraxx.com/reference/locomotive-airhorn-history/"
+ },
+ {
+  "name": "Nathan M5",
+  "place": "North American locomotives",
+  "year": "M series introduced 1949",
+  "kind": "Air",
+  "sound": "C#, E, G, A, C# (A dominant seventh), as first tuned",
+  "detail": "Robert Swanson design.",
+  "source_url": "https://trains.com/?p=39344"
+ },
+ {
+  "name": "Nathan P5",
+  "place": "North American locomotives",
+  "year": "P series introduced early 1950s",
+  "kind": "Air",
+  "sound": "Not stated",
+  "detail": "The castings changed around 1977.",
+  "source_url": "https://soundtraxx.com/reference/locomotive-airhorn-history/"
+ },
+ {
+  "name": "Nathan K5LA",
+  "place": "North American locomotives",
+  "year": "Not stated",
+  "kind": "Air",
+  "sound": "D#, F#, G#, B, D# (B major sixth)",
+  "detail": "Five bells sounding a major chord with an added sixth.",
+  "source_url": "https://trains.com/?p=39344"
+ },
+ {
+  "name": "Chemainus sawmill whistle",
+  "place": "Chemainus, British Columbia",
+  "year": "First blown May 10, 1940",
+  "kind": "Steam",
+  "sound": "Five notes forming a chord",
+  "detail": "Built by Robert Swanson, then the mill's chief engineer.",
+  "source_url": "https://nauticapedia.ca/Gallery/Airchime.php"
+ },
+ {
+  "name": "RMS Queen Mary whistles",
+  "place": "Long Beach, California",
+  "year": "1936",
+  "kind": "Steam",
+  "sound": "Not stated",
+  "detail": "Three steam whistles on the forward funnel, by a Cunard writer's account, which has one sounded daily at noon.",
+  "source_url": "https://www.chriscunard.com/queen-mary/the-whistle-of-rms-queen-mary/"
+ },
+ {
+  "name": "Queen Mary 2 heritage horn",
+  "place": "Aboard Queen Mary 2",
+  "year": "1936 horn on a modern ship",
+  "kind": "Not stated",
+  "sound": "Deep bass A; 10 miles",
+  "detail": "A whistle from the first Queen Mary, refurbished and carried on the funnel.",
+  "source_url": "https://travelmole.com/news/queen-mary-2-makes-history-in-namesake-meeting"
+ },
+ {
+  "name": "Titanic forward funnel whistle",
+  "place": "Recovered from the North Atlantic; sounded in St. Paul, Minnesota",
+  "year": "1912; sounded again 1999",
+  "kind": "Steam",
+  "sound": "Not stated",
+  "detail": "Bronze, 750 pounds. Blown with compressed air in February 1999.",
+  "source_url": "https://copper.org/publications/newsletters/discover/1999/Ct87"
+ },
+ {
+  "name": "Disney Destiny horn",
+  "place": "Aboard Disney Destiny",
+  "year": "2025",
+  "kind": "Air",
+  "sound": "18 horns, one note each",
+  "detail": "Plays melodies live; air supply limits the big chords.",
+  "source_url": "https://www.techradar.com/streaming/entertainment/exclusive-why-disney-destinys-ship-horn-is-built-like-an-instrument-not-a-speaker"
+ },
+ {
+  "name": "Beavertail horse-powered trumpet",
+  "place": "Jamestown, Rhode Island",
+  "year": "1851",
+  "kind": "Air",
+  "sound": "Not stated",
+  "detail": "A horse on a treadmill pumped the air for a Daboll trumpet.",
+  "source_url": "https://www.beavertaillight.org/?p=1527"
+ },
+ {
+  "name": "Partridge Island steam whistle",
+  "place": "Saint John, New Brunswick",
+  "year": "Tested November 14, 1859",
+  "kind": "Steam",
+  "sound": "10 seconds a minute from 1861",
+  "detail": "Built from plans by Robert Foulis, recognized as the inventor in 1864.",
+  "source_url": "https://lighthousefriends.com/light.asp?ID=1377"
+ },
+ {
+  "name": "Partridge Island diaphone",
+  "place": "Saint John, New Brunswick",
+  "year": "1906",
+  "kind": "Air",
+  "sound": "Two 2.5-second blasts every 30 seconds",
+  "detail": "The station's foghorn fell silent in 1999.",
+  "source_url": "https://lighthousefriends.com/light.asp?ID=1377"
+ },
+ {
+  "name": "New London Daboll trumpet",
+  "place": "New London Harbor, Connecticut",
+  "year": "1874",
+  "kind": "Not stated",
+  "sound": "Not stated",
+  "detail": "Ran for 553 hours in 1875; fog signal discontinued in 1911.",
+  "source_url": "https://www.history.uscg.mil/Browse-by-Topic/Assets/Land/All/Article/1968928/new-london-harbor-lighthouse/"
+ },
+ {
+  "name": "Ailsa Craig foghorns",
+  "place": "Firth of Clyde, Scotland",
+  "year": "1883-1886",
+  "kind": "Air",
+  "sound": "Not stated",
+  "detail": "Two horns with gas-engine compressors, at up to 75 psi. Replaced in November 1966.",
+  "source_url": "https://canmore.org.uk/site/157548"
+ },
+ {
+  "name": "Mull of Galloway foghorn",
+  "place": "Mull of Galloway, Scotland",
+  "year": "Restored 2018",
+  "kind": "Air",
+  "sound": "Not stated",
+  "detail": "Siren fed by three Kelvin K2 diesels; timing by an air-wound coder.",
+  "source_url": "https://mull-of-galloway.co.uk/?p=229772"
+ },
+ {
+  "name": "Souter Lighthouse foghorn",
+  "place": "Whitburn, England",
+  "year": "Light in service 1871-1988",
+  "kind": "Not stated",
+  "sound": "Not stated",
+  "detail": "Siren that sounded for about three weeks after the 1918 Armistice.",
+  "source_url": "https://lighthousekeepers.co.uk/narratives/alightkeeperslife.html"
+ },
+ {
+  "name": "Split Rock siren",
+  "place": "Minnesota, Lake Superior",
+  "year": "1910-1935",
+  "kind": "Air",
+  "sound": "2-second blast, 18 seconds silent; 5 miles",
+  "detail": "Gasoline compressors; swapped for a diaphone in 1936.",
+  "source_url": "https://www.mnhs.org/splitrock/learn/technology"
+ },
+ {
+  "name": "Split Rock diaphone",
+  "place": "Minnesota, Lake Superior",
+  "year": "1936-1961",
+  "kind": "Air",
+  "sound": "Two-tone \"be-you\"; 5 miles",
+  "detail": "A Type F, sounded when visibility fell below about 5 miles.",
+  "source_url": "https://www.mnhs.org/splitrock/learn/technology"
+ },
+ {
+  "name": "Duluth diaphone",
+  "place": "Duluth, Minnesota",
+  "year": "Installed 1923; second one in full service 1995",
+  "kind": "Air",
+  "sound": "About 250 Hz, then a grunt at about 93-150 Hz",
+  "detail": "A residents' group formed in 1976 to bring the old tone back. Dismantled 2006.",
+  "source_url": "https://www.perfectduluthday.com/2024/05/01/duluthileaks-duluth-foghorn-facts/"
+ },
+ {
+  "name": "East Brother Island diaphone",
+  "place": "San Francisco Bay, California",
+  "year": "Compressor from the 1920s",
+  "kind": "Air",
+  "sound": "Two-tone \"BEEE-ohhh\"",
+  "detail": "No longer a navigation signal; kept working for demonstrations.",
+  "source_url": "https://ww2.kqed.org/climatewatch/?p=21300"
+ },
+ {
+  "name": "Golden Gate Bridge mid-span horns",
+  "place": "San Francisco, California",
+  "year": "1937; replaced 1985",
+  "kind": "Air",
+  "sound": "Two 1-second blasts at two pitches",
+  "detail": "Three horns below the roadway, run on compressed air; ships entering keep to the right of them.",
+  "source_url": "https://www.goldengate.org/bridge/history-research/bridge-features/foghorns-beacons/"
+ },
+ {
+  "name": "Golden Gate Bridge south tower horns",
+  "place": "San Francisco, California",
+  "year": "1937",
+  "kind": "Not stated",
+  "sound": "2-second low blast, 18 seconds silent",
+  "detail": "Two horns about 40 feet above the water, sounding as one.",
+  "source_url": "https://www.goldengate.org/bridge/history-research/bridge-features/foghorns-beacons/"
+ },
+ {
+  "name": "Point Bonita steam siren",
+  "place": "Marin County, California",
+  "year": "1874",
+  "kind": "Steam",
+  "sound": "Not stated",
+  "detail": "Followed a cannon and a bell at the same station.",
+  "source_url": "https://www.nps.gov/places/000/how-frequently-does-the-fog-horn-blow.htm"
+ },
+ {
+  "name": "Sheringham Point diaphone",
+  "place": "Vancouver Island, British Columbia",
+  "year": "1925",
+  "kind": "Air",
+  "sound": "6 seconds, high then low; 54 seconds silent",
+  "detail": "Started by the keeper with a Lister diesel.",
+  "source_url": "https://sheringhamlighthouse.ca/?p=4463"
+ },
+ {
+  "name": "Pointe-au-Père diaphone",
+  "place": "Quebec, St. Lawrence River",
+  "year": "1904",
+  "kind": "Air",
+  "sound": "Not stated",
+  "detail": "Followed cannon, explosives and a siren; electronic from 1972.",
+  "source_url": "https://pc.gc.ca/lhn-nhs/qc/pointeaupere/culture/Histoire-history/corne-de-brume-fog-horn"
+ },
+ {
+  "name": "Portland Bill diaphone",
+  "place": "Dorset, England",
+  "year": "Recorded 1993",
+  "kind": "Not stated",
+  "sound": "Not stated",
+  "detail": "In a keepers' association sound archive.",
+  "source_url": "https://alk.org.uk/sound-clips/"
+ }
+]

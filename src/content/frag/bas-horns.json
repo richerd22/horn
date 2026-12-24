@@ -1,0 +1,101 @@
+[
+ {
+  "name": "Marsoulas conch",
+  "place": "Marsoulas Cave, French Pyrenees",
+  "year": "About 18,000 years old",
+  "kind": "Natural",
+  "sound": "Three sounds close to C, C-sharp and D",
+  "detail": "A sea snail shell found in 1931, with its tip broken to leave a 3.5 cm opening. A horn player sounded it for researchers; CNRS published the result in 2021.",
+  "source_url": "https://www.cnrs.fr/en/ancient-seashell-resonates-after-18000-years"
+ },
+ {
+  "name": "Sulzberger family shofar",
+  "place": "Germany; now in the National Museum of American History",
+  "year": "Before 1838",
+  "kind": "Natural",
+  "sound": "Not stated",
+  "detail": "A ram's horn with a straightened shaft and flattened mouthpiece. The shofar is blown at Rosh ha-Shanah and to close Yom Kippur.",
+  "source_url": "https://si.edu/object/shofar:nmah_1160973"
+ },
+ {
+  "name": "Royal Bavarian post horn",
+  "place": "Museum Alte Posthalterei, Beelitz, Germany",
+  "year": "1856",
+  "kind": "Natural",
+  "sound": "Not stated",
+  "detail": "A brass horn with two coils. Mail coach drivers used it to announce arrival and had to master set signals.",
+  "source_url": "https://brandenburg.museum-digital.de/pdf/object/44652.pdf?lang=en"
+ },
+ {
+  "name": "Brass automobile bulb horn",
+  "place": "Great Britain; now in The Henry Ford",
+  "year": "About 1905",
+  "kind": "Hand",
+  "sound": "Not stated",
+  "detail": "Brass with a rubber bulb the driver squeezed.",
+  "source_url": "https://www.thehenryford.org/collections/explore/artifact/163156"
+ },
+ {
+  "name": "Klaxon automobile horn",
+  "place": "Newark, New Jersey",
+  "year": "About 1908",
+  "kind": "Electric",
+  "sound": "Not stated",
+  "detail": "Built by the Lovell-McConnell Manufacturing Company. A button set an electrically operated metal diaphragm vibrating.",
+  "source_url": "https://www.thehenryford.org/collections/explore/artifact/349546?AssetId=THF152953"
+ },
+ {
+  "name": "Sumburgh Head foghorn",
+  "place": "Shetland, Scotland",
+  "year": "1906",
+  "kind": "Air",
+  "sound": "A 7-second blast every 90 seconds; said to be heard up to 20 miles away in poor visibility",
+  "detail": "Compressed air at around 25 psi passes over a siren. Built in 1905, silent from 1987, since restored for special occasions.",
+  "source_url": "https://www.sumburghhead.com/foghorn"
+ },
+ {
+  "name": "Nathan K-5-LA",
+  "place": "United States",
+  "year": "Measured in a 1993 federal study",
+  "kind": "Air",
+  "sound": "311, 370, 415, 494 and 622 Hz; 114.2 dB(A) at 100 feet",
+  "detail": "A five-chime locomotive horn, about 5 dB louder to the front than to the sides.",
+  "source_url": "https://libraryarchives.metro.net:443/DPGTL/usdot/1993-safety-of-highway-railroad-crossings-study-of-acoustic-characteristics-of-railroad-horn-systems-final-report-july.pdf"
+ },
+ {
+  "name": "Kahlenberg KM-135-DVM-H",
+  "place": "Two Rivers, Wisconsin (maker)",
+  "year": "Not stated",
+  "kind": "Air",
+  "sound": "135 Hz; 144 dB at 1 meter",
+  "detail": "A ship's horn certified for vessels over 200 meters, rated for 75 to 580 psi.",
+  "source_url": "https://www.shipserv.com/ShipServ/pages/profiles/54216/specsheets/1060SS0619w.pdf"
+ },
+ {
+  "name": "HELLA TE20 trumpet horn",
+  "place": "Not stated",
+  "year": "Not stated",
+  "kind": "Electric",
+  "sound": "400 Hz low, 500 Hz high; 110 dB(A), plus or minus 3, at 2 meters",
+  "detail": "A car horn in which an electromagnet pulls a diaphragm and breaks its own circuit, over and over.",
+  "source_url": "https://www.hella.com/horns/assets/documents/1942_KI_TE20_TE22_HELLA_EN.pdf"
+ },
+ {
+  "name": "Falcon FSH1 signal horn",
+  "place": "Not stated",
+  "year": "Not stated",
+  "kind": "Gas can",
+  "sound": "112 dB at 10 feet",
+  "detail": "A 1-ounce pocket horn with up to 12 blasts per can. The propellant is flammable.",
+  "source_url": "https://defender.com/en_us/falcon-safety-signal-horn-1-ounce-fsh1"
+ },
+ {
+  "name": "FRA Acoustic Warning Device",
+  "place": "Pueblo, Colorado",
+  "year": "2016",
+  "kind": "Digital",
+  "sound": "96 dBA at 100 feet",
+  "detail": "Six horn loudspeakers on a locomotive playing digital recordings of a Nathan K5LA, steered by GPS. The report came out in February 2022.",
+  "source_url": "https://railroads.dot.gov/sites/fra.dot.gov/files/2022-02/AWD%20for%20Locomotive%20Horns.pdf"
+ }
+]
