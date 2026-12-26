@@ -1,0 +1,125 @@
+{
+ "name": "The Horn",
+ "titles": {
+  "basics": "What a horn is, how loud it is and how far it carries",
+  "car": "Car horns: why they exist, their notes and when you can honk",
+  "crowd": "Vuvuzelas and air horns at games",
+  "dj": "The DJ air horn: where the dancehall and hip-hop sample came from",
+  "goal": "NHL goal horns: who makes them and who presses the button",
+  "history": "The history of horns: shells, trumpets, Klaxon",
+  "how": "How an air horn works",
+  "now": "Air horn memes, the Inception horn and horns in music",
+  "ship": "What ship horn blasts mean, and where foghorns went",
+  "train": "Why trains blow long, long, short, long"
+ },
+ "noticed": [
+  [
+   "Long, long, short, long",
+   "/train/#why-do-trains-blow-their-horns-at-crossings"
+  ],
+  [
+   "Bwaap bwaap bwaaaap",
+   "/dj/#where-does-the-dj-air-horn-come-from"
+  ],
+  [
+   "The truck says Horn OK Please",
+   "/car/#why-do-indian-trucks-say-horn-ok-please"
+  ],
+  [
+   "It drops in pitch as it passes",
+   "/how/#why-does-a-passing-horn-drop-in-pitch"
+  ],
+  [
+   "The cruise ship played a song",
+   "/ship/#which-cruise-ships-play-songs-on-their-horns"
+  ],
+  [
+   "The rink went off like a train",
+   "/goal/#who-makes-nhl-goal-horns-and-are-they-ship-horns-or-train-horns"
+  ],
+  [
+   "They fired a cannon",
+   "/goal/#why-does-columbus-fire-a-cannon"
+  ],
+  [
+   "That World Cup buzz",
+   "/crowd/#what-note-does-a-vuvuzela-play"
+  ],
+  [
+   "BRAAAM",
+   "/now/#who-made-the-inception-horn"
+  ],
+  [
+   "I miss the foghorn",
+   "/ship/#why-were-most-foghorns-switched-off"
+  ],
+  [
+   "The electric car hums",
+   "/car/#why-do-electric-cars-hum"
+  ],
+  [
+   "My mailbox has a horn on it",
+   "/history/#why-do-post-offices-use-a-horn-as-their-logo"
+  ]
+ ],
+ "headings": {
+  "crowd": {
+   "when-is-a-horn-the-referee": "When is a horn used instead of a referee's whistle?"
+  },
+  "goal": {
+   "what-plays-after-the-horn": "What plays after the goal horn?"
+  },
+  "how": {
+   "where-does-the-air-come-from": "Where does an air horn's air come from?"
+  }
+ },
+ "also": {},
+ "nextdoor": {
+  "how": [
+   {
+    "at": "why-does-a-passing-horn-drop-in-pitch",
+    "name": "The Truck",
+    "url": "https://truck.cold.fyi/basics/#why-does-the-pitch-drop-as-the-truck-drives-past",
+    "text": "Why does the pitch drop as the truck drives past?"
+   }
+  ],
+  "train": [
+   {
+    "at": "why-do-trains-blow-their-horns-at-crossings",
+    "name": "The Noise",
+    "url": "https://noise.cold.fyi/transit/#how-loud-is-a-train-horn-and-why-do-trains-honk-at-night",
+    "text": "How loud is a train horn, and why do trains honk at night?"
+   }
+  ],
+  "dj": [
+   {
+    "at": "what-was-the-first-record-with-an-air-horn-on-it",
+    "name": "The Stack",
+    "url": "https://stack.cold.fyi/culture/#what-is-a-dubplate",
+    "text": "What is a dubplate?"
+   }
+  ],
+  "car": [
+   {
+    "at": "why-do-electric-cars-hum",
+    "name": "The Noise",
+    "url": "https://noise.cold.fyi/signals/#why-do-electric-cars-make-a-sound-at-low-speed",
+    "text": "Why do electric cars make a sound at low speed?"
+   }
+  ],
+  "goal": [
+   {
+    "at": "what-does-the-horn-at-the-end-of-a-period-mean",
+    "name": "The Organ",
+    "url": "https://organ.cold.fyi/arenas/#why-did-hockey-arenas-have-organs-at-all",
+    "text": "Why did hockey arenas have organs at all?"
+   },
+   {
+    "at": "what-plays-after-the-horn",
+    "name": "The Organ",
+    "url": "https://organ.cold.fyi/walkup/#why-do-closers-have-entrance-music",
+    "text": "Why do closers have entrance music?"
+   }
+  ]
+ }
+}
